@@ -84,11 +84,15 @@ export function WalkthroughView({
     );
     if (matchingStop) {
       setPinnedStopId(matchingStop.id);
+      if (!matchingStop.storyModeEssential && guideMode === 'story') {
+        onSetGuideMode?.('completionist');
+      }
       if (activeYearFilter !== 'all' && activeYearFilter !== matchingStop.yearId) {
         onSetYearFilter('all');
       }
       if (showOnlyMissablesAndStamps) onSetShowOnlyMissablesAndStamps(false);
     } else if (HARD_MODE_DUNGEONS.some((h) => h.id === targetId)) {
+      setPinnedStopId(null);
       if (guideMode === 'story') onSetGuideMode?.('completionist');
       if (activeYearFilter !== 'all' && activeYearFilter !== 'postgame') {
         onSetYearFilter('all');
@@ -133,8 +137,10 @@ export function WalkthroughView({
   const visibleYears = YEAR_META.filter((y) => !y.editionOnly || y.editionOnly === editionMode);
   const showHardModeGrid =
     editionMode === 'remastered' &&
-    (activeYearFilter === 'all' || activeYearFilter === 'postgame') &&
-    guideMode !== 'story';
+    (visibleStops.some((s) => s.id === 'wt-15-hard-dungeons-overview') ||
+      ((activeYearFilter === 'all' || activeYearFilter === 'postgame') &&
+        guideMode !== 'story' &&
+        !showOnlyMissablesAndStamps));
 
   return (
     <div className="space-y-5">
@@ -308,6 +314,32 @@ export function WalkthroughView({
                   </li>
                 ))}
               </ol>
+
+              {stop.id === 'wt-15-hard-dungeons-overview' && showHardModeGrid && (
+                <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-3.5">
+                  <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--accent-magicite)]">
+                    Jump to All 13 High-Difficulty Dungeon Cards Below ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13 Cleared)
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {HARD_MODE_DUNGEONS.map((hd) => (
+                      <button
+                        key={`jump-${hd.id}`}
+                        type="button"
+                        onClick={() => {
+                          document.getElementById(hd.id)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }}
+                        className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                          checked[hd.id]
+                            ? 'ffcc-badge-myrrh'
+                            : 'border border-[var(--border-subtle)] bg-[var(--surface-card)] text-[var(--ink-secondary)] hover:border-[var(--accent-magicite)] hover:text-[var(--ink-primary)]'
+                        }`}
+                      >
+                        {hd.name}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
 
               {stop.pickups.length > 0 && (
                 <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-3.5">
@@ -492,38 +524,78 @@ export function WalkthroughView({
               Remastered Postgame Exclusive — All 13 High-Difficulty Dungeons
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-              13 Hard Mode Dungeons Checklist ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13)
+              13 Hard Mode Dungeons Route &amp; Reward Taxonomy ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13)
             </h2>
+            <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+              Chest/enemy materials and dungeon Artifact pickups are chance-based per run; completion pools present end-of-level choices (pick 1 per clear).
+            </p>
           </div>
           <div className="grid gap-3 md:grid-cols-2">
-            {HARD_MODE_DUNGEONS.map((hd) => (
-              <div key={hd.id} id={hd.id} className="ffcc-card flex items-start gap-3 rounded-2xl p-4 text-xs">
-                <label className="-m-1 mt-0.5 flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-lg">
-                  <input
-                    id={`chk-${hd.id}`}
-                    type="checkbox"
-                    checked={checked[hd.id] === true}
-                    onChange={() => onToggle(hd.id)}
-                    aria-label={`Mark Hard Mode Dungeon ${hd.name} complete`}
-                    className="h-4 w-4 cursor-pointer accent-[var(--accent-myrrh)]"
-                  />
-                </label>
-                <div className="min-w-0 flex-1 space-y-1">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <label htmlFor={`chk-${hd.id}`} className="cursor-pointer font-display text-sm font-bold text-[var(--ink-primary)]">
-                      {hd.name}
-                    </label>
-                    <span className="ffcc-badge-magicite rounded px-2 py-0.5 font-mono text-[10px] font-bold">
-                      {hd.baseCounterpart} · {hd.boss}
-                    </span>
+            {HARD_MODE_DUNGEONS.map((hd) => {
+              const isDone = checked[hd.id] === true;
+              return (
+                <article
+                  key={hd.id}
+                  id={hd.id}
+                  className={`ffcc-card flex items-start gap-3 rounded-2xl p-4 text-xs transition ${
+                    isDone ? 'border-[var(--accent-myrrh)]' : ''
+                  }`}
+                >
+                  <label className="-m-1 mt-0.5 flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-lg">
+                    <input
+                      id={`chk-${hd.id}`}
+                      type="checkbox"
+                      checked={isDone}
+                      onChange={() => {
+                        onVisitStop('wt-15-hard-dungeons-overview');
+                        onToggle(hd.id);
+                      }}
+                      aria-label={`Mark Hard Mode Dungeon ${hd.name} complete`}
+                      className="h-4 w-4 cursor-pointer accent-[var(--accent-myrrh)]"
+                    />
+                  </label>
+                  <div className="min-w-0 flex-1 space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <label htmlFor={`chk-${hd.id}`} className="cursor-pointer font-display text-sm font-bold text-[var(--ink-primary)]">
+                        {hd.name}
+                      </label>
+                      <span className="ffcc-badge-magicite rounded px-2 py-0.5 font-mono text-[10px] font-bold">
+                        {hd.baseCounterpart} · {hd.boss}
+                      </span>
+                    </div>
+                    <p className="rounded-lg border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-2.5 py-1.5 text-[11px] text-[var(--ink-primary)]">
+                      <strong className="font-mono uppercase text-[var(--accent-danger)]">Resistances: </strong>
+                      {hd.recommendedResistances}
+                    </p>
+                    <ul className="list-disc space-y-1 pl-4 leading-relaxed text-[var(--ink-secondary)]">
+                      {hd.routeSteps.map((step, idx) => (
+                        <li key={idx}>{step}</li>
+                      ))}
+                    </ul>
+                    <dl className="space-y-1 border-t border-[var(--border-subtle)] pt-2 text-[11px]">
+                      <div>
+                        <dt className="inline font-mono font-bold text-[var(--ink-primary)]">Chests / Enemies (Chance): </dt>
+                        <dd className="inline text-[var(--ink-secondary)]">{hd.chestAndEnemyDrops}</dd>
+                      </div>
+                      <div>
+                        <dt className="inline font-mono font-bold text-[var(--accent-chalice)]">Dungeon Artifacts (Chance): </dt>
+                        <dd className="inline text-[var(--ink-secondary)]">{hd.dungeonArtifacts}</dd>
+                      </div>
+                      <div>
+                        <dt className="inline font-mono font-bold text-[var(--accent-myrrh)]">Completion Pool: </dt>
+                        <dd className="inline text-[var(--ink-primary)]">{hd.completionPool}</dd>
+                      </div>
+                      {hd.memoryCrystals !== 'None' && (
+                        <div>
+                          <dt className="inline font-mono font-bold text-[var(--accent-magicite)]">Memory Crystals: </dt>
+                          <dd className="inline text-[var(--ink-primary)]">{hd.memoryCrystals}</dd>
+                        </div>
+                      )}
+                    </dl>
                   </div>
-                  <p className="text-[var(--ink-secondary)]">{hd.mechanic}</p>
-                  <p className="font-mono text-[10.5px] text-[var(--accent-myrrh)]">
-                    Key Drops: {hd.signatureDrops}
-                  </p>
-                </div>
-              </div>
-            ))}
+                </article>
+              );
+            })}
           </div>
         </section>
       )}

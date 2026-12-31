@@ -9,7 +9,7 @@ export const MOOGLE_STAMPS: MoogleStampEntry[] = [
     remasteredCrystal: 'Andy (Clavat ♂)',
     areaType: 'Dungeon',
     locationName: 'Moschet Manor',
-    exactSpot: 'West parlor room, tucked underneath the coffee table.',
+    exactSpot: 'Middle door of the west wing (dining room), tucked underneath the table.',
   },
   {
     id: 'ms-02',
@@ -27,7 +27,7 @@ export const MOOGLE_STAMPS: MoogleStampEntry[] = [
     remasteredCrystal: 'Andy (Clavat ♂)',
     areaType: 'Dungeon',
     locationName: 'Tida',
-    exactSpot: 'Ruined house at the south dead end near the Earth Hot Spot (past the locked gate).',
+    exactSpot: 'Area 1, ruined house in the southeast clearing by the Earth Hot Spot and two chests.',
   },
 
   // Stamp Set 2 (3 stamps) — Doharty / Doh Hati (Selkie Male)
@@ -105,7 +105,7 @@ export const MOOGLE_STAMPS: MoogleStampEntry[] = [
     remasteredCrystal: 'Ent Dalace / Ento Dalas (Lilty ♂)',
     areaType: 'Dungeon',
     locationName: 'Veo Lu Sluice',
-    exactSpot: 'North path from the boss door wrapping around the west side of the reservoir to a dead-end cliff.',
+    exactSpot: 'North path from the boss door wrapping around the reservoir, checked along the right cliff.',
   },
   {
     id: 'ms-12',
@@ -156,7 +156,7 @@ export const MOOGLE_STAMPS: MoogleStampEntry[] = [
     remasteredCrystal: 'Yufina (Yuke ♀)',
     areaType: 'Dungeon',
     locationName: 'Rebena Te Ra',
-    exactSpot: 'Area 2, behind the north locked door (solve the 4-panel + Chalice switch puzzle), tucked in the side ruins.',
+    exactSpot: 'Area 2, right of the north locked door after using the moving-wall Chalice puzzle beyond the 4 Fire panels to claim its key.',
   },
   {
     id: 'ms-17',
@@ -261,27 +261,27 @@ export const MEMORY_CRYSTAL_GROUPS: MemoryCrystalGroup[] = [
   },
   {
     id: 'mc-rainy-ruins',
-    sourceCategory: 'Rainy Ruins Boss Clear Pool (7 In-Game)',
+    sourceCategory: 'Rainy Ruins Random Completion Pool (7 In-Game)',
     count: '7 / 27 in-game',
     crystals:
       'Black Knight (Lilty ♂, High Score) · Sol Racht (Lilty ♂) · Princess Fiona (Clavat ♀, High Score) · Lulie (Clavat ♀, High Score) · Hurdy (Clavat ♂) · Leonamiel (Yuke ♀) · Bal Dat (Selkie ♂)',
-    notes: 'Postgame Hard Mode Rebena Te Ra clear rewards; high Bonus Point brackets unlock the top Mimic crystals alongside Meteor Ring.',
+    notes: 'Random completion-reward pool (Tables A–D, pick 1 per clear—multiple runs required). High Bonus Points and luck unlock top-tier crystals alongside Meteor Ring (no exact score threshold verified).',
   },
   {
     id: 'mc-goblin-festival',
-    sourceCategory: 'The Goblin Festival Boss Clear Pool (7 In-Game)',
+    sourceCategory: 'The Goblin Festival Random Completion Pool (7 In-Game)',
     count: '7 / 27 in-game',
     crystals:
       'Gurdy (Clavat ♂, High Score) · Jake (Clavat ♂) · Tristan (Lilty ♂) · Leuts Royce (Lilty ♀, High Score) · Amidatty (Yuke ♂) · Hana Kohl (Selkie ♀) · Fiona (Selkie ♀, High Score)',
-    notes: 'Postgame Hard Mode Goblin Wall clear rewards; pack Holy to clear Ghost waves quickly for top bonus brackets.',
+    notes: 'Random completion-reward pool (1 chosen per clear across Pools A/B—NEVER all 7 in one clear!). Pack Curse +2 / Poison +2 in the dungeon, Curse +2 / Petrify +2 for Goblin Lord, and Holy for Shades/Ghosts.',
   },
   {
     id: 'mc-hard-chests',
-    sourceCategory: 'Hard Mode Treasure Chests (4 In-Game)',
+    sourceCategory: 'Hard Mode Dungeon Artifact Chests (4 In-Game)',
     count: '4 / 27 in-game',
     crystals:
-      'Knocfelna (Misty Mount Kilanda, Chest #8) · Alan Gyle (Moonlit Desert, Chest #8) · Donny Myrce (Foggy Swamp, Chest #4) · Rolf Wood (Miasma Pit, Chest #3)',
-    notes: 'All 4 chest crystals are Lilty ♂ Mimics—frequently missed by incomplete guides that stop at 23 in-game crystals.',
+      'Knocfelna (Misty Mount Kilanda — Area 2 NW path chest) · Alan Gyle (Moonlit Desert — Area 2 SW cactus spur chest) · Donny Myrce (Foggy Swamp — Area 1 SW swamp corner chest) · Rolf Wood (Miasma Pit — Area 1 west catwalk room chest)',
+    notes: 'All 4 are Lilty ♂ Mimics found as chance-based dungeon Artifact chest pickups (not guaranteed every clear; compete for your single selection at the end-of-dungeon screen).',
   },
   {
     id: 'mc-paid-dlc',

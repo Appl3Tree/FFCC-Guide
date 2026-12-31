@@ -7,130 +7,130 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Giant Crab',
     category: 'Base Dungeon Boss',
     dungeon: 'River Belle Path (Year 1)',
-    weaknessAndSpell: 'Thunder / Fire · Bring Thundara or Fira + Cure',
-    keyAttacks: 'Pincer Slam, Forward Shell Charge, Bubble Beam, Mu adds.',
+    weaknessAndSpell: 'Fire (Fira) · Immune to Thunder · Bring Cure',
+    keyAttacks: 'Claw swipes, leaping slam, Slow bubbles, Thunder/Thundara (Thundaga in Cycle 3), Reaver Mu add.',
     tactics:
-      'Clear surrounding Mu first, bait Bubble Beam to attack from the flank, and block or sidestep the horizontal Shell Charge.',
+      'Clear the Reaver Mu first, dodge Slow bubbles laterally, and flank during Thunder casts with Fira or Focus Attacks—never rely on Thunder against Giant Crab.',
   },
   {
     id: 'boss-02',
     name: 'Malboro',
     category: 'Base Dungeon Boss',
     dungeon: 'Mushroom Forest (Year 1)',
-    weaknessAndSpell: 'Fire · Bring Fira / Flamestrike + Clear',
-    keyAttacks: 'Bad Breath (Poison/Slow/Confusion cone), Tentacle Whip, Lunge Bite.',
+    weaknessAndSpell: 'Fire · Bring Fira / Flamestrike + Clear & Cure',
+    keyAttacks: 'Bad Breath (Poison/Slow/Curse cone), Tentacles, Non-damaging Inhalation Pull, Hell Plant adds (Stone Plants + Blizzaga in Cycle 3).',
     tactics:
-      'Circle behind Malboro whenever it inhales for Bad Breath, cleanse ailments immediately with Clear, and exploit its Fire weakness.',
+      'Burn Hell Plant adds immediately (use physical hits on Cycle 3 Stone Plants), strafe sideways out of Bad Breath, cleanse ailments with Clear, and attack freely during its harmless inhalation pull.',
   },
   {
     id: 'boss-03',
     name: 'Orc King',
     category: 'Base Dungeon Boss',
     dungeon: 'Mine of Cathuriges (Year 1)',
-    weaknessAndSpell: 'Blizzard (Freeze) / Thunder · Bring Blizzara or Thundara',
-    keyAttacks: 'Royal Cleave, Flail Spin, Leaping Smash, Orc reinforcements.',
+    weaknessAndSpell: 'Physical Focus Attacks + Blizzara (for Orc adds) + Cure',
+    keyAttacks: 'Overhead blow, dizzying hammer spin, Fira spells, recurring Orc reinforcements, low-HP self-destruct glow.',
     tactics:
-      'Thin out Orc adds for spare Magicite, dodge his heavy overhead smash, and punish recovery frames with Blizzara + Focus Attacks.',
+      'Thin out Orc reinforcements, wait out his spin until he gets dizzy or starts casting Fira, and back far away if he begins glowing to self-destruct.',
   },
   {
     id: 'boss-04',
     name: 'Goblin King',
     category: 'Base Dungeon Boss',
     dungeon: 'Goblin Wall (Year 2)',
-    weaknessAndSpell: 'Physical Focus / Gravity · Bring Haste & Cure',
-    keyAttacks: 'Instant Teleport, Fire/Blizzard/Thunder spells, Slow, Goblin Mage summons.',
+    weaknessAndSpell: 'Quick Focus Attacks / Holy (Element→Life) + Cure & Clear',
+    keyAttacks: 'Opening 2-key bone gate (4 Goblins), Teleport orb, Staff Swipe, Thunder/Thundara, Poison Cloud (Bio), Fira (Cycles 2–3).',
     tactics:
-      'Use quick Focus Attacks or short casts before he teleports away; drop Goblin Mage adds quickly and keep the Chalice centered.',
+      'Defeat the opening Goblins to place 2 keys on the arena bone gate, then track his purple teleport orb to charge a Focus Attack where he reappears.',
   },
   {
     id: 'boss-05',
     name: 'Armstrong',
     category: 'Base Dungeon Boss',
     dungeon: 'Tida (Year 2)',
-    weaknessAndSpell: 'Fire · Bring Fira / Firaga / Flamestrike',
-    keyAttacks: 'Vine Lash, Seed Barrage, Sweeping Root Slam, Flame Breath.',
+    weaknessAndSpell: 'Fire · Bring Fira / Firaga / Flamestrike + Cure',
+    keyAttacks: 'Needle volleys, Ice Cannon, fast charges, and 2 Skeleton Mage adds.',
     tactics:
-      'Keep Mog’s fur Long for Tida’s cold ruins; burn Armstrong aggressively with Fire spells while circling behind its trunk during Flame Breath.',
+      'Keep Mog’s fur Long for Tida’s cold ruins; eliminate the 2 Skeleton Mages first, dodge off Armstrong’s front line, and punish cannon pauses with Fira/Firaga.',
   },
   {
     id: 'boss-06',
     name: 'Gigas Lord & Maggie',
     category: 'Base Dungeon Boss',
     dungeon: 'Moschet Manor (Year 2)',
-    weaknessAndSpell: 'Holy (for Ghost adds) / Gravity / Blizzara',
-    keyAttacks: 'Gigas Spinning Hammer & Heavy Stomp; Maggie’s Curaga, Fira, Blizzara & Tonberry adds.',
+    weaknessAndSpell: 'Fire (Fira) / Holy (Element→Life) / Focus Attacks · Resists Blizzard & Thunder',
+    keyAttacks: 'Gigas Lord’s hammer strikes, jumping stomp, Ice Breath, Full Heal (with Maggie); Maggie’s Slowga (and Stop in later cycles).',
     tactics:
-      'Focus Maggie down first to stop boss healing and elemental cross-fire, then bait Gigas Lord’s slow slams and punish cleanly.',
+      'Triggers after clearing all 10 Tonberry Chefs; chase Maggie off with damage whenever she joins so she stops casting Slowga/Stop and healing Gigas Lord, then punish Gigas Lord’s Ice Breath.',
   },
   {
     id: 'boss-07',
     name: 'Golem',
     category: 'Base Dungeon Boss',
     dungeon: 'Veo Lu Sluice (Year 2)',
-    weaknessAndSpell: 'Thunder / Gravity · Bring Thundara & Cure',
-    keyAttacks: 'Rocket Fist, Sweeping Laser Beam, Tremor Stomp, Frontal Guard.',
+    weaknessAndSpell: 'Holy (Element→Life) / Ranged Focus Attacks · Resists Fire/Blizzard/Thunder · Fire for Water Flans',
+    keyAttacks: 'Rocket Punches, close-range Slow Gas, Freezing Blue Laser, spinning Pink Laser (<50% HP), Cycle 3 whirlwind, Water Flan adds.',
     tactics:
-      'Sidestep Rocket Fist, circle behind its back (or Yuke-vanish) during Sweeping Laser, and use Thunder to disrupt its guard.',
+      'Clear Water Flans first with Fire, stay at mid-range to avoid close Slow Gas, sidestep Rocket Punches, and retreat outside the spinning Pink Laser radius.',
   },
   {
     id: 'boss-08',
     name: 'Cave Worm',
     category: 'Base Dungeon Boss',
     dungeon: 'Selepation Cave (Year 3)',
-    weaknessAndSpell: 'Blizzard (Freeze 2×) / Slow (Life→Element)',
-    keyAttacks: 'Burrow Ambush, Sand Vortex Suction, Stone/Poison Spit, Tail Whip.',
+    weaknessAndSpell: 'Focus Attacks / Fira / Holy · Immune to Blizzard · Blizzara for Electric Jellyfish adds only',
+    keyAttacks: 'Stationary sand-breath sweep, harmless Vacuum Pull, Slow Bubble, close swipe, low-HP Jumping Shockwave, Electric Jellyfish adds.',
     tactics:
-      'Sprint outward during Sand Vortex suction, strafe perpendicular to moving burrow dust, and Freeze immediately upon resurfacing for 2× burst.',
+      'Kill Electric Jellyfish first with Blizzard (melee stuns you), embrace the harmless vacuum pull to unload Focus Attacks before backing off, and retreat to the far wall to heal safely.',
   },
   {
     id: 'boss-09',
     name: 'Lizardman King',
     category: 'Base Dungeon Boss',
     dungeon: 'Daemon’s Court (Year 3)',
-    weaknessAndSpell: 'Blizzard / Gravity · Bring Blizzara & Haste',
-    keyAttacks: 'Wide Sword Cleave, Leaping Overhead Slam, Flame Breath, Lizardman adds.',
+    weaknessAndSpell: 'Holy (Element→Life) / Focus Attacks · Resists Fire/Blizzard/Thunder',
+    keyAttacks: 'Mid-range thrust, close spin attack, ranged multi-shot volley, 2 Coeurls + 1 switch-tripping Lizardman Warrior.',
     tactics:
-      'Clear Lizardman guards first, bait the horizontal combo arc, and counter with Blizzara Freeze into heavy Focus Attacks.',
+      'Defeat the 2 Coeurls first; consider leaving the Lizardman Warrior alive to trigger arena sawblade switches that also damage the King, and attack laterally with Holy or Focus Attacks.',
   },
   {
     id: 'boss-10',
     name: 'Iron Giant',
     category: 'Base Dungeon Boss',
     dungeon: 'Mount Kilanda (Year 4)',
-    weaknessAndSpell: 'Blizzard / Thunder / Slow (Life→Element)',
-    keyAttacks: 'Colossal Sword Sweep, Overhead Cleave, Flame Pillar, Shield Bash, Bomb adds.',
+    weaknessAndSpell: 'Holy (Element→Life) / Ranged Focus Attacks + Cure',
+    keyAttacks: 'Horizontal slash, overhead cleave, ranged energy wave, spare-sword replacements (reduced by catching Area 2 Goblins), bare-handed tackle & Thunder shockwave (Graviga Cycle 2+), 2 Goblin Mages.',
     tactics:
-      'Trim Mog’s fur Short for the volcano; apply Slow to widen punish windows behind his legs and clear Bombs before self-destruct.',
+      'Trim Mog’s fur Short; clear the 2 Goblin Mages, stay just outside horizontal slash reach, optionally vent steam from arena water jars/fire pits, and punish bare-handed tackles once his swords break.',
   },
   {
     id: 'boss-11',
     name: 'Dragon Zombie',
     category: 'Base Dungeon Boss',
     dungeon: 'Conall Curach (Year 4)',
-    weaknessAndSpell: 'Mandatory Holy (Element→Life) + Fire / Fira',
-    keyAttacks: 'Bio/Poison Breath, Cursed Bite, Tail Sweep, Undead Incorporeal Phase.',
+    weaknessAndSpell: 'Mandatory Holy (Element→Life) + Cure & Clear',
+    keyAttacks: 'Off-plank breath and sweeping line attacks, spectral/incorporeal immunity, Stone Sahagin adds.',
     tactics:
-      'Cast Holy (Element first, then Life) whenever it turns spectral, flank to dodge Bio Breath, and keep Clear slotted for Poison.',
+      'Keep Stone Sahagins cleared with melee so the narrow planks stay navigable, bombard the spectral dragon with Holy (Element first, then Life!), and heal from the far end of a plank.',
   },
   {
     id: 'boss-12',
     name: 'Lich',
     category: 'Base Dungeon Boss',
     dungeon: 'Rebena Te Ra (Year 4)',
-    weaknessAndSpell: 'Mandatory Holy (Element→Life) + Firaga + Cure',
-    keyAttacks: 'Spectral Invulnerability, Teleporting -ga Spells, Graviga/Curse, Skeleton spawns.',
+    weaknessAndSpell: 'Elemental Magic (for 2 shield orbs) + Mandatory Holy (Element→Life) + optional 1st-hit Gravity',
+    keyAttacks: 'Dual-orb invulnerability shield, spectral immunity, wide Electrical Storm halo, falling rock, Cycle 2+ knockdown waves, Skeleton adds.',
     tactics:
-      'Lich ignores normal hits while ghostly—break its immunity with Holy (Element→Life), burst while solid, and dodge post-teleport Graviga.',
+      'Kill the Skeleton, cast elemental spells on BOTH arena orbs to drop Lich’s shield (Holy cannot bypass the orb shield), then break spectral immunity with Holy and retreat whenever its blue halo signals an electrical storm.',
   },
   {
     id: 'boss-13',
     name: 'Antlion',
     category: 'Base Dungeon Boss',
     dungeon: 'Lynari Desert (Year 5+)',
-    weaknessAndSpell: 'Blizzard (Freeze 2×) + Haste (Life→Cure→Cure)',
-    keyAttacks: 'Quicksand Funnel Pull, Pincer Crush, Burrow Eruption, Scorpion adds.',
+    weaknessAndSpell: 'Blizzara / Blizzaga / Focus Attacks + optional 1st-hit Gravity · Short Fur on Mog',
+    keyAttacks: 'Heavy frontal pincers, petrifying sand breath, close pincer shockwave, low-HP twin blue lasers, Scorpion adds.',
     tactics:
-      'Trim Mog’s fur Short for desert heat; run out of the sand funnel, clear Poison Scorpions, and Freeze Antlion between burrows.',
+      'Trim Mog’s fur Short; never stand in front of Antlion’s pincers or twin lasers—clear Poison Scorpions, attack from the sides/rear with Blizzaga or Focus Attacks, and back out of its pincer shockwave.',
   },
   {
     id: 'boss-14',
@@ -138,10 +138,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     spoilerAlias: 'Endgame Boss',
     category: 'Base Dungeon Boss',
     dungeon: '[[SPOILER:The Final Mountain|Mount Vellenge]] (Year 5+)',
-    weaknessAndSpell: 'Firaga / Blizzaga / Focus Attacks + Haste & Cure Ring',
-    keyAttacks: 'Gravity Shell, Rapid Shell Spin, Sweeping Core Laser, Tentacle Slam.',
+    weaknessAndSpell: 'Fira/Firaga, Blizzara/Blizzaga, Thundaga, Ranged Focus Attacks + Cure, Clear & Phoenix Downs',
+    keyAttacks: '3 Forms — Form 1: Ice/Fire Tentacles & close poison gas. Form 2: Pink Circle ground blasts & shell laser. Form 3: Tight Tentacles, Pink Circles & dense bullet spreads.',
     tactics:
-      'Avoid the sweeping laser and spinning shell, destroy or sidestep tentacles, and unload Focus Attacks and -ga spells whenever its outer shell opens to expose the core.',
+      'Form 1: clear one Tentacle and strike the head from that safe flank. Form 2: stand between the two dirt mounds, sprint out of exploding pink circles, and hug the meteor rim during the shell laser. Form 3: clear one Tentacle, stick to 2-hit combos, and dodge pink circles and bullet sprays.',
   },
 
   // 2 Final Bosses
@@ -151,11 +151,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     spoilerAlias: 'True Final Boss',
     category: 'Final Boss',
     dungeon: '[[SPOILER:Final Arena|Nest of Memories]] (Year 5+)',
-    weaknessAndSpell: 'Haste (Life→Cure→Cure) · Cure Ring · Holy / -ga Spells',
-    keyAttacks:
-      'Light Pillars, Memory Drain Beams, Teleport Slash, and [[SPOILER:Final Avatar|Mio]]-assisted energy volleys.',
+    weaknessAndSpell: 'Cure Ring + Food + 2–3 Phoenix Downs + Focus Attacks / -ga Spells (No Mog!)',
+    keyAttacks: 'Blue (left) & Red (right) flank Minions, slow tracking elemental bubbles, wide Fire ground laser.',
     tactics:
-      'Mog cannot enter [[SPOILER:Final Arena|Nest of Memories]]—rely on permanent Rings or dropped Memory Magicite. Keep moving across beam telegraphs and punish right after each teleport recovery.',
+      'Mog does not enter [[SPOILER:Final Arena|Nest of Memories]]—bring Food and Phoenix Downs. Clear both initial Minions, then fight from one flank so only the nearer respawned Minion engages while the far one stays idle; cut sharp angles past slow bubbles and stay close to Raem to slip inside its ground laser.',
   },
   {
     id: 'boss-16',
@@ -163,22 +162,22 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     spoilerAlias: 'Final Phase',
     category: 'Final Boss',
     dungeon: '[[SPOILER:Final Arena|Nest of Memories]] (Year 5+)',
-    weaknessAndSpell: 'Cure Ring · Haste · High-DEF / Status-Resist Gear · Focus Bursts',
-    keyAttacks: 'Dark-Light Arena Storms, Status Waves, Sweeping Core Beams, Teleport Strikes.',
+    weaknessAndSpell: 'Cast Cure on Memory Bubbles → ??? Magicite (Invincibility / instant -ga / Curaga) + Phoenix Downs',
+    keyAttacks: 'Memory-devouring lower mouth, descending upper body with lethal laser beams and arena projectiles.',
     tactics:
-      'Heal immediately after every arena-wide storm, stack Phoenix Downs and Ribbon/Force Ring if available, and channel full Focus Attack or -ga bursts during open-core phases.',
+      'Cast Cure on floating Memory Bubbles before Memiroa eats them to stock single-use ??? Magicite. Save ??? casts for the lowered upper body to trigger Invincibility or instant -ga nukes, stay close to avoid wide beams, and land the finishing blow when downed.',
   },
 
-  // 13 Remastered Hard Mode Bosses
+  // 13 Remastered Hard Mode Bosses (Verified against amarise FAQ #80241 & Guide Strats)
   {
     id: 'boss-17',
     name: 'Giant Crab (Hard Mode)',
     category: 'Hard Mode Boss',
     dungeon: 'Falling Leaves Path (Postgame)',
-    weaknessAndSpell: 'Thundara / Thundaga · Haste · Cure Ring',
-    keyAttacks: 'High-speed Shell Charge chains, Wide Bubble Volley, Heavy Pincer Crush.',
+    weaknessAndSpell: 'Fire (Fira/Firaga) · Immune to Thunder · Equip Thunder +2 (level) & Stop +2 (boss)',
+    keyAttacks: 'Arena-wide Thundaga (<50% HP), Slow bubbles, Stop threats, Claw shield & slam.',
     tactics:
-      'Respect the much faster Charge startup; guard or backflip laterally and counter-attack from the rear claws.',
+      'Wear Thunder +2 (and Stop +2 if available) so Thundaga cannot paralyze you; roast Giant Crab with Firaga and melee Focus Attacks rather than Thunder.',
     editionOnly: 'remastered',
   },
   {
@@ -186,10 +185,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Great Malboro',
     category: 'Hard Mode Boss',
     dungeon: 'Toadstool Forest (Postgame)',
-    weaknessAndSpell: 'Firaga / Fire Ring + Clear + Status-Resist Accessories',
-    keyAttacks: 'Upgraded Bad Breath (multi-ailment), Red-Mushroom Buffed Strikes, Heavy Tentacle Sweep.',
+    weaknessAndSpell: 'Fire (Fira/Firaga) · Equip Fire +2 (level) & Slow +2 (boss) + Clear',
+    keyAttacks: '2 Ochu minions (Slow/Poison), harmless vacuum inhalation followed by ground spikes, noxious Bad Breath.',
     tactics:
-      'Equip ailment resistance, stay off its frontal cone at all times, and burn it down with Firaga and Flame-infused Focus Attacks.',
+      'Bring Fire +2 for the Lizardman/Fire Bomb trail and Slow +2 for Great Malboro; burn the 2 Ochu minions first, punish during the harmless vacuum pull, and strafe sideways before ground spikes erupt.',
     editionOnly: 'remastered',
   },
   {
@@ -197,10 +196,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Orc Lord',
     category: 'Hard Mode Boss',
     dungeon: 'Miasma Pit (Postgame)',
-    weaknessAndSpell: 'Blizzaga / Holy Ring (optional) + Anti-Stone Gear',
-    keyAttacks: 'Massive Royal Cleave, Shockwave Leap, Reinforced High-Difficulty Orc waves.',
+    weaknessAndSpell: 'Haste (Life→Cure→Cure) + Firaga/Blizzaga/Thundaga · Equip Poison +2 & Petrify +2',
+    keyAttacks: 'Fast vertical axe swing, wide spin, Meteor casts at mid-range, Cockatrice & Orc waves, golden-sphere Self-Destruct at ~15–20% HP.',
     tactics:
-      'Clear Cockatrices en route with anti-Stone gear; in the arena, prioritize add control and Freeze Orc Lord during slam recovery.',
+      'Mandatory Petrify +2 (Heretical gear from Afternoon Fort) and Poison +2; fight at mid-range under Haste with -ga spells to bait Meteor casts, and sprint to the arena corners when Orc Lord glows gold to self-destruct.',
     editionOnly: 'remastered',
   },
   {
@@ -208,10 +207,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Goblin Lord',
     category: 'Hard Mode Boss',
     dungeon: 'The Goblin Festival (Postgame)',
-    weaknessAndSpell: 'Holy Ring (for Ghost waves) + Haste + Fast Focus Attacks',
-    keyAttacks: 'Rapid Teleport Chain, -ga Elemental Barrages, Spectral Ghost & Mage spawns.',
+    weaknessAndSpell: 'Holy (for opening 6 Shades) + Melee/Spells · Equip Curse +2 & Petrify +2 (boss; Poison +2 in level)',
+    keyAttacks: 'Opening 6-Shade bone-gate barrier (2 keys), Petrifying melee staff strikes, Curse/Slow Shades, rapid purple-orb Teleport chains.',
     tactics:
-      'Bring Holy Ring to erase Ghost waves instantly, chase Goblin Lord under Haste, and maximize Bonus Points for the 7 Goblin Festival Mimic Crystals.',
+      'With Curse +2 and Petrify +2 equipped, Goblin Lord’s staff melee deals no damage—hug him closely, ignore the two backline Shades after opening the gate, track his teleport orb, and repeat clears for the 7 random completion-pool Memory Crystals.',
     editionOnly: 'remastered',
   },
   {
@@ -219,10 +218,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Rottenheim',
     category: 'Hard Mode Boss',
     dungeon: 'Oblivion Village (Postgame)',
-    weaknessAndSpell: 'Firaga / Fire Ring + Cure Ring + Long Fur on Mog',
-    keyAttacks: 'Extended Vine Barrage, Rapid Seed Storm, Wide Flame Breath, Poison spores.',
+    weaknessAndSpell: 'Fire (Fira/Firaga) + Cure + Long Fur on Mog · Equip Ice +2 & Poison +2',
+    keyAttacks: 'Instant close-range icy vortex, right-shoulder needle barrage, 2 respawning Carrion Worm adds (Paralyze/Poison).',
     tactics:
-      'Maintain constant lateral movement around its trunk and chain Fire bursts between Vine Lashes.',
+      'Equip Ice +2 and Poison +2 so Rottenheim’s icy vortex and Worm poison cannot lock you down; burn the 2 Carrion Worms first, sidestep the shoulder needle barrage, and chain Fira/Firaga.',
     editionOnly: 'remastered',
   },
   {
@@ -230,10 +229,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Jack Moschet & Maggie',
     category: 'Hard Mode Boss',
     dungeon: 'Dinner Party (Postgame)',
-    weaknessAndSpell: 'Gravity Ring / Blizzaga + Holy Ring (crowd stun)',
-    keyAttacks: 'Unkillable Maggie support spells, Respawning Ghost Tonberries, Jack’s Hammer Shockwaves.',
+    weaknessAndSpell: 'Melee Focus Attacks / Combos (resists most magic; Holy usable) · Equip Curse +2 & Ice +2',
+    keyAttacks: 'Unkillable Ghost Tonberries (Phase 1), Unkillable Maggie casting Curse & Holyga (Phase 2), Jack’s purple-ring Ground Pound & Ice Breath.',
     tactics:
-      'Maggie and the Ghost Tonberries CANNOT be permanently defeated here—kite them cleanly and focus 100% of your burst damage onto Jack Moschet.',
+      'Ghost Tonberries and Maggie CANNOT be killed—wear Curse +2 and Ice +2, sprint outside Jack’s purple Ground Pound ring, and unload melee Focus Attacks on Jack during his slow Ice Breath.',
     editionOnly: 'remastered',
   },
   {
@@ -241,10 +240,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Ice Golem',
     category: 'Hard Mode Boss',
     dungeon: 'Frozen Sluice (Postgame)',
-    weaknessAndSpell: 'Firaga / Fire Ring + Thundaga + Long Fur on Mog',
-    keyAttacks: 'Frost Rocket Fist, Cryo Sweeping Beam, Freeze Stomp, Heavy Frontal Guard.',
+    weaknessAndSpell: 'Fire (Fira/Firaga) · Equip Ice +2 (level) & Slow +2 (boss) · Long Fur on Mog',
+    keyAttacks: '2 Red Gigas adds, wide Freezing Blue Laser, close Slow fumes & arm spin, straight-line Fist Missiles.',
     tactics:
-      'Use Fire to melt dungeon ice walls and burn through Ice Golem’s high DEF; vanish or flank tightly during its Cryo Beam.',
+      'Use Fire 3× to melt dungeon ice barriers (drops Stone Marker/Electrum); equip Ice +2 (and Slow +2 for Ice Golem), burn down both Red Gigas adds first with Fira/Firaga, stay outside the freezing laser, and stop moving briefly to let Fist Missiles pass.',
     editionOnly: 'remastered',
   },
   {
@@ -252,10 +251,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Abyss Worm',
     category: 'Hard Mode Boss',
     dungeon: 'Pale Cave (Postgame)',
-    weaknessAndSpell: 'Blizzaga (Freeze 2×) + Anti-Thunder / Anti-Stone Gear',
-    keyAttacks: 'High-pull Vortex Suction, Rapid Burrow Chains, Thunder/Stone Breath.',
+    weaknessAndSpell: 'Focus Attacks / Fira (Blizzard-resistant!) · Blizzara for 3 Electric Jellyfish adds · Equip Thunder +2 & Ice +2',
+    keyAttacks: 'Stationary crimson breath, harmless Vacuum Pull, Slow Bubble, close Ground Pound, 3 Electric Jellyfish adds.',
     tactics:
-      'Keep Haste active to escape Abyss Worm’s stronger Vortex pull and punish every resurfacing with Blizzaga Freeze.',
+      'Eliminate the 3 Electric Jellyfish immediately with Blizzara/Blizzaga, then hug the right wall to dodge crimson breath and Slow Bubbles; embrace the harmless vacuum pull to land melee/spell bursts before backing off to heal.',
     editionOnly: 'remastered',
   },
   {
@@ -263,10 +262,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Lizard Queen',
     category: 'Hard Mode Boss',
     dungeon: 'Afternoon Fort (Postgame)',
-    weaknessAndSpell: 'Blizzaga / Gravity Ring + Cure Ring',
-    keyAttacks: 'High-speed Cleave Combos, Flame Breath Sweep, Heavy Leap Slam, Elite Lizard adds.',
+    weaknessAndSpell: 'Thundara (for Lamia adds) + Conservative 1–2 Hit Focus Combos · Equip +2 Elemental (Fire +2 for boss)',
+    keyAttacks: 'Lethal gauntlet impale thrust, sweeping spin, 5-arrow spread, shield guard, 2 Coeurls + respawning Firaga-casting Purple Lamias.',
     tactics:
-      'Farm Afternoon Fort early for Cursed Robe/Guard (enables Heretical anti-Stone gear); keep adds thinned and punish post-leap openings.',
+      'Wear Fire +2; clear the 2 non-respawning Coeurls and stun respawning Lamias with Thundara, sidestep her lethal gauntlet impale telegraph, and farm Cursed Robe/Guard completion scrolls for +2 Petrify gear.',
     editionOnly: 'remastered',
   },
   {
@@ -274,10 +273,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Red Giant',
     category: 'Hard Mode Boss',
     dungeon: 'Misty Mount Kilanda (Postgame)',
-    weaknessAndSpell: 'Blizzaga + Slow + Short Fur on Mog',
-    keyAttacks: 'Colossal Flame Cleave, Reinforced Sword Strikes (if goblins reach boss), Shield Charge.',
+    weaknessAndSpell: 'Haste + Blizzara (freezes Behemoth add & damages boss) · Equip Thunder +2 · Short Fur on Mog',
+    keyAttacks: 'Long-range blade whirlwinds, close vertical/horizontal sword slashes, Behemoth minion, bare-handed electrifying ground pound, 4-orb Thunder ring & slow tackle.',
     tactics:
-      'Intercept all three sword-carrying goblins in the dungeon before entering the arena so Red Giant is not reinforced; slow him and stay behind his knees.',
+      'Intercept all 3 sword-carrying Goblins in Area 2 so Red Giant cannot replace his broken sword; wear Thunder +2, stay close to avoid blade whirlwinds, freeze the Behemoth with Blizzara, and punish his slow bare-handed tackles.',
     editionOnly: 'remastered',
   },
   {
@@ -285,10 +284,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Green Dragon',
     category: 'Hard Mode Boss',
     dungeon: 'Foggy Swamp (Postgame)',
-    weaknessAndSpell: 'Holy Ring + Firaga + Anti-Poison / Anti-Fire Gear',
-    keyAttacks: 'Venom & Flame Breath sweeps, Spectral Undead shifts, Heavy Tail Slam.',
+    weaknessAndSpell: 'Haste + Fira/Firaga (Weak to Fire; NOT spectral—no Holy needed!) · Equip Fire +2 (level) → Poison +2 & Petrify +2 (boss)',
+    keyAttacks: 'Wide Poison breath, Petrifying Stone laser, wing whirlwind (far), close bites/sweeps (near; safe past plank midpoint). No Sahagin adds.',
     tactics:
-      'Drop its ghostly immunity with Holy, stay clear of its front breath arcs, and farm Foggy Swamp for Futsu no Mitama (+7 STR), Holy Ring, and Selkie Ultimate scrolls.',
+      'Swap from Fire +2 (level) to Poison +2 and Petrify +2 before the boss; Green Dragon is corporeal and vulnerable to Fire—stay past the plank midpoint when it closes in and spam Haste + Fira between ranged telegraphs.',
     editionOnly: 'remastered',
   },
   {
@@ -296,10 +295,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Antlion (Hard Mode)',
     category: 'Hard Mode Boss',
     dungeon: 'Moonlit Desert (Postgame)',
-    weaknessAndSpell: 'Blizzaga (Freeze 2×) + Haste + Short Fur on Mog',
-    keyAttacks: 'Massive Quicksand Pull, Rapid Burrow Ambush, High-damage Pincer Crush, Cactuar/Scorpion adds.',
+    weaknessAndSpell: 'Haste + Fira/Firaga · Equip Ice +2 · Short Fur on Mog',
+    keyAttacks: '3 pre-boss Cactuar waves (Tiny → regular → Gigantuar), fast Flower Cactuar add (Blizzara & needle shower), high-speed pincer/breath/shockwave attacks.',
     tactics:
-      'Clear Cactuar waves to uncover the boss, maintain Haste against the stronger quicksand pull, and farm here for Gravity Ring and Lilty Ultimate scrolls.',
+      'Equip Ice +2 against Gigantuar Blizzaga and Flower Cactuar Blizzara; eliminate the Flower Cactuar assistant immediately with Haste + Fira, stay off Antlion’s front arc, and bring food so you do not break Haste to heal.',
     editionOnly: 'remastered',
   },
   {
@@ -307,10 +306,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Testament',
     category: 'Hard Mode Boss',
     dungeon: 'Rainy Ruins (Postgame)',
-    weaknessAndSpell: 'Mandatory Holy Ring (or Element→Life) + Cure Ring + Haste + Heretical / Ribbon Gear',
-    keyAttacks: 'Rapid Spectral Phase Shifts, Graviga, Stop/Curse Storms, Multi-Elemental Beams, Reanimated Guardians.',
+    weaknessAndSpell: 'Mandatory Holy Ring (or Element→Life) + Blizzara/Thundara (Death Knight) · Level: Stop +2, Slow +2 & Gravity; Boss: swap to matching +2 elemental resist',
+    keyAttacks: 'Dual-orb invulnerability force field, spectral immunity, Firaga / Blizzaga / Thundaga (casts all three -aga spells, favoring two per run), Death Knight protector.',
     tactics:
-      'FFCC Remastered’s ultimate superboss (unlocks Caravan of Great Might). Keep Holy Ring ready to break spectral immunity instantly, wear anti-Stone/Curse gear, and maximize Bonus Points for Meteor Ring and 7 Rainy Ruins Memory Crystals.',
+      'FFCC Remastered’s ultimate superboss (unlocks Caravan of Great Might). Paralyze/freeze the Death Knight first, hit both glowing orbs with magic to drop Testament’s force field, break spectral immunity with Holy, swap into +2 elemental resist for its favored -aga spells, and push high Bonus Points for the random Table D completion pool (Meteor Ring + 7 Memory Crystals).',
     editionOnly: 'remastered',
   },
 ];

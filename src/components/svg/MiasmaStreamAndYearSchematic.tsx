@@ -32,10 +32,10 @@ export function MiasmaStreamAndYearSchematic({
     w: number;
     accent: string;
   }[] = [
-    { id: 'y1', stopId: 'wt-01-river-belle', title: 'Year 1 · Tipa Peninsula', sub: 'River Belle · Mushroom · Mine', badge: 'Create 4 Trade Houses!', x: 18, y: 48, w: 222, accent: 'var(--accent-myrrh)' },
-    { id: 'y2', stopId: 'wt-04-goblin-wall', title: 'Year 2 · Downs & Fum', sub: 'Goblin · Tida · Manor · Sluice', badge: 'Clear Sluice (Drought!)', x: 256, y: 48, w: 222, accent: 'var(--accent-chalice)' },
-    { id: 'y3', stopId: 'wt-08-selepation-cave', title: 'Year 3 · Alfitaria Vale', sub: 'Selepation · Daemon’s Court', badge: 'Cycle 1–2 Scroll Guard', x: 494, y: 48, w: 222, accent: 'var(--accent-magicite)' },
-    { id: 'y4', stopId: 'wt-10-kilanda', title: 'Year 4 · Veo Lu & Rebena', sub: 'Kilanda · Curach · Rebena', badge: 'Missing Princess (100k)', x: 732, y: 48, w: 210, accent: 'var(--accent-danger)' },
+    { id: 'y1', stopId: 'wt-01-river-belle', title: 'Year 1 · Tipa & Downs', sub: 'River Belle · Mushroom · Mine', badge: 'Create 4 Trade Houses!', x: 18, y: 48, w: 222, accent: 'var(--accent-myrrh)' },
+    { id: 'y2', stopId: 'wt-04-goblin-wall', title: 'Year 2 · Vale & Veo Lu', sub: 'Goblin · Tida · Manor · Sluice', badge: 'Alfitaria · Shella · Sluice', x: 256, y: 48, w: 222, accent: 'var(--accent-chalice)' },
+    { id: 'y3', stopId: 'wt-08-selepation-cave', title: 'Year 3 · Plains of Fum', sub: 'Selepation · Daemon’s Court', badge: 'Cycle 1–2 Scroll Guard', x: 494, y: 48, w: 222, accent: 'var(--accent-magicite)' },
+    { id: 'y4', stopId: 'wt-10-kilanda', title: 'Year 4 · Kilanda & Rebena', sub: 'Kilanda · Curach · Rebena', badge: 'Missing Princess (100k)', x: 732, y: 48, w: 210, accent: 'var(--accent-danger)' },
     { id: 'y5', stopId: 'wt-13-lynari-desert', title: 'Year 5 · Lynari Desert', sub: 'Thunder→Grav→Fire→Blizz→Holy', badge: 'UNKNOWN ELEMENT PUZZLE', x: 18, y: 174, w: 294, accent: 'var(--accent-chalice)' },
     { id: 'y6', stopId: 'wt-14-mount-vellenge', title: finaleTitle, sub: 'Cycle 1 Only · No Myrrh Tree', badge: 'Yr 12/13 Alchemist Scrolls!', x: 334, y: 174, w: 300, accent: 'var(--accent-myrrh)' },
     {

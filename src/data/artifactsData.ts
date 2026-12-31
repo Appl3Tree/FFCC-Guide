@@ -7,42 +7,42 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Fire Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent Fire command without needing dungeon Fire Magicite.',
-    bestSource: 'Mount Kilanda (Cycle 1–3), Mine of Cathuriges (Cycle 2–3), Moschet Manor (Cycle 2–3).',
+    bestSource: 'Mount Kilanda (Cycles 1–3: Ogre monster drop or boss reward sets; also Misty Mount Kilanda chest in Remastered).',
   },
   {
     id: 'art-02',
     name: 'Blizzard Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent Blizzard command (Freeze triggers 2× follow-up hit damage).',
-    bestSource: 'Veo Lu Sluice (Cycle 1–3), Conall Curach (Cycle 1–3), Moschet Manor (Cycle 2–3).',
+    bestSource: 'Veo Lu Sluice (Cycles 1–3: Griffin monster drop or boss reward sets; also Foggy Swamp chest in Remastered).',
   },
   {
     id: 'art-03',
     name: 'Thunder Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent Thunder command (chance to Paralyze targets).',
-    bestSource: 'Selepation Cave (Cycle 1–3), Goblin Wall (Cycle 2–3), Daemon’s Court (Cycle 2–3).',
+    bestSource: 'Selepation Cave (Cycles 1–3: dungeon chest or boss reward sets).',
   },
   {
     id: 'art-04',
     name: 'Cure Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent Cure command for reliable healing and solo Haste (Life→Cure→Cure) fusion.',
-    bestSource: 'Rebena Te Ra (Cycle 1–3), Tida (Cycle 2–3), Veo Lu Sluice (Cycle 2–3).',
+    bestSource: 'Conall Curach (Cycles 1–3: dungeon chest or boss reward sets; also Miasma Pit chest in Remastered).',
   },
   {
     id: 'art-05',
     name: 'Life Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent Life (Raise) command; mandatory solo enabler for Holy, Slow, Haste, and Stop.',
-    bestSource: 'Rebena Te Ra (Cycle 1–3), Lynari Desert (Cycle 1–3), Conall Curach (Cycle 2–3).',
+    bestSource: 'Conall Curach (Cycle 3 top boss reward set, 301+ solo; also Foggy Swamp chest in Remastered).',
   },
   {
     id: 'art-06',
     name: 'Gravity Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent 1-slot Gravity (grounds flyers; deals 50%/25%/10% HP damage by resistance).',
-    bestSource: 'Moonlit Desert (Hard Mode boss reward; also listed at Misty Mount Kilanda).',
+    bestSource: 'Moonlit Desert (Area 1 west cave chest) or Misty Mount Kilanda (Area 1 west-spur chest) — chance-based Hard Mode dungeon Artifact chest pickup, NOT a guaranteed boss clear drop.',
     editionOnly: 'remastered',
   },
   {
@@ -50,7 +50,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Holy Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent 1-slot Holy (instantly exposes ghosts, Lich, and Testament without fusing).',
-    bestSource: 'Foggy Swamp (Hard Mode boss reward; also listed at Miasma Pit).',
+    bestSource: 'Foggy Swamp (Area 2 first left-fork chest) or Miasma Pit (Area 2 east catwalk chest) — chance-based Hard Mode dungeon Artifact chest pickup, NOT a guaranteed boss clear drop.',
     editionOnly: 'remastered',
   },
   {
@@ -58,7 +58,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Meteor Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent 1-slot Meteor (the ONLY way to cast Meteor in FFCC; not a Spell Fusion).',
-    bestSource: 'Rainy Ruins (Hard Mode high-score boss reward pool).',
+    bestSource: 'Rainy Ruins (random high-score/luck completion reward pool Table D — NOT a dungeon chest artifact; no exact verified score threshold).',
     editionOnly: 'remastered',
   },
 
@@ -119,7 +119,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Sun Pendant',
     category: 'Heart Pendant',
     effect: '+1 Max Heart (completes the 12-Heart cap).',
-    bestSource: 'Rebena Te Ra, Lynari Desert, Mount Kilanda (Cycle 3).',
+    bestSource: 'Lynari Desert (Cycle 3 top boss reward set, 226+ solo; also Misty Mount Kilanda chest in Remastered).',
   },
 
   // 3 Remastered Top-Stat Artifacts
@@ -128,7 +128,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Futsu no Mitama',
     category: 'Top Stat',
     effect: 'STR +7 · Highest single Strength Artifact; raises permanent STR Artifact cap from +50 to +57.',
-    bestSource: 'Foggy Swamp (Hard Mode boss reward).',
+    bestSource: 'Foggy Swamp (Area 2 long southern reed-path chest) — chance-based Hard Mode dungeon Artifact chest pickup, NOT a boss completion scroll.',
     editionOnly: 'remastered',
   },
   {
@@ -136,7 +136,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Royal Crown',
     category: 'Top Stat',
     effect: 'DEF +3 · Raises permanent Defense Artifact cap from +35 to +38.',
-    bestSource: 'Misty Mount Kilanda (Hard Mode boss reward).',
+    bestSource: 'Misty Mount Kilanda (Area 2 northeast chest by the eastern boss entrance) — chance-based Hard Mode dungeon Artifact chest pickup, NOT a boss completion scroll.',
     editionOnly: 'remastered',
   },
   {
@@ -144,7 +144,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Stardust Rod',
     category: 'Top Stat',
     effect: 'MAG +4 · Together with the 3 new Rings, raises permanent Magic Artifact cap from +82 to +89.',
-    bestSource: 'Miasma Pit (Hard Mode boss reward).',
+    bestSource: 'Miasma Pit (Area 3 final-platform east spur chest) — chance-based Hard Mode dungeon Artifact chest pickup, NOT a boss completion scroll.',
     editionOnly: 'remastered',
   },
 ];

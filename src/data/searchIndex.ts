@@ -196,7 +196,7 @@ function buildCoreSearchDocs(): SearchDoc[] {
         tab: 'walkthrough',
         title: `${hd.name} (Hard Mode)`,
         subtitle: `Base: ${hd.baseCounterpart} · Boss: ${hd.boss}`,
-        body: `${hd.mechanic} Drops: ${hd.signatureDrops}`,
+        body: `Resist: ${hd.recommendedResistances}. ${hd.routeSteps.join(' ')} Chests/Enemies: ${hd.chestAndEnemyDrops} Artifacts: ${hd.dungeonArtifacts} Completion Pool: ${hd.completionPool} Memory Crystals: ${hd.memoryCrystals}`,
         yearId: 'postgame',
         stopId: hd.id,
         editionOnly: 'remastered',

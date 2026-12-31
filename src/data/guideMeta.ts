@@ -17,10 +17,10 @@ export const YEAR_META: {
   highlight?: string;
   editionOnly?: 'remastered';
 }[] = [
-  { id: 'year1', order: 1, label: 'Year 1: Tipa Peninsula', shortLabel: 'Year 1', dungeons: 'River Belle · Mushroom · Cathuriges', highlight: 'CREATE 4 TRADES DAY 1!' },
-  { id: 'year2', order: 2, label: 'Year 2: Iron Mine Downs & Fum', shortLabel: 'Year 2', dungeons: 'Goblin Wall · Tida · Manor · Sluice', highlight: 'CLEAR SLUICE FOR JEGON' },
-  { id: 'year3', order: 3, label: 'Year 3: Vale of Alfitaria', shortLabel: 'Year 3', dungeons: 'Selepation Cave · Daemon’s Court', highlight: 'CYCLE 1–2 SCROLL CHECK' },
-  { id: 'year4', order: 4, label: 'Year 4: Veo Lu & Rebena', shortLabel: 'Year 4', dungeons: 'Kilanda · Conall Curach · Rebena Te Ra', highlight: 'MISSING PRINCESS CHAIN' },
+  { id: 'year1', order: 1, label: 'Year 1: Tipa & Iron Mine Downs', shortLabel: 'Year 1', dungeons: 'River Belle · Mushroom · Cathuriges', highlight: 'CREATE 4 TRADES DAY 1!' },
+  { id: 'year2', order: 2, label: 'Year 2: Tipa, Vale & Veo Lu', shortLabel: 'Year 2', dungeons: 'Goblin Wall · Tida · Manor · Sluice', highlight: 'VALE & VEO LU ROUTE' },
+  { id: 'year3', order: 3, label: 'Year 3: Plains of Fum', shortLabel: 'Year 3', dungeons: 'Selepation Cave · Daemon’s Court', highlight: 'CYCLE 1–2 SCROLL CHECK' },
+  { id: 'year4', order: 4, label: 'Year 4: Kilanda & Rebena Plains', shortLabel: 'Year 4', dungeons: 'Kilanda · Conall Curach · Rebena Te Ra', highlight: 'MISSING PRINCESS CHAIN' },
   { id: 'year5', order: 5, label: 'Year 5+: Lynari & Finale', shortLabel: 'Year 5+', dungeons: 'Lynari Desert & Final Region', highlight: '5-SPELL UNKNOWN ELEMENT' },
   { id: 'postgame', order: 6, label: 'Postgame: 13 Hard Dungeons', shortLabel: 'Hard Mode', dungeons: 'Rainy Ruins · Kilanda · Swamp · Desert', highlight: 'METEOR RING & 27 MIMICS', editionOnly: 'remastered' },
 ];
@@ -72,7 +72,7 @@ export const NAV_TABS: {
 
 export const CARAVAN_GATES: { id: string; label: string; requiredIds: string[] }[] = [
   { id: 'gate-y1', label: 'Year 1 Tipa Peninsula Cleared', requiredIds: ['wt-01-river-belle', 'wt-02-mushroom-forest', 'wt-03-cathuriges'] },
-  { id: 'gate-sluice', label: 'Veo Lu Sluice Drought Restored', requiredIds: ['wt-07-veo-lu-sluice'] },
+  { id: 'gate-sluice', label: 'Veo Lu Sluice Cleared (6 Pumpflowers in Yr 5+)', requiredIds: ['wt-07-veo-lu-sluice'] },
   { id: 'gate-cycle2', label: 'Cycle 1–2 Scroll Cutoff Guarded', requiredIds: ['pk-cycle2-scrolls'] },
   { id: 'gate-unknown', label: 'Lynari 5-Spell Unknown Element', requiredIds: ['wt-13-lynari-desert'] },
   { id: 'gate-alchemist', label: 'Alchemist Yr 12 Force Ring & Yr 13 Ultima', requiredIds: ['pk-alch-r11-force-ring', 'pk-alch-r12-greatest-weapon'] },

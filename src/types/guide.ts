@@ -91,8 +91,12 @@ export interface HardDungeonEntry {
   name: string;
   baseCounterpart: string;
   boss: string;
-  mechanic: string;
-  signatureDrops: string;
+  recommendedResistances: string;
+  routeSteps: string[];
+  chestAndEnemyDrops: string;
+  dungeonArtifacts: string;
+  completionPool: string;
+  memoryCrystals: string;
 }
 
 export interface ArtifactHighlightEntry {
