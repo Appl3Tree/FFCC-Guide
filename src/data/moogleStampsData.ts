@@ -265,7 +265,7 @@ export const MEMORY_CRYSTAL_GROUPS: MemoryCrystalGroup[] = [
     count: '7 / 27 in-game',
     crystals:
       'Sol Racht (Lilty ♂, Table A only) · Hurdy (Clavat ♂) · Bal Dat (Selkie ♂) · Black Knight (Lilty ♂) · Lulie (Clavat ♀) · Leonamiel (Yuke ♀) · Princess Fiona (Clavat ♀)',
-    notes: 'One random table is offered per clear; choose one reward. High-score Table D offers Meteor Ring, Lulie, Leonamiel, and Princess Fiona (no numeric Bonus Point threshold is published; higher scores improve your odds but do not guarantee it). Table C lists Memory Crystals: Lulie, Black Knight, Leonamiel, and Princess Fiona (some English tables list Hurdy instead of Lulie — not confirmed across all guides). The seven crystals span Tables A–D, including Table A for Sol Racht.',
+    notes: 'One random table is offered per clear; choose one reward. Table A includes Sol Racht and Hurdy. High-score Table D offers Meteor Ring, Lulie, Leonamiel, and Princess Fiona (no fixed Bonus Point threshold is published; higher scores improve your odds but do not guarantee it). Table C lists Memory Crystals: Lulie, Black Knight, Leonamiel, and Princess Fiona (whether slot 1 is Lulie or Hurdy is not confirmed). The seven crystals span Tables A–D.',
   },
   {
     id: 'mc-goblin-festival',

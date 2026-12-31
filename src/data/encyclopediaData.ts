@@ -309,7 +309,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknessAndSpell: 'Mandatory Holy Ring (or Element→Life) + Blizzara/Thundara (Death Knight) · Level: Stop +2, Slow +2 & Gravity; Boss: swap to matching +2 elemental resist',
     keyAttacks: 'Dual-orb invulnerability force field, ghostly form, Firaga / Blizzaga / Thundaga (casts all three -aga spells, favoring two per run), Death Knight protector.',
     tactics:
-      'Freeze or paralyze the Death Knight first. Cast magic on both glowing orbs to drop Testament’s shield, then use Holy and equip +2 resistance to its favored elements. Choose one reward per clear from the offered table: Table A holds Sol Racht; Table C offers Memory Crystals: Lulie, Black Knight, Leonamiel, and Princess Fiona (some English tables list Hurdy instead of Lulie — not confirmed across all guides); and high-score Table D offers Meteor Ring, Lulie, Leonamiel, or Princess Fiona (no numeric Bonus Point cutoff is published).',
+      'Freeze or paralyze the Death Knight first. Cast magic on both glowing orbs to drop Testament’s shield, then use Holy and equip +2 resistance to its favored elements. Choose one reward per clear from the offered table: Table A holds Sol Racht and Hurdy; Table C offers Memory Crystals: Lulie, Black Knight, Leonamiel, and Princess Fiona (whether slot 1 is Lulie or Hurdy is not confirmed); and high-score Table D offers Meteor Ring, Lulie, Leonamiel, or Princess Fiona (no fixed Bonus Point cutoff is published).',
     editionOnly: 'remastered',
   },
 ];

@@ -70,7 +70,7 @@ export const FAMILY_TRADES: FamilyTradeEntry[] = [
     mandatoryFor100: true,
     roleSummary: 'Awards 1 unique crafting scroll per annual production rank (Ranks 1–12 across Years 2–13).',
     rankProgression:
-      'Rank 0 (Yr 1) → Rank 3 Flame Armor / Flame Craft (Yr 4) → Rank 6 Frost Craft (Yr 7) → Rank 11 Ring of Invincibility (Yr 12) → Rank 12 Greatest Weapon (Yr 13).',
+      'Rank 0 (Yr 1) → Rank 3 Flame Craft (Yr 4) → Rank 6 Frost Craft (Yr 7) → Rank 11 Ring of Invincibility (Yr 12) → Rank 12 Greatest Weapon (Yr 13).',
     criticalTip:
       'KEY TRADE & MISSABLE: Talk ONLY to the Alchemist father once each year (and speak a second time to claim that year’s scroll). Do NOT reply to family letters or talk to siblings on your Alchemist so your bond does not max out early, and never advance to Rank 12 without claiming Ring of Invincibility at Rank 11.',
   },
@@ -141,10 +141,10 @@ export const ALCHEMIST_LADDER: AlchemistRankEntry[] = [
   { calendarYear: 'Year 1', rank: 0, scrollName: 'None (Create Alchemist & talk to father in Year 1)' },
   { calendarYear: 'Year 2', rank: 1, scrollName: 'Iron Armor' },
   { calendarYear: 'Year 3', rank: 2, scrollName: 'Warrior’s Weapon' },
-  { calendarYear: 'Year 4', rank: 3, scrollName: 'Flame Craft / Flame Armor (Japanese: ほのおのさいく). Check the name in your Remastered inventory.' },
+  { calendarYear: 'Year 4', rank: 3, scrollName: 'Flame Craft' },
   { calendarYear: 'Year 5', rank: 4, scrollName: 'Clockwork' },
   { calendarYear: 'Year 6', rank: 5, scrollName: 'Mythril Armor' },
-  { calendarYear: 'Year 7', rank: 6, scrollName: 'Frost Craft (Japanese: れいきのさいく). Check the name in your Remastered inventory.' },
+  { calendarYear: 'Year 7', rank: 6, scrollName: 'Frost Craft' },
   { calendarYear: 'Year 8', rank: 7, scrollName: 'Lightning Craft' },
   { calendarYear: 'Year 9', rank: 8, scrollName: 'Master’s Weapon' },
   { calendarYear: 'Year 10', rank: 9, scrollName: 'Ring of Light' },
