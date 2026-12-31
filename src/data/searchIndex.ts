@@ -163,7 +163,7 @@ function buildCoreSearchDocs(): SearchDoc[] {
     const sharedExtras = [
       stop.yearLabel,
       stop.regionAndStream,
-      stop.hotspots,
+      stop.hotspots ?? '',
       stop.cutoffWarning ?? '',
       stop.editionDelta?.remastered ?? '',
       stop.editionDelta?.gcn2003 ?? '',
@@ -369,7 +369,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             id: `family-${trade.id}`,
             tab: 'tribes-crafting',
             title: `${trade.name} Family Trade`,
-            subtitle: trade.mandatoryFor100 ? 'Mandatory 100% Production Trade' : 'Optional Food Trade',
+            subtitle: trade.mandatoryFor100 ? 'Key Trade for Crafting' : 'Optional Food Trade',
             body: `${trade.roleSummary} ${trade.rankProgression} ${trade.criticalTip}`,
             stopId: trade.id,
           }),
@@ -380,7 +380,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
         makeDoc({
           id: 'alchemist-ladder',
           tab: 'tribes-crafting',
-          title: 'Alchemist Yearly Scroll Ladder (Year 1 / Rank 0 → Year 13 / Rank 12)',
+          title: 'Alchemist Scrolls by Year (Years 1–13, Ranks 0–12)',
           subtitle: 'Flame Armor (Rank 3) · Ring of Invincibility (Rank 11) · Greatest Weapon (Rank 12)',
           body: tribesMod.ALCHEMIST_LADDER.map(
             (r) => `${r.calendarYear} Rank ${r.rank}: ${r.scrollName} ${r.missableWarning ?? ''}`,
@@ -400,7 +400,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
         }),
       );
 
-      // Trophies & GameCube RA #3885
+      // Trophies & GameCube RetroAchievements
       for (const tr of achievementsMod.PS4_TROPHIES) {
         docs.push(
           makeDoc({
@@ -420,11 +420,11 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
         makeDoc({
           id: 'gc-retroachievements-3885',
           tab: 'achievements',
-          title: `GameCube RetroAchievements Set #${ra.gameId}`,
-          subtitle: `${ra.achievements} Achievements · ${ra.points} pts · ${ra.missableCount} Missable`,
+          title: 'GameCube RetroAchievements',
+          subtitle: `${ra.achievements} achievements · ${ra.points} points · ${ra.missableCount} missable`,
           body: [
             ra.title,
-            ...ra.subsets.map((s) => `${s.name} (#${s.id}): ${s.detail}`),
+            ...ra.subsets.map((s) => `${s.name}: ${s.detail}`),
             ...ra.platformNotes,
           ].join(' '),
           stopId: 'gc-retroachievements-3885',

@@ -16,7 +16,7 @@ export const PS4_TROPHIES: TrophyEntry[] = [
     grade: 'Silver',
     officialDesc: 'Felled the world’s strongest monster.',
     exactRequirement:
-      'Defeat Testament, the boss of the postgame Hard Mode dungeon Rainy Ruins (High-Difficulty Rebena Te Ra). Stacks with New Journeys if cleared first.',
+      'Defeat Testament in Rainy Ruins, the Hard Mode version of Rebena Te Ra. If this is your first Hard Mode clear, you’ll also earn New Journeys.',
     editionOnly: 'remastered',
   },
   {
@@ -92,18 +92,16 @@ export const PS4_TROPHY_SUMMARY = {
   bronze: 5,
   psnPoints: 315,
   missableCount: 0,
-  note: 'PS4 Remastered is a Non-Platinum 100% trophy list (9 trophies / 315 PSN pts). No conventional NG+ lockout exists—postgame unlocks all 13 Hard Mode dungeons, and every Artifact and event chain can be finished on the same save.',
+  note: 'These 9 trophies are worth 315 PlayStation Network points, with no Platinum. After the ending, you can tackle all 13 Hard Mode dungeons and finish collecting Artifacts and seeing trophy events on the same save.',
 };
 
 export const GAMECUBE_RA_SUMMARY = {
-  gameId: 3885,
   title: 'Final Fantasy Crystal Chronicles (Nintendo GameCube)',
   achievements: 135,
   points: 945,
   retroPoints: 5722,
   retroRatio: '6.06×',
   missableCount: 18,
-  authors: 'blendedsea & SlashTangent (+1 contributor)',
   subsets: [
     {
       id: '9371',
@@ -111,7 +109,7 @@ export const GAMECUBE_RA_SUMMARY = {
       name: 'Multiplayer Subset',
       points: 170,
       detail:
-        'Official co-op subset (170 pts) built for a fresh Multiplayer Mode caravan save using GBA Link Cable / emulator co-op.',
+        'Start a new caravan in Multiplayer Mode and play together using Game Boy Advance Link Cables or an emulator.',
     },
     {
       id: '9401',
@@ -119,13 +117,13 @@ export const GAMECUBE_RA_SUMMARY = {
       name: 'Rare Drops & Crafts Subset',
       points: null,
       detail:
-        'Official completionist subset targeting rare Cycle-specific drops and exhaustive Tipa trade crafting.',
+        'Find rare drops in specific Dungeon Cycles and make gear using all of Tipa’s crafting trades.',
     },
   ],
   platformNotes: [
-    'Remastered Edition (PS4 · Switch · Android): 9-trophy non-Platinum milestone list, 13 postgame Hard Mode dungeons, 79 Artifacts, 27+8 Memory Crystals, and Tipa Storage Mog.',
-    'iOS Withdrawal Notice (Jan/Feb 2025): Square Enix permanently delisted and shut down the iOS edition of FFCC Remastered after an unfixable purchased-content bug; PS4, Switch, and Android remain unaffected.',
-    'Online Cross-Play Caveat: Remastered supports online dungeon cross-play, but every player keeps an independent local save and ONLY the dungeon host receives the Myrrh drop and story progression (no shared cross-device saves).',
-    'GameCube Original (2003 / 2004): 1–4p local couch co-op on a shared Memory Card caravan via GBA Link Cables, 73 Artifacts, 9 Blazin’ Caravans GBA stamp tracks, and RetroAchievements Set #3885.',
+    'Remastered (PS4, Switch, and Android) has 9 PlayStation trophies with no Platinum, 13 Hard Mode dungeons after the ending, 79 Artifacts, 35 Memory Crystals (27 in the game and 8 sold separately), and the Storage Mog in Tipa.',
+    'The iOS edition was removed in January and February 2025 because purchased content stopped working. This did not affect PS4, Switch, or Android.',
+    'In Remastered, you can play dungeons online across platforms. Each player keeps a separate save, and only the host gets the Myrrh drop and advances their story.',
+    'GameCube (2003 / 2004) has 73 Artifacts, 9 Blazin’ Caravans courses unlocked with stamps, and RetroAchievements. Up to four people can play on one Memory Card save using Game Boy Advance Link Cables.',
   ],
 };

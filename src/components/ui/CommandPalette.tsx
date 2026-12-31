@@ -163,7 +163,7 @@ export function CommandPalette({
               setQuery(e.target.value);
               setActiveIndex(0);
             }}
-            placeholder="Search Unknown Element, Alchemist, Force Ring, Rainy Ruins, Holy, Moogle Stamp…"
+            placeholder="Search for a dungeon, item, spell, or character…"
             aria-label="Search Crystal Chronicles guide"
             className="w-full rounded-lg bg-transparent px-1 py-0.5 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)]"
           />
@@ -184,8 +184,8 @@ export function CommandPalette({
               aria-live="polite"
               className="px-4 py-8 text-center text-sm text-[var(--ink-muted)]"
             >
-              No matches for &ldquo;{query}&rdquo;. Try &ldquo;Lynari&rdquo;, &ldquo;Alchemist&rdquo;,
-              &ldquo;Meteor Ring&rdquo;, &ldquo;Holy&rdquo;, or &ldquo;Missing Princess&rdquo;.
+              No matches for &ldquo;{query}&rdquo;. Try &ldquo;River Belle&rdquo;, &ldquo;Alchemist&rdquo;,
+              or &ldquo;Moogle Stamp&rdquo;.
             </p>
           )}
           <ul
@@ -237,7 +237,7 @@ export function CommandPalette({
           <span>
             {loadingExt
               ? 'Loading Artifacts, Spell Fusions, Trades & Bosses…'
-              : `${allDocs.length} indexed entries`}
+              : `${allDocs.length} guide entries`}
           </span>
           <span className="font-mono">↑↓ navigate · Enter open</span>
         </div>

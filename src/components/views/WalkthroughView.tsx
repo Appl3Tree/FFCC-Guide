@@ -87,16 +87,12 @@ export function WalkthroughView({
       if (!matchingStop.storyModeEssential && guideMode === 'story') {
         onSetGuideMode?.('completionist');
       }
-      if (activeYearFilter !== 'all' && activeYearFilter !== matchingStop.yearId) {
-        onSetYearFilter('all');
-      }
+      if (activeYearFilter !== matchingStop.yearId) onSetYearFilter(matchingStop.yearId);
       if (showOnlyMissablesAndStamps) onSetShowOnlyMissablesAndStamps(false);
     } else if (HARD_MODE_DUNGEONS.some((h) => h.id === targetId)) {
       setPinnedStopId(null);
       if (guideMode === 'story') onSetGuideMode?.('completionist');
-      if (activeYearFilter !== 'all' && activeYearFilter !== 'postgame') {
-        onSetYearFilter('all');
-      }
+      if (activeYearFilter !== 'postgame') onSetYearFilter('postgame');
       if (showOnlyMissablesAndStamps) onSetShowOnlyMissablesAndStamps(false);
     }
     const timer = window.setTimeout(() => {
@@ -135,12 +131,7 @@ export function WalkthroughView({
   }, [editionMode, activeYearFilter, guideMode, showOnlyMissablesAndStamps, pinnedStopId]);
 
   const visibleYears = YEAR_META.filter((y) => !y.editionOnly || y.editionOnly === editionMode);
-  const showHardModeGrid =
-    editionMode === 'remastered' &&
-    (visibleStops.some((s) => s.id === 'wt-15-hard-dungeons-overview') ||
-      ((activeYearFilter === 'all' || activeYearFilter === 'postgame') &&
-        guideMode !== 'story' &&
-        !showOnlyMissablesAndStamps));
+  const showHardModeGrid = visibleStops.some((s) => s.id === 'wt-15-hard-dungeons-overview');
 
   return (
     <div className="space-y-5">
@@ -148,10 +139,10 @@ export function WalkthroughView({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-              Side-by-Side Caravan Dungeon Route (Cycles 1–3 &amp; Unknown Element)
+              Year-by-Year Guide
             </p>
             <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              14 Base Dungeons{editionMode === 'remastered' ? ' & 13 Hard Mode Dungeons' : ''} ({visibleStops.length} Stops)
+              Caravan Walkthrough
             </h1>
           </div>
           <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-3 py-1.5 text-xs font-semibold text-[var(--ink-primary)]">
@@ -161,7 +152,7 @@ export function WalkthroughView({
               onChange={(e) => onSetShowOnlyMissablesAndStamps(e.target.checked)}
               className="h-3.5 w-3.5 accent-[var(--accent-myrrh)]"
             />
-            Only Cutoffs &amp; Moogle Stamps
+            Only Missables &amp; Moogle Stamps
           </label>
         </div>
 
@@ -202,13 +193,10 @@ export function WalkthroughView({
         </div>
       </div>
 
-      {visibleStops.length === 0 && !showHardModeGrid && (
+      {visibleStops.length === 0 && (
         <div className="ffcc-callout-chalice rounded-2xl p-6 text-center text-sm text-[var(--ink-primary)]">
           <p className="font-display text-base font-bold">
-            No stops match your current Story + Cutoffs filter.
-          </p>
-          <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-            Optional dungeons and the 13 Remastered Hard Mode postgame dungeons appear in True 100% Caravan mode.
+            No stops match your current filters.
           </p>
           <div className="mt-3 flex flex-wrap justify-center gap-2">
             {guideMode === 'story' && onSetGuideMode && (
@@ -217,7 +205,7 @@ export function WalkthroughView({
                 onClick={() => onSetGuideMode('completionist')}
                 className="btn-primary rounded-xl px-4 py-2 text-xs font-semibold"
               >
-                Switch to True 100% Caravan
+                Switch to Full Guide
               </button>
             )}
             <button
@@ -275,9 +263,11 @@ export function WalkthroughView({
                     <span className="rounded-md bg-[var(--surface-elevated)] px-2 py-0.5 text-[11px] text-[var(--ink-secondary)]">
                       {resolveSpoilerString(stop.regionAndStream, spoilerSafe)}
                     </span>
-                    <span className="ffcc-badge-chalice rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold">
-                      Hotspots: {stop.hotspots}
-                    </span>
+                    {stop.hotspots && (
+                      <span className="ffcc-badge-chalice rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold">
+                        Hot Spots: {stop.hotspots}
+                      </span>
+                    )}
                   </div>
                   <h2 className="mt-1 font-display text-lg font-bold text-[var(--ink-primary)]">
                     <SpoilerText text={displayTitle} spoilerSafe={spoilerSafe} />
@@ -288,7 +278,7 @@ export function WalkthroughView({
               {stop.cutoffWarning && (
                 <div className="ffcc-callout-danger mt-3 rounded-xl px-3.5 py-2.5 text-xs text-[var(--ink-primary)]">
                   <strong className="font-mono uppercase tracking-wider text-[var(--accent-danger)]">
-                    Cutoff / Cycle Guard:{' '}
+                    Don’t Miss This:{' '}
                   </strong>
                   <SpoilerText text={stop.cutoffWarning} spoilerSafe={spoilerSafe} />
                 </div>
@@ -318,7 +308,7 @@ export function WalkthroughView({
               {stop.id === 'wt-15-hard-dungeons-overview' && showHardModeGrid && (
                 <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-3.5">
                   <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--accent-magicite)]">
-                    Jump to All 13 High-Difficulty Dungeon Cards Below ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13 Cleared)
+                    Jump to a Hard Mode Dungeon ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13 Cleared)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {HARD_MODE_DUNGEONS.map((hd) => (
@@ -412,7 +402,7 @@ export function WalkthroughView({
                       <SpoilerText text={stop.boss.keyAttacks} spoilerSafe={spoilerSafe} />
                     </p>
                     <p>
-                      <strong className="text-[var(--ink-primary)]">Recommended Fusion:</strong>{' '}
+                      <strong className="text-[var(--ink-primary)]">What to Use:</strong>{' '}
                       <SpoilerText text={stop.boss.recommendedFusion} spoilerSafe={spoilerSafe} />
                     </p>
                   </div>
@@ -432,7 +422,7 @@ export function WalkthroughView({
               {stop.inlineEnemies.length > 0 && (
                 <div className="mt-4">
                   <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Inline Dungeon Boss Guides (Click to Inspect Weaknesses &amp; Fusion Tactics)
+                    Boss Weaknesses &amp; Tips
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {stop.inlineEnemies.map((enemyName) => {
@@ -483,9 +473,9 @@ export function WalkthroughView({
                           {!entry ? (
                             <p className="text-[var(--ink-muted)]">
                               {loadingBestiary
-                                ? 'Loading Boss Codex…'
+                                ? 'Loading boss tips…'
                                 : bestiaryError
-                                  ? 'Offline — could not load Boss Codex chunk. Click to retry.'
+                                  ? 'Could not load boss tips. Open this tip again to retry.'
                                   : `No entry for ${fallbackAlias}.`}
                             </p>
                           ) : (
@@ -521,13 +511,14 @@ export function WalkthroughView({
         <section className="space-y-3">
           <div className="ffcc-card rounded-2xl p-4">
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-magicite)]">
-              Remastered Postgame Exclusive — All 13 High-Difficulty Dungeons
+              Remastered Only · After the Ending
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-              13 Hard Mode Dungeons Route &amp; Reward Taxonomy ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13)
+              Hard Mode Routes &amp; Rewards ({HARD_MODE_DUNGEONS.filter((h) => checked[h.id]).length}/13)
             </h2>
             <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-              Chest/enemy materials and dungeon Artifact pickups are chance-based per run; completion pools present end-of-level choices (pick 1 per clear).
+              Keep the crafting materials you find in the dungeon. After you beat the boss,
+              pick one Artifact, Memory Crystal, or other reward from the choices offered.
             </p>
           </div>
           <div className="grid gap-3 md:grid-cols-2">
@@ -574,7 +565,7 @@ export function WalkthroughView({
                     </ul>
                     <dl className="space-y-1 border-t border-[var(--border-subtle)] pt-2 text-[11px]">
                       <div>
-                        <dt className="inline font-mono font-bold text-[var(--ink-primary)]">Chests / Enemies (Chance): </dt>
+                        <dt className="inline font-mono font-bold text-[var(--ink-primary)]">Materials to Look For: </dt>
                         <dd className="inline text-[var(--ink-secondary)]">{hd.chestAndEnemyDrops}</dd>
                       </div>
                       <div>
@@ -582,7 +573,7 @@ export function WalkthroughView({
                         <dd className="inline text-[var(--ink-secondary)]">{hd.dungeonArtifacts}</dd>
                       </div>
                       <div>
-                        <dt className="inline font-mono font-bold text-[var(--accent-myrrh)]">Completion Pool: </dt>
+                        <dt className="inline font-mono font-bold text-[var(--accent-myrrh)]">Rewards After the Boss: </dt>
                         <dd className="inline text-[var(--ink-primary)]">{hd.completionPool}</dd>
                       </div>
                       {hd.memoryCrystals !== 'None' && (

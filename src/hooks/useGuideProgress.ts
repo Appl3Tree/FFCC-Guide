@@ -84,7 +84,7 @@ export function useGuideProgress() {
       } catch {
         if (authSeqRef.current !== pushSeq) return;
         setSyncStatus('error');
-        setSyncError('Cloud sync paused — progress remains saved locally.');
+        setSyncError('Could not sync your progress. It’s still saved on this device.');
       }
     }, 650);
   }, []);
@@ -150,7 +150,7 @@ export function useGuideProgress() {
         if (!cancelled && authSeqRef.current === mySeq) {
           syncBlockedRef.current = true;
           setSyncStatus('error');
-          setSyncError('Could not reach cloud save — running safely in local-only mode.');
+          setSyncError('Could not reach your account save. Your progress stays on this device.');
         }
         return;
       }
@@ -162,7 +162,7 @@ export function useGuideProgress() {
         syncBlockedRef.current = true;
         setSyncStatus('error');
         setSyncError(
-          'Cloud save uses an incompatible schema version — kept safely intact in local-only mode.',
+          'This guide could not read your account save. It was left unchanged. Your progress stays on this device.',
         );
         return;
       }
@@ -175,7 +175,7 @@ export function useGuideProgress() {
           } catch {
             if (!cancelled && authSeqRef.current === mySeq) {
               setSyncStatus('error');
-              setSyncError('Saved locally; initial cloud push will retry on next edit.');
+              setSyncError('Progress saved on this device. Sync will try again the next time you make a change.');
             }
             return;
           }
@@ -256,7 +256,7 @@ export function useGuideProgress() {
       } catch {
         if (authSeqRef.current !== resolveSeq || userRef.current?.uid !== activeUser.uid) return;
         setSyncStatus('error');
-        setSyncError('Resolved locally; cloud push will retry on next edit.');
+        setSyncError('Your choice was saved on this device. Sync will try again the next time you make a change.');
       } finally {
         resolvingConflictRef.current = false;
       }

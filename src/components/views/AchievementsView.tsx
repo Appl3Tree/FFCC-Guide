@@ -40,16 +40,16 @@ export function AchievementsView({
     <div className="space-y-5">
       <div className="ffcc-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-chalice)]">
-          Remastered Non-Platinum Trophy List (9 Trophies · 315 PSN Points) &amp; GameCube RA #3885
+          Remastered PlayStation Trophies &amp; GameCube RetroAchievements
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
           {editionMode === 'remastered'
             ? `PS4 Remastered Trophies (${doneCount}/9 — 0 Platinum, 2 Gold, 2 Silver, 5 Bronze)`
-            : 'GameCube Original (2003) — RetroAchievements #3885 (135 Achievements / 945 pts)'}
+            : 'GameCube RetroAchievements (135 Achievements / 945 Points)'}
         </h1>
-        <p className="mt-1.5 text-xs text-[var(--ink-secondary)]">
-          {PS4_TROPHY_SUMMARY.note}
-        </p>
+        {editionMode === 'remastered' && (
+          <p className="mt-1.5 text-xs text-[var(--ink-secondary)]">{PS4_TROPHY_SUMMARY.note}</p>
+        )}
       </div>
 
       {editionMode === 'remastered' && (
@@ -96,17 +96,17 @@ export function AchievementsView({
       <section id="gc-retroachievements-3885" className="ffcc-callout-magicite rounded-2xl p-5 text-xs">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-            RetroAchievements #{GAMECUBE_RA_SUMMARY.gameId} — {GAMECUBE_RA_SUMMARY.title}
+            RetroAchievements — {GAMECUBE_RA_SUMMARY.title}
           </h2>
           <span className="ffcc-badge-magicite rounded px-2 py-0.5 font-mono text-[10px] font-bold">
-            {GAMECUBE_RA_SUMMARY.achievements} Cheevos · {GAMECUBE_RA_SUMMARY.points} pts ({GAMECUBE_RA_SUMMARY.missableCount} Missable)
+            {GAMECUBE_RA_SUMMARY.achievements} achievements · {GAMECUBE_RA_SUMMARY.points} points ({GAMECUBE_RA_SUMMARY.missableCount} missable)
           </span>
         </div>
         <div className="mt-2.5 grid gap-2 sm:grid-cols-2">
           {GAMECUBE_RA_SUMMARY.subsets.map((sub) => (
             <div key={sub.id} className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-card)] p-2.5">
               <p className="font-bold text-[var(--ink-primary)]">
-                Subset #{sub.id}: {sub.name}{sub.points ? ` (${sub.points} pts)` : ''}
+                {sub.name}{sub.points ? ` (${sub.points} points)` : ''}
               </p>
               <p className="mt-0.5 text-[var(--ink-secondary)]">{sub.detail}</p>
             </div>

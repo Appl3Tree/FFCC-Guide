@@ -108,9 +108,9 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     category: 'Base Dungeon Boss',
     dungeon: 'Conall Curach (Year 4)',
     weaknessAndSpell: 'Mandatory Holy (Element→Life) + Cure & Clear',
-    keyAttacks: 'Off-plank breath and sweeping line attacks, spectral/incorporeal immunity, Stone Sahagin adds.',
+    keyAttacks: 'Off-plank breath and sweeping line attacks, ghostly form (immune to normal attacks until hit with Holy), Stone Sahagin adds.',
     tactics:
-      'Keep Stone Sahagins cleared with melee so the narrow planks stay navigable, bombard the spectral dragon with Holy (Element first, then Life!), and heal from the far end of a plank.',
+      'Keep Stone Sahagins cleared with melee so the narrow planks stay safe, hit the ghostly dragon with Holy (Element first, then Life), and heal from the far end of a plank.',
   },
   {
     id: 'boss-12',
@@ -118,9 +118,9 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     category: 'Base Dungeon Boss',
     dungeon: 'Rebena Te Ra (Year 4)',
     weaknessAndSpell: 'Elemental Magic (for 2 shield orbs) + Mandatory Holy (Element→Life) + optional 1st-hit Gravity',
-    keyAttacks: 'Dual-orb invulnerability shield, spectral immunity, wide Electrical Storm halo, falling rock, Cycle 2+ knockdown waves, Skeleton adds.',
+    keyAttacks: 'Dual-orb invulnerability shield, ghostly form, wide Electrical Storm halo, falling rock, Cycle 2+ knockdown waves, Skeleton adds.',
     tactics:
-      'Kill the Skeleton, cast elemental spells on BOTH arena orbs to drop Lich’s shield (Holy cannot bypass the orb shield), then break spectral immunity with Holy and retreat whenever its blue halo signals an electrical storm.',
+      'Kill the Skeleton, cast elemental spells on BOTH arena orbs to drop Lich’s shield (Holy cannot bypass the orb shield), then cast Holy to make Lich solid and retreat whenever its blue halo signals an electrical storm.',
   },
   {
     id: 'boss-13',
@@ -265,7 +265,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknessAndSpell: 'Thundara (for Lamia adds) + Conservative 1–2 Hit Focus Combos · Equip +2 Elemental (Fire +2 for boss)',
     keyAttacks: 'Lethal gauntlet impale thrust, sweeping spin, 5-arrow spread, shield guard, 2 Coeurls + respawning Firaga-casting Purple Lamias.',
     tactics:
-      'Wear Fire +2; clear the 2 non-respawning Coeurls and stun respawning Lamias with Thundara, sidestep her lethal gauntlet impale telegraph, and farm Cursed Robe/Guard completion scrolls for +2 Petrify gear.',
+      'Wear Fire +2; clear the 2 non-respawning Coeurls and stun respawning Lamias with Thundara, sidestep her lethal gauntlet thrust windup, and farm Cursed Robe/Guard boss-reward scrolls for +2 Petrify gear.',
     editionOnly: 'remastered',
   },
   {
@@ -284,10 +284,10 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     name: 'Green Dragon',
     category: 'Hard Mode Boss',
     dungeon: 'Foggy Swamp (Postgame)',
-    weaknessAndSpell: 'Haste + Fira/Firaga (Weak to Fire; NOT spectral—no Holy needed!) · Equip Fire +2 (level) → Poison +2 & Petrify +2 (boss)',
+    weaknessAndSpell: 'Haste + Fira/Firaga (Weak to Fire; solid—no Holy needed) · Equip Fire +2 (level) → Poison +2 & Petrify +2 (boss)',
     keyAttacks: 'Wide Poison breath, Petrifying Stone laser, wing whirlwind (far), close bites/sweeps (near; safe past plank midpoint). No Sahagin adds.',
     tactics:
-      'Swap from Fire +2 (level) to Poison +2 and Petrify +2 before the boss; Green Dragon is corporeal and vulnerable to Fire—stay past the plank midpoint when it closes in and spam Haste + Fira between ranged telegraphs.',
+      'Swap from Fire +2 (level) to Poison +2 and Petrify +2 before the boss; Green Dragon is solid and weak to Fire—stay past the plank midpoint when it closes in, cast Haste, and follow up with Fira between attacks.',
     editionOnly: 'remastered',
   },
   {
@@ -307,7 +307,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     category: 'Hard Mode Boss',
     dungeon: 'Rainy Ruins (Postgame)',
     weaknessAndSpell: 'Mandatory Holy Ring (or Element→Life) + Blizzara/Thundara (Death Knight) · Level: Stop +2, Slow +2 & Gravity; Boss: swap to matching +2 elemental resist',
-    keyAttacks: 'Dual-orb invulnerability force field, spectral immunity, Firaga / Blizzaga / Thundaga (casts all three -aga spells, favoring two per run), Death Knight protector.',
+    keyAttacks: 'Dual-orb invulnerability force field, ghostly form, Firaga / Blizzaga / Thundaga (casts all three -aga spells, favoring two per run), Death Knight protector.',
     tactics:
       'Freeze or paralyze the Death Knight first. Cast magic on both glowing orbs to drop Testament’s shield, then use Holy and equip +2 resistance to its favored elements. High Bonus Points give you a chance at Table D: Meteor Ring, Lulie, Leonamiel, or Princess Fiona. Choose one reward per clear; the seven Memory Crystals are spread across Tables A–D, with Sol Racht in Table A.',
     editionOnly: 'remastered',
@@ -346,7 +346,7 @@ export const CARAVAN_EVENT_CHAINS: CaravanEventChain[] = [
     stepsSummary:
       'Encounter the wandering Black Knight on world-map roads six times in order, gradually piecing together fragmented recollections tied to [[SPOILER:Black Knight’s Past|Leon Esla]].',
     missableNote:
-      'Clarification: NOT an early Year-1 missable equipment opportunity! The 6 events play strictly in order as you travel and remain completable in late years / postgame.',
+      'Not missable. All 6 events play in order as you travel and can still be finished in later years or after the ending.',
   },
   {
     id: 'ev-de-nam',

@@ -4,14 +4,14 @@ export function SpellFusionAndBonusSetSchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-magicite)]">
-            Verified Solo Spell Fusion Order &amp; Cycle 1–3 Bonus Point Sets
+            Solo Spell Fusion Order &amp; Cycle 1–3 Bonus Point Sets
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             Command Ring Order Matters (Element→Life = Holy vs. Life→Element = Slow) · Sets 1–8
           </h3>
         </div>
         <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-2.5 py-0.5 font-mono text-[11px] text-[var(--ink-secondary)]">
-          79 Artifacts (Remastered) · 73 (GCN)
+          79 Artifacts (Remastered) · 73 (GameCube)
         </span>
       </div>
 

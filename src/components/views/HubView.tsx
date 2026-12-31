@@ -52,23 +52,21 @@ export function HubView({
               <span className="ffcc-badge-chalice rounded-full px-3 py-1 font-mono text-[11px] font-semibold">
                 {activeEdition.shortLabel} ·{' '}
                 {editionMode === 'remastered'
-                  ? '79 Artifacts · 13 Hard Dungeons'
-                  : '73 Artifacts · GC RA #3885'}
+                  ? '79 Artifacts · 13 Hard Mode Dungeons'
+                  : '73 Artifacts · RetroAchievements'}
               </span>
             </div>
             <h1 className="font-display text-2xl font-bold tracking-tight text-[var(--ink-primary)] md:text-4xl">
               Final Fantasy Crystal Chronicles
             </h1>
             <p className="text-sm leading-relaxed text-[var(--ink-secondary)] md:text-base">
-              Definitive 100% companion covering all <strong>14 Base Dungeons</strong> (Cycles 1–3),
-              the <strong>Lynari Desert 5-Spell Unknown Element</strong>,{' '}
-              <strong>{editionMode === 'remastered' ? '79' : '73'} Permanent Artifacts</strong> &amp;
-              Ordered <strong>Spell Fusion</strong>, <strong>4 Tribes</strong> &amp;{' '}
-              <strong>Year 1–13 Alchemist Scroll Guards</strong>, all{' '}
-              <strong>23 Moogle Stamps</strong>
+              Follow the story through all <strong>14 main dungeons</strong> and find all{' '}
+              <strong>{editionMode === 'remastered' ? '79' : '73'} Artifacts</strong> and{' '}
+              <strong>23 Moogle Stamps</strong>. Learn which tribe to pick, how to combine spells,
+              and how to claim every Alchemist scroll from Year 1 to Year 13. Find all{' '}
               {editionMode === 'remastered'
-                ? ', 13 Postgame Hard Mode Dungeons, and 35 Memory Crystals.'
-                : ', and 135 GameCube RetroAchievements.'}
+                ? '13 Hard Mode dungeons and 35 Memory Crystals when you want to go further.'
+                : '135 GameCube RetroAchievements when you want to go further.'}
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <button
@@ -87,7 +85,7 @@ export function HubView({
                 onClick={() => onNavigate('tribes-crafting')}
                 className="btn-secondary rounded-xl px-4 py-2.5 text-xs font-semibold sm:text-sm"
               >
-                Alchemist Yr 1–13 &amp; 4 Trades
+                Tipa Trades &amp; Alchemist Scrolls
               </button>
               <button
                 type="button"
@@ -115,17 +113,17 @@ export function HubView({
               className="ffcc-progress mt-2.5 h-2.5 w-full"
             />
             <p className="mt-2 font-mono text-xs text-[var(--ink-secondary)]">
-              {progress.completed} / {progress.total} tracked milestones
+              {progress.completed} / {progress.total} items checked
             </p>
             <div className="mt-4 grid grid-cols-2 gap-2 border-t border-[var(--border-subtle)] pt-3 text-xs">
               <div>
-                <p className="text-[var(--ink-muted)]">Cutoff Guards</p>
+                <p className="text-[var(--ink-muted)]">Missables</p>
                 <p className="font-mono font-bold text-[var(--accent-danger)]">
                   {progress.missablesCompleted}/{progress.missablesTotal}
                 </p>
               </div>
               <div>
-                <p className="text-[var(--ink-muted)]">Caravan Gates</p>
+                <p className="text-[var(--ink-muted)]">Key Milestones</p>
                 <p className="font-mono font-bold text-[var(--accent-myrrh)]">
                   {gatesDone}/{gates.length}
                 </p>
@@ -138,7 +136,7 @@ export function HubView({
       <section className="grid gap-4 lg:grid-cols-3">
         <div className="ffcc-card min-w-0 rounded-2xl p-5 lg:col-span-2">
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-            Active Edition Lens
+            Choose Your Edition
           </p>
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
             Remastered Edition (2020) vs. GameCube Original (2003/04)
@@ -174,7 +172,7 @@ export function HubView({
               {activeEdition.coopAndStorage}
             </p>
             <p>
-              <strong className="text-[var(--ink-primary)]">Trophies / RA:</strong>{' '}
+              <strong className="text-[var(--ink-primary)]">Achievements:</strong>{' '}
               {activeEdition.trophyScope}
             </p>
           </div>
@@ -183,7 +181,7 @@ export function HubView({
         <div className="ffcc-card flex min-w-0 flex-col justify-between rounded-2xl p-5">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-chalice)]">
-              Playstyle &amp; Irreversible Cutoff Guards
+              Story &amp; Missables
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               Guide Focus
@@ -201,7 +199,7 @@ export function HubView({
                       : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)]'
                   }`}
                 >
-                  {gm === 'completionist' ? 'True 100% Caravan' : 'Story + Cutoffs'}
+                  {gm === 'completionist' ? 'Full Guide' : 'Story + Missables'}
                 </button>
               ))}
             </div>

@@ -67,25 +67,32 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearId: 'year1',
     yearLabel: 'Year 1',
     title: 'River Belle Path',
-    regionAndStream: 'Tipa Peninsula · Open (No Miasma Stream Barrier)',
+    regionAndStream: 'Tipa Peninsula',
     hotspots: 'Water · Wind',
     cutoffWarning:
-      'Day 1 Town Setup: Before departing Tipa, create characters covering all 4 mandatory production trades (Alchemist, Blacksmith, Tailor, Merchant). Family Trade and Tribe choices are permanent, and you must speak to every father once per year to reach Lv. 3 shops by Year 4 and Alchemist Ranks 11–12 by Years 12–13.',
+      'Before your first trip, make four Tipa characters: one Alchemist, one Blacksmith, one Tailor, and one Merchant. You cannot change a character’s tribe or family trade once you create them. Switch to each of the four characters and speak to their own father before the end of Year 1.',
     editionDelta: {
       remastered:
-        'Remastered displays map, chest, and monster overlays directly on-screen without a GBA, and adds Storage Mog just past Tipa’s entrance bridge for sharing scrolls, materials, food, and Gil.',
+        'Your map shows nearby chests and monsters on screen. For Novice Caravan, finish Stiltzkin’s tutorial on the road. If you want to share scrolls, materials, food, or Gil between your characters, talk to Storage Mog just past Tipa’s entrance bridge.',
       gcn2003:
-        'GameCube splits map/radar/chest intel across GBA Link Cable screens in co-op, and requires 2+ GBAs to transfer items between your 8 Tipa characters.',
+        'In co-op, map, monster, and chest information is split across the Game Boy Advance screens. You need at least two Game Boy Advance systems and Link Cables to move items between your eight Tipa characters.',
     },
     summary:
-      'Your caravan’s inaugural Myrrh run along Tipa Peninsula’s riverbanks. Complete Stiltzkin’s field tutorial for Novice Caravan, grab Tipa’s hidden village stamp and Port Tipa’s cave nest, and collect your first permanent Artifact and Moogle Stamp.',
+      'The Crystal Chalice keeps the poisonous miasma out of the circle around it. Carry it with you and collect Myrrh from trees after boss fights: three drops fill it and bring your caravan back to Tipa for the new year.',
     steps: [
-      'In Tipa, create your main adventurer and three other residents covering Alchemist, Blacksmith, Tailor, and Merchant. Speak to each father with his character and check behind the village Crystal for Stamp #19. Complete Stiltzkin’s world-map tutorial, then check Port Tipa’s slope cave for Stamp #7.',
-      'Entrance: Take the left bank. Pick up the Phoenix Down from the first Goblin and Fire from the Hedgehog Pie. The Goblin at the first north gate drops a crescent key; carry it to the pedestal. Before crossing, follow the water south of the gate to attune to Water and open the Cure chest. Check the early scroll chest on the left-bank detour as well.',
-      'Across the first bridge: Lure the Goblins and Chieftain away from the “Lots of Monsters” fork one at a time. Set aside the second key and open the southeast scroll chest. Follow the river downstream to the Wind Hot Spot. The two halves of the optional entrance drawbridge each need both pressure plates held; solo, use the Chalice on one plate and stand on the other. Keep Water for the Year 1 stream.',
-      'Stamp detour: From the Wind Hot Spot, take the uphill branch away from the river. Clear the Mu and Hedgehog Pie at the chest, take the Artifact (such as Silver Spectacles), and examine the boulder behind it for Stamp #22. Return to the second gate and use the Goblin’s key.',
-      'Past Gate 2: Defeat the Mu ambush, then check both uphill branches for scrolls. Cross the broken bridge west and turn upriver for Life Magicite. The Mu further downriver drops the key to Gate 3, but that is only a shortcut back toward the entrance.',
-      'Follow the west bank north through the last Goblin and Mu groups. At the sign, take the left dead end for a final scroll chest, then cross the bridge east to the second Water Hot Spot. Turn left and head upriver to Giant Crab. After the clear, choose one Artifact to keep; then use Water to cross into Iron Mine Downs.',
+      'Tipa family trades decide what your father can offer you. The Alchemist gives you scrolls (recipes for gear), the Blacksmith makes weapons and armor, the Tailor makes accessories, and the Merchant sells materials.',
+      'Use Set Out to switch between your four characters in Tipa. Speak to each character’s father until he repeats himself or offers his goods. Do this at the start of each year so the trade can improve the following year. Your Alchemist gets no scroll in Year 1, but needs this visit to earn one in Year 2.',
+      'Check behind Tipa’s village Crystal for Stamp #19. On the road, finish Stiltzkin’s tutorial, then check the cave halfway down the slope in Port Tipa for Stamp #7.',
+      'At the dungeon entrance, read your Bonus Condition, such as opening treasure chests. Follow it during the run to earn Bonus Points; a higher score can give you better rewards after the boss, but it does not guarantee a specific item.',
+      'Take the left bank. Pick up the Phoenix Down from the first Goblin and Fire Magicite from the Hedgehog Pie. Magicite is a stone that gives you a spell for this dungeon. Add it to your Command List, hold the action button to aim the targeting ring, and release to cast.',
+      'Spell Fusion combines spells. Solo, put two Fire spells side by side in the Command List and fuse them to make Fira. With a partner, overlap your targeting rings and release within about a third of a second of each other for Fira; changing the timing can change the spell.',
+      'Bring the first north gate’s crescent key from the Goblin to its pedestal. Before crossing, follow the water south to the Water Hot Spot and open the Cure chest. Set the Chalice on the Hot Spot to give it Water. A Miasma Stream blocks the road unless the Chalice matches its element; Water gets you into Iron Mine Downs this year. Check the scroll chest along the left bank, too.',
+      'Cross the first bridge and lure the Goblins and Chieftain away from the “Lots of Monsters” fork one at a time. Set aside the second key and open the southeast scroll chest. Follow the river downstream to the Wind Hot Spot, but keep the Chalice on Water. For the optional drawbridge, hold both pressure plates on each side. If you’re alone, park the Chalice on one plate and stand on the other.',
+      'From the Wind Hot Spot, take the uphill branch away from the river. Defeat the Mu and Hedgehog Pie at the chest, then take the Artifact (such as Silver Spectacles). Artifacts boost your stats or give you new abilities during the run; after the boss, you can choose one to keep on this character. Check the boulder behind the chest for Stamp #22, then return to the second gate and use the Goblin’s key.',
+      'Past Gate 2, defeat the Mu ambush and check both uphill branches for scrolls. Cross the broken bridge west and turn upriver for Life Magicite, which lets you revive a fallen ally. The Mu farther downriver drops the key to Gate 3, a shortcut back to the entrance.',
+      'Follow the west bank north past the Goblins and Mus. At the sign, take the left dead end for the last scroll chest. Cross the bridge east to the second Water Hot Spot, then turn left and follow the river to Giant Crab. After beating it, take your first Myrrh drop and choose one Artifact to keep. Leave the Chalice on Water to cross into Iron Mine Downs.',
+      'Moogle Mail arrives after a Myrrh drop. On your Alchemist, read the letters but do not reply to family or send gifts. Talk only to the father in Tipa each year; if your family bond reaches its limit too soon, the next scroll rank can stall.',
+      'This first version of the dungeon is called Cycle 1. You can run it again while its tree is dry. After you get four Myrrh drops from other dungeons, the tree refills and this dungeon moves to Cycle 2. Do the same after its second drop to reach Cycle 3. Higher cycles change enemies, paths, and rewards, and you can never go back to a lower one.',
     ],
     pickups: [
       {
@@ -98,13 +105,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Giant Crab'],
     boss: {
       name: 'Giant Crab',
-      climateAndMog: 'Temperate; paint Mog red for Fire fusion support.',
+      climateAndMog: 'Mog does fine at this temperature. In solo play, paint Mog red at a nest so he casts Fire to help you fuse Fira.',
       keyAttacks: 'Claw swipes, leaping slam, Slow bubbles, and Thunder spells.',
       recommendedFusion: 'Fira (Fire×2) with Cure; Thunder is ineffective against the crab.',
       strategy: [
-        'Kill the Mu add first and again if it returns. Move across the boss’s front, rather than straight away, to lose the tracking bubbles.',
-        'Flank the crab while it casts Thunder and counter with Fire or a Focus Attack. Give its later wide Thunder casts more room.',
-        'For the top Cycle 1 solo reward set, aim for 149+ Bonus Points; an eligible set is not a guaranteed roll.',
+        'Defeat the Mu first and again if it comes back. Run sideways to dodge the Slow bubbles that follow you.',
+        'Move to the crab’s side while it casts Thunder and hit it with Fire or a Focus Attack. Hold the attack button to charge a Focus Attack, then aim and release. Give the crab more room when it starts casting wider Thunder spells.',
+        'When playing alone on Cycle 1, aim for at least 149 Bonus Points for a chance at the best set of rewards.',
       ],
       notableArtifacts: 'Moogle Pocket (+1 Command Slot), Earth Pendant on later cycles, and early stat Artifacts.',
     },
@@ -119,11 +126,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     regionAndStream: 'Iron Mine Downs · Year 1 Water Stream (Tipa Peninsula ↔ Iron Mine Downs)',
     hotspots: 'Water',
     summary:
-      'Follow the spring-cap route through Iron Mine Downs’ forest. Bring back one Artifact, such as Earth Pendant if offered, and leave the Chalice on Water until you reach the mine.',
+      'Bounce on the big mushrooms to reach higher paths. Keep the Chalice on Water until you reach the mine, and look for Earth Pendant if you want an extra heart.',
     steps: [
-      'From the entrance go left, defeat the Carrion Worm for Cure and check the chest just south of the path. The first low platform is inaccessible in Cycle 1; a new mushroom opens its chest branch in Cycle 2.',
-      'Take the Hell Plant side of the fork, then sweep the Gremlin side if farming. Use Fire on poison-spitting Hell Plants and Blizzard on Slow-inflicting Gremlins. Keep Clear handy for either ailment.',
-      'Ride the first spring cap to the upper ledge. Ground the Ahriman with Gravity if you can and check the chest beside it. Head south to the first Water Hot Spot, then east past the shortcut mushroom back to the entrance; do not bounce down unless you mean to leave.',
+      'Go left from the entrance, defeat the Carrion Worm for Cure, and check the chest just south of the path. Ignore the low platform on your first visit. In Cycle 2, a new mushroom lets you reach its chests.',
+      'Take the Hell Plant side of the fork. Explore the Gremlin side as well if you want more loot. Use Fire against the poison-spitting Hell Plants and Blizzard against the Gremlins. Clear removes Poison and Slow.',
+      'Bounce up to the upper ledge on the first big mushroom. Fuse two different elements, such as Fire and Blizzard, to make Gravity and bring the flying Ahriman down. Check its chest, head south to the first Water Hot Spot, then continue east past the mushroom that leads back to the entrance.',
       'Go around the fork to flank the Hell Plant, then hug the southern edge east for the Ahriman chest. Continue northeast for the chest behind the Hedgehog Pie and second Ahriman. The isolated southern platform here is a Cycle 3 detour.',
       'Pass the next Water Hot Spot and the Hell Plant. Take the spring cap east to the isolated northeast ledge, open the Artifact chest and examine the mushrooms beside it for Stamp #8. Bounce back to the main path.',
       'Clear the last Hell Plants and Gremlin, slot Fire, Cure and Clear, then head north to fight Malboro for Myrrh Drop #2. Return toward Marr’s Pass to forge any upgrades before entering Cathuriges.',
@@ -139,12 +146,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Malboro'],
     boss: {
       name: 'Malboro',
-      climateAndMog: 'Temperate forest; paint Mog Red (Fire) to fuse Fira quickly.',
-      keyAttacks: 'Bad Breath and other status attacks, tentacles, inhaling pull, and Hell Plant adds.',
-      recommendedFusion: 'Fira (Fire×2) or Flamestrike (Fire + unequipped weapon), plus Clear.',
+      climateAndMog: 'Mog does fine at this temperature. Paint him red if you want help casting Fira.',
+      keyAttacks: 'Bad Breath, tentacle attacks, and a pull that brings you closer. Hell Plants join the fight; in Cycle 3, watch for Stone Plants and Blizzaga.',
+      recommendedFusion: 'Use Fira (two Fire spells) or Flamestrike (fuse Fire with an unequipped weapon). Bring Clear.',
       strategy: [
-        'Use Fire on the Hell Plant adds before they pin you in place. Later-cycle Stone Plants need physical attacks instead.',
-        'Move sideways out of Bad Breath and cure Poison or Slow with Clear. The inhaling pull itself does not damage you; use it to prepare a counterattack.',
+        'Use Fire on the Hell Plants before they pin you in place. Use weapon attacks on Cycle 3’s Stone Plants instead.',
+        'Move sideways out of Bad Breath and cure Poison or Slow with Clear. When Malboro sucks you in, charge an attack: the pull itself does no damage.',
         'Use Fire or Fira on Malboro and save Cure for a clear opening.',
       ],
       notableArtifacts: 'Earth Pendant (+1 Heart, Cycle 1), Moogle Pocket (+1 Command Slot).',
@@ -160,9 +167,9 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     regionAndStream: 'Iron Mine Downs · Year 1 Water Stream (Tipa Peninsula ↔ Iron Mine Downs)',
     hotspots: 'Fire',
     cutoffWarning:
-      'End-of-Year 1 Mandatory Check: Taking Myrrh Drop #3 returns you to Tipa and advances the calendar to Year 2. Verify all 4 mandatory production trades (Alchemist, Blacksmith, Tailor, Merchant) exist and talk to every father before leaving Tipa in Year 2 so Alchemist Rank 1 (Iron Armor) triggers on schedule!',
+      'Before taking your third Myrrh drop, make sure each of your four trade characters has spoken to their father in Tipa this year. The next drop ends Year 1, so this is your last chance to make those visits on time.',
     summary:
-      'Cross the Year 1 Water Miasma Stream into Iron Mine Downs and visit Marr’s Pass (grabbing its 1-stamp Moogle Nest ms-13 for an instant Stamp Set 5 reward) before delving into the minecart rails of Cathuriges.',
+      'Stop at Marr’s Pass before heading to the mine. Its one Moogle Stamp finishes Set 5 on its own, and the Blacksmith can make gear from your scrolls and materials.',
     steps: [
       'In Marr’s Pass, check under the stairs west of the Blacksmith for Stamp #13 (completes Set 5) and forge a weapon or shield if needed. In Cathuriges, trim Mog short if you plan to explore and use the Fire Hot Spot in the room left of the starting track before leaving Area 1.',
       'Area 1, initial rail: Strike the cart, follow it to the planks by the Orc and hit it again to break the first barricade. Loot the northeast chest in the open room before moving the cart onwards. On Cycles 2–3 also check the stairs off the Fire Hot Spot room.',
@@ -170,7 +177,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Rail switch #2: At the next pair of plates, select north again and hit the cart through the last barricade. If you send the cart down the wrong track it returns to the start. In Cycles 2–3, check the southwest passage for two scroll chests before moving on.',
       'Area 2: Leave the rails. Sweep southwest for Life, east for Cure, and behind the central Fire Bomb for the gil chest. In Cycles 2–3, climb the stairs to the catwalk treasure. Defeat the northern Ogre and place its crescent key at the gate to Area 3.',
       'Area 3: Follow the suspended track north over three platforms. Open the Clear chest on the first and check the Artifact chest on the second; follow the southwest rail from there to Stamp #2. Backtrack to the second platform, continue north past the casting Orc and check the final Artifact chest on the right before entering Orc King’s arena.',
-      'With Fire already set for Year 2, take Myrrh Drop #3 after the fight. The third drop returns the caravan to Tipa; speak to the four production fathers before heading back out.',
+      'After the fight, take your third Myrrh drop and return to Tipa for Year 2. The streams change elements each year. If you leave the Chalice on Fire from the mine, you’ll be ready to cross into Iron Mine Downs again next year.',
     ],
     pickups: [
       {
@@ -183,13 +190,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     inlineEnemies: ['Orc King'],
     boss: {
       name: 'Orc King',
-      climateAndMog: 'Warm mine interior (Short fur helps on long runs); paint Mog Blue (Blizzard) for Freeze setups.',
-      keyAttacks: 'Overhead blow, spinning swing, Fire spells, and recurring Orc reinforcements.',
-      recommendedFusion: 'Blizzara for crowd control; Cure and Focus Attacks for the boss.',
+      climateAndMog: 'Trim Mog’s fur short for the warm mine. Paint him blue if you want help casting Blizzard spells.',
+      keyAttacks: 'Overhead blow, spinning swing, Fire spells, and Orcs that keep joining the fight.',
+      recommendedFusion: 'Freeze the Orcs with Blizzara (two Blizzard spells). Bring Cure and use Focus Attacks on the King.',
       strategy: [
-        'Thin the Orc reinforcements so they do not interrupt casts or flank you.',
-        'Stay out of the spin and counter while the King is dizzy or winding up a spell. If he starts glowing for self-destruct, move well out of range.',
-        'For Ultimate Pocket in Cycle 3, aim for the top bonus-point reward bracket and select it on a clear when offered.',
+        'Take out the Orcs so they can’t interrupt your spells or attack from behind.',
+        'Back away during the spin. Hit the King when he gets dizzy or stops to cast a spell. If he starts glowing near the end of the fight, run far away before he explodes.',
+        'On a Cycle 3 return trip, aim for at least 146 Bonus Points when playing alone. That gives you a chance to choose Ultimate Pocket after winning.',
       ],
       notableArtifacts: 'Earth Pendant, Moogle Pocket, and Ultimate Pocket (Cycle 3 top reward pool).',
     },
@@ -203,10 +210,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     title: 'Goblin Wall',
     regionAndStream: 'Tipa Peninsula · Open from Year 2, before the Fire Stream',
     hotspots: 'Fire · Earth',
+    cutoffWarning:
+      'Claim Iron Armor before the third Myrrh drop of Year 2. Switch to your Alchemist in Tipa and talk to their father again after he gives you Gil. From here on, collect the current scroll before advancing the year: once the next rank replaces it, you cannot go back for it.',
     summary:
-      'Goblin Wall opens north of Tipa in Year 2. Its Fire Hot Spot lets you enter Iron Mine Downs if you did not set Fire at Cathuriges.',
+      'Goblin Wall opens north of Tipa in Year 2. Use its Fire Hot Spot before crossing into Iron Mine Downs if you left the mine without setting Fire. You only need three Myrrh drops this year, so you can choose among the four dungeons once they’re open.',
     steps: [
-      'Talk to the four production fathers in Tipa (Alchemist Rank 1: Iron Armor). At Goblin Wall’s entrance, clear the Goblin and Flan ahead and the Mage and Bat on the right. Climb the western ramp; keep Fire for the Flans and Goblins.',
+      'At the start of Year 2, switch through your four trade characters and visit each one’s father in Tipa. The Alchemist should reach Rank 1 and hand you Iron Armor on the second talk. Keep this routine every year. After Myrrh drops, leave family letters unanswered on your Alchemist and save gifts for other characters’ families.',
+      'At Goblin Wall’s entrance, defeat the Goblin and Flan ahead and the Mage and Bat on the right. Climb the western ramp; keep Fire Magicite ready for the Flans and Goblins.',
       'Area 1 west: Pass the Earth Hot Spot on the upper ledge and clear the two branches to the west. Strike the glowing skulls from above and descend to loot the cells below. Hit both switches on the upper-left ledge, then explore the rear-left of the connected tunnel for Stamp #4.',
       'Area 1 east: Return to the Earth Hot Spot, go east and strike the skulls along the descent. The lower skull releases the chest in the far-right entry-floor cell. Backtrack for it, then use the tunnel just above that switch to reach Area 2. Rock-filled cells open on later cycles, not by repeated hits.',
       'Area 2: Climb to the skull row. The outside switches release chest cells; the two middle switches open the lower passage across the gap. Collect the lone cell chest on this side, then go back down and cross the tunnel. Use Blizzard on the Electric Jellyfish; Thunder is ineffective against it.',
@@ -226,7 +236,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       name: 'Goblin King',
       climateAndMog: 'Temperate stone fortress; keep Cure and Clear ready against status magic.',
       keyAttacks: 'Teleport, staff swipe, Thunder spells, poison cloud, and Goblin reinforcements.',
-      recommendedFusion: 'Quick Focus Attacks or Holy (Element→Life), with Cure and Clear.',
+      recommendedFusion: 'Use quick Focus Attacks or Holy. To make Holy alone, put Fire, Blizzard, or Thunder before Life in the Command List and fuse them. In the opposite order you get Slow. Bring Cure and Clear.',
       strategy: [
         'Open the bone gate with the two Goblin keys, then thin any reinforcements before they hem you in.',
         'Follow the light from the teleport and charge a Focus Attack where the boss will reappear. Break off when he starts casting over your position.',
@@ -244,16 +254,17 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     regionAndStream: 'Vale of Alfitaria · Year 2 Water Stream (Iron Mine Downs ↔ Vale of Alfitaria)',
     hotspots: 'Wind · Earth',
     cutoffWarning:
-      'Cycle 1–2 Loot Note: Tida’s Shiny Shard is restricted to Cycles 1–2 (aside from rare caravan events). Grab it before advancing Tida to Cycle 3. Keep Mog’s fur Long for Tida’s cold ruins.',
+      'Get Shiny Shard in Tida on Cycle 1 or 2. After taking Tida’s second Myrrh drop, don’t take four more drops elsewhere until you have it. The shard stops dropping here when Tida reaches Cycle 3; outside Tida, it only comes from rare caravan events.',
     summary:
-      'Retune to Water in Mushroom Forest to reach the Vale of Alfitaria. Visit Alfitaria for Stamp #15 and gear services, then enter abandoned Tida. The west-bank Jegon River stamp waits until the ferry crosses in Year 3.',
+      'Use the Water Hot Spot in Mushroom Forest before crossing to the Vale of Alfitaria. Stop in Alfitaria for Stamp #15 and gear, then head to Tida. You can reach the western bank of the Jegon River for its stamp when the ferry starts in Year 3.',
     steps: [
       'Keep Mog’s fur long. From the entrance take the west chest for a Phoenix Down and the short north branch for Clear; then follow the long east alley for Fire from the Gremlin and Cure from the Carrion Worm.',
       'Area 1, lower alleys: Cross the narrow land bridge and descend the ramp. A Bomb drops the first key. Burn the vines off the southwest pedestal with Fire, open the gate, clear the Skeletons and take the two chests. Leave the room and continue southeast to the Earth Hot Spot and two more chests; examine the ruined house for Stamp #3.',
       'Area 1, north exit: Backtrack to the ramp and go north to the next locked gate. Defeat the Worms and Bomb for the second key, but check the eastern dead end for the chest behind the Skeletons before entering Area 2.',
       'Area 2, Earth Hot Spot: Burn the left membranes for a chest; the middle branch is an enemy dead end. Use the right-hand membrane for the maze. Fire barriers grow back, so bring Mog and the Chalice through before they close.',
       'Area 2, residential alleys: Keep to the right wall for the full chest route. Take the key from one of the two Bombs, burn the pedestal vines, and loot both chests beyond the gate. Back on the right wall, burn through the next membranes for a far-end Artifact chest. Hugging the left wall instead skips these treasures and reaches the field faster.',
-      'Cross the Hell Plant field to the northwest bridge. Before crossing, burn the south membrane for one scroll chest and check the branch to the left for another. Cross the bridge, get the final key from a Carrion Worm, clear the pedestal vines and open Armstrong’s gate. Use Earth for the Year 2 stream to Veo Lu before finishing the run.',
+      'Cross the Hell Plant field to the northwest bridge. Before crossing, burn the south membrane for one scroll chest and take the branch to the left for another. Cross the bridge, get the final key from a Carrion Worm, burn the vines off the pedestal, and open Armstrong’s gate. Set the Chalice to Earth before leaving Tida if you’re heading to Veo Lu next.',
+      'If this is your fifth Myrrh drop and River Belle Path was your first, that tree is ready again. Return to River Belle Path to see Cycle 2: expect stronger enemies and new loot. Replaying a dungeon while its tree is still dry lets you look for gear without advancing the year.',
     ],
     pickups: [
       {
@@ -286,11 +297,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     regionAndStream: 'Vale of Alfitaria · Year 2 Water Stream (Supplies Fire & Water Hotspots)',
     hotspots: 'Fire · Water',
     summary:
-      'A Year 2 alternative for the Myrrh quota, with a stamp and Fire and Water Hot Spots. The manor doors use rotating tribe crests, not keys. Clear the Tonberry Chefs to start the courtyard boss fight.',
+      'Moschet Manor is another place to collect Myrrh in Year 2. To start the boss fight, open the doors with your tribe’s crest and defeat the Tonberry Chefs inside.',
     steps: [
       'Pick up Life from the left entrance chest and check the right side for Cure. Each door plate cycles through the four tribes. Stand on it when your character’s crest is shown; use the matching plate inside to reopen the door on the way out.',
       'Start at the southwest door: Check Maggie’s bedroom for a scroll chest and the Water Hot Spot, then cross to the southeast storeroom for the Gremlin, the first Chef and its chest. Use two different elements to ground the courtyard Gargoyles with Gravity; Coeurls can drop Chocobo Pocket.',
-      'Work clockwise up the east wing: Clear the kitchen (three Chefs), then search behind the furniture in the northeast parlor for the hidden Chef. Check that room’s chest and Fire Hot Spot. Neither Hot Spot is the Unknown Element.',
+      'Work clockwise up the east wing. Defeat the three Chefs in the kitchen, then look behind the furniture in the northeast parlor for the hidden Chef. Check that room’s chest and Fire Hot Spot.',
       'Cross to the north room and clear its two Chefs and Gargoyles. In the northwest library, defeat the two Chefs and check the Artifact chest; the books around the room give optional lore.',
       'Finish in the west dining room: Open the Artifact chest and examine beneath the table for Stamp #1. Clear the remaining Chef only once you are ready; leaving the final room after all ten Chefs are down starts the fight in the courtyard.',
     ],
@@ -323,16 +334,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 2',
     title: 'Veo Lu Sluice',
     regionAndStream: 'Veo Lu · Year 2 Earth Stream (Vale of Alfitaria ↔ Veo Lu)',
-    hotspots: 'None',
     summary:
-      'Cross the Year 2 Earth Stream to Veo Lu and visit Shella for Stamp #14. Follow the full-water gate route on your first run. A clear now does not prevent the Year 5 drought; return then to revive the Pumpflowers or wait until Year 8 for the river to refill.',
+      'Cross the Year 2 stream to Veo Lu with the Chalice set to Earth. Check the hollow tree behind the crates in Shella for Stamp #14, then use the pumps to open the sluice gates.',
     steps: [
       'Leave Mog’s fur long. Check the chest west of the entrance for a Phoenix Down. At the first fork take the north spur to the switch: set the Chalice on it, take the key from the spout to the southeast, then bring the Chalice over if the miasma makes you drop the key. Take the key to the south gate.',
       'After Gate 1, take the west chest among the trees and the east chest at the dead end. At the next pump you can open a shortcut toward the boss. For the fuller route, continue southeast along the pool to the chest guarded by the Toad, Lizardman and Ice Bomb; then return west and use the next pump and key to cross the outer sluice.',
-      'At the boss approach, clear the Flan, Lizardmen and Griffin. Use the eastern switch to raise the last key, bring it west to the boss-door pedestal, and keep the Chalice with you when fetching it. Before entering, take the north path around the reservoir and examine the right cliff for Stamp #11. The Griffins are a source for the Blizzard Ring.',
-      'Defeat Golem for Myrrh and choose an Artifact if offered. The water will still disappear at the start of Year 5. During the drought, collect the newly exposed basin chests before restoring the water, and use Life (Raise) on the six wilted Pumpflowers, not weapon strikes.',
-      'Drought route, Pumpflowers 1–3: From the entrance go south, then follow the north branch west to the exposed upper basin. Loot it and revive the plant inside (#1). Return to the upper path and go west then south to the first key switch; revive its plant (#2), raise the key and use the south gate. Take the stairs into the next dry basin to loot it and revive the plant on its east side (#3).',
-      'Drought route, Pumpflowers 4–6: Climb back up and go west to the next pedestal; its plant is just south on the left (#4). Continue south and then west to the far gate, revive its plant (#5) and use its key. Follow the left edge north to the last wilted plant (#6), then use the last switch if continuing to Golem. Restoring all six brings back the Jegon ferry; earning another Myrrh Drop is not required.',
+      'On the way to the boss, defeat the Flan, Lizardmen, and Griffin. Keep the Chalice with you and use the east switch to raise the final key. Carry it west to the boss door. Before entering, follow the north path around the reservoir and examine the cliff on the right for Stamp #11.',
+      'Defeat Golem, take the Myrrh, and pick one reward. The Blizzard Ring can drop from Griffins or show up in the boss rewards. A Magicite Ring is a permanent Artifact: once you keep the Blizzard Ring, you can add Blizzard to your Command List in any dungeon and fuse it like the spell from a Magicite stone.',
     ],
     pickups: [
       {
@@ -365,9 +373,10 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     regionAndStream: 'Plains of Fum · Year 3 ferry across the Jegon River',
     hotspots: 'Wind',
     summary:
-      'Take the Jegon River ferry to the Fields of Fum (grabbing town stamp ms-20 along the east perimeter wall) and descend into Selepation Cave’s switch-operated elevator caverns.',
+      'The Jegon River ferry can take you to the Plains of Fum in Year 3. Visit Fields of Fum before heading to Selepation Cave, where glowing stones open gates and lifts lead to hidden chests.',
     steps: [
-      'Talk to the production families in Tipa (Alchemist Rank 2: Warrior’s Weapon). Take the Jegon ferry in Year 3, check the west bank for Stamp #21, and visit Fields of Fum for Stamp #20. Leave Mog’s fur long.',
+      'Before leaving Tipa in Year 3, use each of your four trade characters to talk to their father. On your Alchemist, talk again after getting Gil to claim Warrior’s Weapon at Rank 2. Keep skipping replies to Alchemist family letters.',
+      'Take the Jegon ferry. Check the trail past the sign on the west bank for Stamp #21, then follow the eastern wall in Fields of Fum for Stamp #20. Leave Mog’s fur long for the cave.',
       'Area 1 ground floor: Sweep the east branch for Magicite before returning west. Check the chest up the far-west stairs, then open the nearby gate by hitting both glowing stones together with a single swing or Focus Attack. In co-op, coordinate simultaneous hits if there is an extra stone.',
       'Beyond the first rock gate, check the stair alcove behind the Blazer Beetle for a scroll chest. Open the second gate the same way and clear the two Beetles on the west passage to Area 2.',
       'Area 2 west: From the first crossroads follow the west and north branch for its Artifact chest. Return to the fork and go east for the scroll chest, then double back into the south passage to return to Area 1’s upper level.',
@@ -403,17 +412,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 3',
     title: 'Daemon’s Court',
     regionAndStream: 'Plains of Fum · Year 3 ferry across the Jegon River',
-    hotspots: 'None',
     cutoffWarning:
-      'Get Eyewear Techniques in Daemon’s Court while it is still in Cycle 1 or 2. When Myrrh regrows after the second harvest, the dungeon advances to Cycle 3 and the chest’s scroll changes to Designer Glasses. Finish farming before collecting four more drops elsewhere; local cycles never go back down.',
+      'Open the scroll chest by the north side of the arena for Eyewear Techniques in Cycle 1 or 2. If you take a second Myrrh drop here without the scroll, return before taking four more drops elsewhere. When this tree refills a second time, Daemon’s Court is permanently in Cycle 3 and that chest gives Designer Glasses instead.',
     summary:
-      'From Fields of Fum, sweep the ramparts and courtyard for the two roaming key carriers, a Cycle 1–2 scroll, and the bridge detour that opens treasure in Conall Curach.',
+      'Go from Fields of Fum to Daemon’s Court. Find the two Lizardmen carrying keys, check the scroll chest, and break the wooden bridge if you want to reach a hidden path in Conall Curach later.',
     steps: [
       'Start with the Magicite chest east of the entrance. Take the stairs to the west catwalk for Cure, then the stairs on the other side of the boss gate for Life. Put an element before Life to make Holy for Wraiths. Blizzard controls the Lizardman groups, and the catapults let you hit groups before closing in.',
       'On the east side of the arena, check the raised walkway and the ground beside the wooden platform. Loot the scroll chest near the north side of the arena scaffolding for Eyewear Techniques in Cycles 1–2, then circle behind the arena and examine under the wooden walkways for Stamp #9.',
       'Sweep the west, north and east ramparts for their chests, including both ends of the east wing and the two chests on the north wall. Look for two fast, gold-marked Lizardmen along the ramparts or east of the canal; their positions can vary. Cross the canal on the south stone bridge, not the north wooden bridge.',
       'Optional Conall Curach shortcut: Kill the Fire Bomb on the eastern wooden bridge and let its explosion break the bridge. Exit to the world map and do it again on a second visit. The debris creates a path to the Selkie graves and two chests in Conall Curach.',
-      'Carry both crescent keys back to the pedestals at the central arena door. Finish the chest route and pick up the Cycle 1–2 scroll before entering; Aegis is a top-bracket clear reward on Cycle 3, not guaranteed loot.',
+      'Carry both crescent keys to the pedestals at the arena door. Finish checking chests for Eyewear Techniques before entering on Cycle 1 or 2. On Cycle 3, Aegis can appear among the best boss rewards; aim for at least 161 Bonus Points in solo play.',
     ],
     pickups: [
       {
@@ -451,11 +459,10 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 4',
     title: 'Mount Kilanda',
     regionAndStream: 'Kilanda Island · Boat from Port Tipa (or Leuda ferry route)',
-    hotspots: 'None (Volcanic Climate — Trim Mog’s Fur Short!)',
     summary:
-      'Sail to the volcanic island of Mount Kilanda. Talk to all Tipa fathers at the start of Year 4 first—Blacksmith, Tailor, and Merchant hit Lv. 3 this year, and Alchemist Rank 3 awards Flame Armor!',
+      'Sail to Mount Kilanda to explore the volcano. Catch the Goblins carrying swords before they reach the boss to make the fight easier.',
     steps: [
-      'Start Year 4 in Tipa by talking to all 4 production fathers: Blacksmith, Tailor, and Merchant reach Lv. 3 (unlocking Dark Sphere & Ultimite in the shop!), and Alchemist Dad grants Flame Armor (Rank 3).',
+      'Start Year 4 in Tipa. After three years of visits, the Blacksmith, Tailor, and Merchant can reach Lv. 3. Check the Merchant for Dark Sphere and Ultimite. Speak to the Alchemist’s father again after the allowance to collect the Rank 3 scroll, Flame Armor.',
       'Take Tristan’s Kilanda ferry from Year 4 and trim Mog short. At the landing, open the chest to the left for Magicite. At the first fork, go east past Lava Ahrimans and a Lamia for two chests. Return to the main path and take the long west spur by the first water jar for two more.',
       'Return to the first jar and toss it into the glowing fire pit to raise a bridge. Cross and defeat the Blazer Beetles for Blizzard and Thunder. Go east to the chest by the cave and examine the cave for Stamp #12. Then carry the next jar to its pit northwest of the nest to raise another bridge to Area 2.',
       'Area 2: Immediately intercept the sword-carrying Goblins running uphill (near the entrance and along the eastern slope; up to three can carry spare swords depending on cycle). Every carrier stopped removes a replacement sword from Iron Giant. Clear Coeurls and Ogres one at a time and check the branches around the central bridge for the three chests. An Ogre may drop the Fire Ring; the upper chest is a Kilanda Sulfur target on return visits.',
@@ -490,13 +497,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 4',
     title: 'Conall Curach',
     regionAndStream: 'Rebena Plains · Year 4 Water Stream (Fields of Fum ↔ Rebena Plains)',
-    hotspots: 'None (Cold Swamp — Long Fur on Mog!)',
     cutoffWarning:
-      'Get the Eternal Armor scroll (crafts Eternal Mail) from the armor-scroll chests in Cycle 1 or 2. Check for it before leaving the dungeon and before harvesting four more drops elsewhere after Conall Curach’s second harvest. Its Cycle 3 chest pool no longer contains it (Lynari Desert Cycles 1–2 is the only other base dungeon fallback).',
+      'Look for Eternal Armor, the scroll that makes Eternal Mail, in the armor-scroll chests on Cycle 1 or 2. If you take Conall Curach’s second Myrrh drop without it, come back before taking four more drops elsewhere. It stops appearing here in Cycle 3. Lynari Desert on Cycle 1 or 2 is the only other story dungeon with this scroll.',
     summary:
-      'Trudge through the eerie misty bog of Conall Curach. Pack Life + Element Magicite (or Holy Ring in Remastered postgame) to break Dragon Zombie’s undead defenses and watch for De Nam’s letter chain.',
+      'Pick up Life and an elemental spell to fuse Holy. You’ll need it to make the Dragon Zombie and other ghosts vulnerable. Check the De Nam letters as you travel if you’re following his story.',
     steps: [
-      'Attune to Water before the Year 4 ferry route through the Plains of Fum into Rebena Plains. Leave Mog’s fur long. For the Missing Princess chain, start in Alfitaria; the later Marr’s Pass encounter is on an odd year.',
+      'If you haven’t visited Tipa in Year 4 yet, speak to your four trade fathers and claim Flame Armor from the Alchemist at Rank 3. The Merchant sells Dark Sphere and Ultimite at Lv. 3.',
+      'Set the Chalice to Water before crossing from the Plains of Fum to Rebena Plains. Leave Mog’s fur long. To follow the Missing Princess, start in Alfitaria. The later visit to Marr’s Pass needs to be in an odd-numbered year.',
       'Area 1: Hug the right edge past Snow Mu to the Ice Bombs and Phoenix Down chest. Follow the coast north to the plank fork, then turn left. In the open marsh check the two southern scroll chests, then the chests northeast and north of the southwest one. Exit northwest. Pick up Life and an element for Holy so the later Ghosts cannot stall the run.',
       'Area 2: Go right at the first fork (left is a Toad and tablet detour). At the second fork, the left branch crosses the log bridge only if you broke the wooden bridge in Daemon’s Court twice; check the chest beside the logs and the one beyond the graveyard fight. Return and take the right fork to continue.',
       'Take the right-side Artifact chest at the next fork, then go left. At the first south branch, check the chest and examine behind the lone tree for Stamp #6. Return, check the chest beside the junction and sweep both the sinking-island crossing and its north loop for treasure. Do not linger on the sinking platform.',
@@ -532,17 +539,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 4',
     title: 'Rebena Te Ra',
     regionAndStream: 'Rebena Plains · Year 4 Water Stream (Fields of Fum ↔ Rebena Plains)',
-    hotspots: 'None (Cold Ruins — Long Fur on Mog!)',
     summary:
-      'Rebena Te Ra uses three different locks: weighted plates, elemental spell orbs, and panels triggered by taking matching damage. Bring Holy for the Lich and look for Ribbon in the Cycle 3 top reward set.',
+      'Use your weight, spells, and even enemy attacks to open the locks in Rebena Te Ra. Bring Holy for the Lich. On Cycle 3, aim for at least 233 Bonus Points in solo play for a chance at Ribbon.',
     steps: [
-      'Area 1: Attack suspicious paired chests near the entrance to expose Mimics; the real chests supply Life and elemental Magicite. Put an element before Life for Holy against the Ghosts. In the southwest ruins, find the Sonic Bat at the northwest corner and take its crescent key.',
+      'Area 1: Leave Mog’s fur long. Attack suspicious paired chests near the entrance to expose Mimics; the real chests give you Life and elemental Magicite. Fuse an element before Life to make Holy for the Ghosts. Find the Sonic Bat in the northwest corner of the southwest ruins and take its crescent key.',
       'Use that key on the northeast gate first for the full chest route. Inside, take the path southwest alongside the pyramid for an Artifact and the second key. Carry it back to the western gate; hold one pressure plate with the Chalice and stand on the other. Check the Life chest behind the barrier, then take the west northbound passage into Area 2.',
       'Area 2 west: Take the first chest, hit the blue orb with Blizzard and the red orb beyond it with Fire, and strike each orb with your weapon after its shield drops. Loot the Cerberus room. Disable the twin Fire/Blizzard orbs together: split casts in co-op, or solo land a slow -ga cast on one and a quick opposite-element cast on the other, then strike both before they reset.',
-      'Take the chest left of the double gate. Cast through the next barrier at the white orb, identify the real chest among the Mimics, then return to the double gate and disable the east orb with Thunder and a strike. For the center branch’s scroll chest, enter Area 2 from Area 1’s center passage and take the left alcove first; proceed by letting the Skeleton Mages hit you on the blue Blizzard panel, then the red Fire panel.',
+      'Take the chest left of the double gate. Cast through the next barrier at the white orb and find the real chest among the Mimics. Return to the double gate, cast Thunder on the east orb, and finish it with a weapon strike. For the center branch’s scroll chest, enter Area 2 via Area 1’s center passage and check the left alcove. Let the Skeleton Mages hit you with Blizzard on the blue panel, then with Fire on the red one.',
       'Area 2 east: At the north key gate, detour east and let the nearby Skeleton Mage hit you with Thunder while on the purple panel. At the four-panel gate, remove gear that prevents burning, let the Fire Skeleton ignite you, and run across all four panels before the burn ends. Keep the caster alive until the gate opens; check the chest just right of the gate.',
       'Moving-wall puzzle: Ride the left block up to reach the wall controls, lower the right wall and check the chest across it. The crescent key is high on the right. In co-op have one player operate the lift while another stands on the right block. Solo, leave the Chalice on the top Up switch; use the lower controls to send the wall down, then run around onto the right block before the Chalice raises it again. Retrieve the Chalice and carry the key back to the central north gate for Stamp #16 and its Artifact chest.',
-      'Exit circuit: Back at the four-panel gate, go south. Let the Skeleton Mages trigger the two exit panels with Blizzard on the left and Fire on the right. Return to Area 1, step on the shortcut plate down the stairs, then go back up and cross the rubble to the pyramid roof. Step on the roof plate to open the arena at its base.',
+      'Go south from the four-panel gate. Let the Skeleton Mages hit you with Blizzard on the left exit panel and Fire on the right one. Return to Area 1 and go downstairs to press the shortcut plate. Go back up and cross the rubble onto the pyramid roof. Step on the roof plate to open the boss door below.',
       'Before the boss, descend the left pyramid stairs for the upper chest and cast at the white orb there to open the lower side passage. Double back via the shortcut stairs for the final chest. Return to the entrance, go north to the pyramid door, and bring Holy, Cure and an elemental spell for the Lich’s shield orbs.',
     ],
     pickups: [
@@ -561,7 +567,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       recommendedFusion: 'Holy (Element→Life, not Life→Element), one elemental spell or ring, and Cure.',
       strategy: [
         'Clear the Skeleton, then cast elemental magic at both arena orbs to disable the barrier. Holy will not bypass that shield.',
-        'Once the shield is down, cast Holy to make the Lich corporeal and follow with Focus Attacks or more Holy. If the shield returns, disable the orbs again; retreat when the electrical halo appears.',
+        'Once the shield drops, cast Holy to make the Lich solid, then use Focus Attacks or more Holy. If the shield comes back, disable the orbs again. Back away when you see the electrical halo.',
       ],
       notableArtifacts: 'Gobbie Pocket, Sun Pendant and Ribbon (Cycle 3 top reward pool).',
     },
@@ -574,21 +580,24 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 5+',
     title: 'Lynari Desert — Unknown Element Puzzle',
     regionAndStream: 'Lynari Peninsula · Boat from Leuda (Year 5+)',
-    hotspots: 'Earth · Unknown (Mystery / Holy) Element — Crosses EVERY Miasma Stream',
+    hotspots: 'Earth',
     summary:
-      'Sail from Leuda (grabbing town stamp ms-23 behind the purple tent) into the scorching dunes of Lynari Desert to perform the mandatory 5-spell Unknown Element sequence that unlocks the Abyss.',
+      'Use five spells in the right order to reveal the Unknown Hot Spot in Lynari Desert. Set the Chalice on it to gain the Unknown Element, which lets you cross any Miasma Stream, including the one into the Abyss.',
     steps: [
-      'Take Tristan’s Year 5 ferry to Lynari Isle and visit Leuda first: trim Mog short and check behind the northwest purple tent for Stamp #23. In the desert, pick up elemental Magicite from the Scorpions near the entrance sandfall and Cure from the Lamia by the first quicksand pit.',
+      'Return to Tipa at the start of Year 5. Talk to the Alchemist’s father twice and get Clockwork at Rank 4. In each later year, visit him before heading out and collect that year’s scroll after the allowance. Keep skipping replies to family letters on this character. See Tribes & Trades for all 13 years; the dates assume your rank went up each year.',
+      'Take Tristan’s Year 5 ferry to Lynari Isle and visit Leuda first. Trim Mog’s fur short and check behind the northwest purple tent for Stamp #23. In the desert, pick up elemental Magicite from the Scorpions near the entrance sandfall and Cure from the Lamia by the first quicksand pit.',
       '1 — Thunder: Pass the first quicksand pit and work north beyond the Zu. Check the isolated chest and the one southeast of it. Pass the three rocks for now and cast Thunder on the larger cactus north of them; the camera confirms the hit.',
       '2 — Gravity: Follow the north boundary east to the ruined tent. Fuse two different elements and cast Gravity on the tent.',
       '3 — Fire: Follow the eastern boundary south past two sandfalls and a Zu to the mushroom-shaped rock near a quicksand pit. Cast Fire and check the nearby chest.',
       '4 — Blizzard: Return to the three rocks just southeast of the cactus. Cast Blizzard on the smallest, then the middle, then the largest rock; wait for the confirmation.',
-      '5 — Holy: Head south toward the entrance, keeping to the west edge past the pit. Look for the newly bloomed flower near the bones; a Scorpion south of it can supply Life. Cast Holy (Element → Life, not Life → Element) on the flower and place the Chalice on the Unknown Hot Spot. Do not overwrite that attunement at the Earth Hot Spot; Unknown crosses every stream.',
+      '5 — Holy: Head south toward the entrance. Keep to the west edge past the pit and look for the flower that bloomed near the bones. A Scorpion to the south can drop Life. Fuse an element before Life to make Holy, cast it on the flower, and place the Chalice on the Unknown Hot Spot. Do not switch it back to Earth on the way out.',
       'Northwest chest loop: Follow the west edge north to the chest near a sand pit, then turn southwest at the next branch. By the Earth Hot Spot, take the east chest behind the Lamias, then follow the west branch south and break the plants outside the little cave. Open the Artifact chest and examine behind it for Stamp #5.',
       'Area 1 quicksand route: The northwest pit by the chest sends you to the southeast loot pocket. Open its chest and the guarded chest south of it, then use the pit to the west to return near the mushroom rock. The far southeast pit near that rock is the exit to Area 2.',
       'Area 2: Head north past Sand Sahagins and the Chimera. Check the northwest scroll chest first, then take the northeast branch through breakable plants. Strike the cactus south of the Hot Spot for an Artifact. Continue north, sweep west for the next chest and the second breakable cactus, then return to the fork and break the north barrier to Area 3.',
       'Area 3: Follow the rim east past the huge boss basin to the dead-end cactus. Break it for a chance at Cactus Flower on a return visit; bring it to Tristan for a ferry discount if it drops. Backtrack to the basin, descend and clear successive Scorpion waves to drain the sand and expose Antlion.',
-      'After the fight, collect Myrrh and choose one offered Artifact. Return via Leuda to Port Tipa. If the Jegon ferry is stopped, use Unknown to reach Veo Lu Sluice and revive its six Pumpflowers before taking the ferry toward the final region.',
+      'After the fight, collect Myrrh and choose one Artifact. Return via Leuda to Port Tipa. The Jegon River dries up in Year 5 even if you cleared Veo Lu Sluice earlier. To restart the ferry before Year 8, use Unknown to reach the sluice and revive all six wilted Pumpflowers with Life (Raise), not weapon hits. Take the eight newly exposed chests before restoring the water.',
+      'Pumpflowers 1–3: From the sluice entrance, go south, then take the north branch west into the exposed upper basin. Open its chests and cast Life on the first plant. Return to the upper path and go west, then south to the first key switch. Revive the second plant there, raise the key, and open the south gate. Go downstairs to the next dry basin; open its chests and revive the plant on the east side.',
+      'Pumpflowers 4–6: Go back upstairs and head west to the next pedestal. Revive the plant just south of it on the left. Continue south, then west to revive the fifth plant near the far gate. Use its key, then follow the left edge north to the last plant. When all six are alive, the ferry returns. You don’t need to fight Golem or collect another Myrrh drop.',
     ],
     pickups: [
       {
@@ -619,18 +628,17 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 5+',
     title: 'Mount Vellenge — Endgame Finale',
     spoilerTitle: 'The Abyss & Final Region',
-    regionAndStream: 'The Abyss · Unknown Element Stream Only (No Myrrh Tree · Cycle 1 Permanent)',
-    hotspots: 'None (No Myrrh Tree — Always Cycle 1)',
+    regionAndStream: 'The Abyss · Unknown Element required',
     cutoffWarning:
-      'PERMANENT ALCHEMIST RANK 11 & 12 CUTOFF! Talk to your Tipa Alchemist father once per year up to Year 12 (Rank 11: Ring of Invincibility → Force Ring at Lv. 3 Tailor) and Year 13 (Rank 12: Greatest Weapon → Ultima Weapon at Lv. 3 Blacksmith). Advancing to Rank 12 without claiming Rank 11 permanently destroys Ring of Invincibility on that save!',
+      'When your Alchemist reaches Rank 11 (Year 12 at the earliest), talk to their father again after the allowance. Check that Ring of Invincibility is in your inventory before taking the year’s third Myrrh drop. You lose this only copy of the Force Ring recipe forever if you reach Rank 12 first. At Rank 12 (Year 13 at the earliest), make the same visit to claim the only Greatest Weapon scroll.',
     editionDelta: {
       remastered:
-        'Clearing [[SPOILER:The Final Mountain|Mount Vellenge]] unlocks all 13 Postgame Hard Mode Dungeons (plus 6 new Artifacts, 9 Ultimate Weapons, and 18 postgame Memory Crystals). You can reload afterward to finish Stamps, Artifacts, and Alchemist Years 12–13.',
+        'The ending earns Caravan of Legend on PS4. Reload your save to finish stamps, Artifacts, and any remaining Alchemist scrolls.',
       gcn2003:
-        'Clearing [[SPOILER:The Final Mountain|Mount Vellenge]] completes the original GameCube story (no postgame Hard Mode dungeons). Reload your save to finish 73 Artifacts, 23 Blazin’ Caravans stamps, and Alchemist Rank 11–12 scrolls.',
+        'After the ending, reload your save to finish the 73 Artifacts, 23 Moogle Stamps for Blazin’ Caravans, and any remaining Alchemist scrolls.',
     },
     summary:
-      'Cross the Abyss with the Unknown Element, visit [[SPOILER:Hidden Sanctuary|Mag Mell]] for Stamp #17, collect the final dungeon stamp (Stamp #18) inside [[SPOILER:The Final Mountain|Mount Vellenge]], and face the three-stage endgame gauntlet for Caravan of Legend.',
+      'Cross into the Abyss with the Unknown Element. Stop at [[SPOILER:Hidden Sanctuary|Mag Mell]] for Stamp #17, then find Stamp #18 in [[SPOILER:The Final Mountain|Mount Vellenge]] before the final fights.',
     steps: [
       'Save on the world map before crossing the Unknown Stream from Rebena Plains. On the far side, stop at [[SPOILER:Hidden Sanctuary|Mag Mell]]: take the west branch at the first junction and check north behind the cocoon dome for Stamp #17. Check your Alchemist rank back in Tipa before advancing any more years.',
       'Before entering [[SPOILER:The Final Mountain|Mount Vellenge]], leave Mog’s fur long and stock Cure, Phoenix Downs and useful food. Bring elemental Rings if you have them so you can fuse Holy and Gravity early. This dungeon stays in Cycle 1 and has no Myrrh Tree: the chests are for temporary help, not a retained Artifact after the clear.',
@@ -639,7 +647,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Area 2: Heal before approaching the purple crystals: they shut down the Chalice aura nearby. Destroy them with your weapon, using ranged Focus Attacks if available. Loot the chest by the second crystal after dealing with the Tonberry, then fork east under the land bridge and examine the right wall for Stamp #18.',
       'Return to the southwest trail for the chest at the next crystal. Pass the final Tentacles, break any crystal on your approach, and heal before the southeast arena entrance. Beat [[SPOILER:Endgame Boss|Meteor Parasite]] to reach [[SPOILER:Final Arena|Nest of Memories]]. There is no town resupply between the finale fights; make sure Phoenix Downs stay slotted.',
       'In [[SPOILER:Final Arena|Nest of Memories]], speak to [[SPOILER:Final Avatar|Mio]], defeat the first Minions, and use the diary to answer the memory questions. Cross the recollection door five times; wrong answers lead to more Minion fights. Mog does not accompany you here, so rely on your own spells, food and revives.',
-      'Defeat [[SPOILER:True Final Boss|Raem]], then approach the blue orb to start the [[SPOILER:Final Phase|Memiroa]] fight. Cast Cure on Memory Bubbles to get special single-use Magicite; save it for the vulnerable upper body. Finish the downed boss to trigger the ending. In Remastered, return to the world map to start the high-difficulty dungeons.',
+      'Defeat [[SPOILER:True Final Boss|Raem]], then approach the blue orb to start the [[SPOILER:Final Phase|Memiroa]] fight. Cast Cure on Memory Bubbles to get special Magicite you can use once. Save it for when the upper body comes down. Finish the downed boss to reach the ending.',
     ],
     pickups: [
       {
@@ -677,7 +685,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         'Against [[SPOILER:True Final Boss|Raem]], clear the first pair of Minions, then stick to one flank so you only draw the nearer one as they return. Sidestep the slow bubbles and stay close enough to move behind the laser’s impact area.',
         'Against [[SPOILER:Final Phase|Memiroa]], cast Cure on Memory Bubbles before they are eaten. Damage the lower mouth until the upper body descends, then use the stored Memory Magicite for powerful spells, healing or a chance at invincibility.',
       ],
-      notableArtifacts: 'No permanent Artifact choice. In Remastered the story clear earns Caravan of Legend and unlocks the high-difficulty dungeons.',
+      notableArtifacts: 'You do not take home an Artifact from this clear.',
     },
     storyModeEssential: true,
   },
@@ -685,26 +693,21 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     id: 'wt-15-hard-dungeons-overview',
     order: 15,
     yearId: 'postgame',
-    yearLabel: 'Postgame',
-    title: '13 Postgame Hard Mode Dungeons & Rainy Ruins',
-    regionAndStream: 'All 13 Remastered High-Difficulty Portals ([[SPOILER:The Final Mountain|Mount Vellenge]] has no Hard Mode)',
-    hotspots: 'Unknown Element grants instant access to all 13 Hard Mode portals',
+    yearLabel: 'After the Ending',
+    title: 'Remastered Hard Mode Dungeons',
+    regionAndStream: 'World map · Remastered only',
     cutoffWarning:
-      'Storage Mog Crafting Rule: Crafted Weapons, Armor, and Accessories CANNOT be transferred between your 8 Tipa characters! Transfer Hard Mode Scrolls, Materials, and Gil via Storage Mog first, then forge on the character who will equip them.',
-    editionDelta: {
-      remastered:
-        'Unlocks after clearing the ending: 13 renamed High-Difficulty portals (multiplayer rooms rotate by weekday with all 13 open Fri–Sun; solo players enter any unlocked portal on the world map), 6 new Artifacts (5 chance-based dungeon Artifact chest pickups + Meteor Ring from Rainy Ruins’ high-score completion pool), 9 Ultimate Weapons (Marr’s Pass Blacksmith, 65,000 Gil each), and 18 postgame Memory Crystals (4 dungeon Artifact chest pickups + 7 random Goblin Festival + 7 random Rainy Ruins completion rewards).',
-      gcn2003:
-        'Remastered Edition exclusive — the 2003/2004 GameCube version has no postgame Hard Mode dungeons.',
-    },
+      'Decide who will wear the gear before you craft it. You can’t move crafted weapons, armor, or accessories between your eight Tipa characters. Put the scroll, materials, and Gil in Storage Mog first, then switch to the character who will use them and have that character craft the gear.',
     summary:
-      'Use the 13 individual High-Difficulty dungeon cards below to build +2 status-resistance gear in order without confusing chance-based chest/enemy drops, dungeon Artifact pickups, and end-of-level completion reward pools. You keep all regular Crafting Materials found during a run, plus ONE item chosen from the 8-slot end-of-dungeon selection screen (up to 4 dungeon Artifacts/Crystals + 4 boss completion rewards).',
+      'After the credits in Remastered, load your clear save to unlock Hard Mode: tougher versions of 13 familiar dungeons with stronger enemies and new rewards. Choose them from the world map to play alone, or check the day’s online rooms to play with others.',
     steps: [
-      'Build your +2 resistance ladder first: Falling Leaves Path (Beginnings Armor/Guard = Thunder +2), Toadstool Forest (Empty Armor/Guard = Fire +2), Oblivion Village (Noble Armor/Guard = Ice +2), Dinner Party (Copycat Moogle/Kupo Guard = Curse +2), Frozen Sluice (Silver Armor/Guard = Stop +2), Pale Cave (Palladium Armor/Guard = Poison +2), and Afternoon Fort (Cursed Robe/Guard = Petrify +2).',
-      'Separate item sources when farming: Regular crafting materials found in chests, ice barriers, or monster drops are kept immediately; Stardust Rod, Royal Crown, Futsu-no-Mitama, Gravity Ring, Holy Ring, and the 4 Lilty Memory Crystals (Rolf Wood, Knocfelna, Alan Gyle, Donny Myrce) are chance-based dungeon Artifact chest pickups that compete with the 4 boss completion slots for your single end-of-level pick.',
-      'Farm your Tribe’s Ultimate Weapon completion-pool scrolls (forged at Marr’s Pass Blacksmith, 65,000 Gil each, for A New Power): Clavat → Miasma Pit (Twilight/Dawn Weapon → Lunathorn / Blaze Nova); Yuke → Misty Mount Kilanda (Smoldering/Gelid/Storm Weapon → Queen Rouge / Frost Magia / Evil Keraunos); Lilty → Moonlit Desert (Sealed/Aurora Weapon → Laevatein / Daybreak); Selkie → Foggy Swamp (Garden/Paradise Weapon → Faerie Tail / Evergreen).',
-      'Farm The Goblin Festival across multiple clears for its 7 random completion-pool Memory Crystals (pack Curse +2 / Poison +2 in the dungeon and Curse +2 / Petrify +2 for Goblin Lord; you pick 1 reward per clear, never all 7 in one run).',
-      'Before entering Rainy Ruins, equip Stop +2 and Slow +2 and bring a pre-existing Gravity source (such as Gravity Ring from Moonlit Desert or Misty Mount Kilanda), plus Holy for Testament. Defeat Testament for Caravan of Great Might. Aim for high scores to roll Table D for Meteor Ring; collect the seven Memory Crystals across different reward tables, including Table A for Sol Racht.',
+      'The online dungeon list changes by day, with all 13 available Friday through Sunday. You can enter any of the 13 from the world map alone on any day. Keep Unknown on the Chalice so every stream is open. There is no Hard Mode version of [[SPOILER:The Final Mountain|Mount Vellenge]].',
+      'Make gear with +2 resistance to protect against each dungeon’s worst attacks. Start with Beginnings Armor or Guard for Thunder +2 (Falling Leaves Path) and Empty Armor or Guard for Fire +2 (Toadstool Forest). Get Ice +2 from Noble Armor or Guard (Oblivion Village) and Curse +2 from Copycat Moogle or Kupo Guard (Dinner Party). Then get Stop +2 from Silver Armor or Guard (Frozen Sluice), Poison +2 from Palladium Armor or Guard (Pale Cave), and Petrify +2 from Cursed Robe or Guard (Afternoon Fort).',
+      'You keep regular crafting materials from chests, ice barriers, and enemies. After the boss, choose one reward from up to eight slots: up to four Artifacts or Crystals found on the run and four choices from the boss. Stardust Rod, Royal Crown, Futsu no Mitama, Gravity Ring, Holy Ring, and four Lilty Memory Crystals (Rolf Wood, Knocfelna, Alan Gyle, and Donny Myrce) can appear in dungeon chests. The sixth new Artifact, Meteor Ring, is a boss reward instead.',
+      'Get Ultimate Weapon scrolls as boss rewards, then take them to the Marr’s Pass Blacksmith with the materials and 65,000 Gil per weapon. For Clavats, Miasma Pit offers Twilight Weapon for Lunathorn and Dawn Weapon for Blaze Nova. For Yukes, Misty Mount Kilanda offers Smoldering Weapon for Queen Rouge, Gelid Weapon for Frost Magia, and Storm Weapon for Evil Keraunos.',
+      'For Lilties, Moonlit Desert offers Sealed Weapon for Laevatein and Aurora Weapon for Daybreak. For Selkies, Foggy Swamp offers Garden Weapon for Faerie Tail and Paradise Weapon for Evergreen. Making any one of the nine weapons earns A New Power on PS4.',
+      'There are 18 Memory Crystals to find here: four in chests, seven from The Goblin Festival’s boss rewards, and seven from Rainy Ruins’ boss rewards. Wear Curse +2 and Poison +2 for The Goblin Festival, then swap from Poison +2 to Petrify +2 for Goblin Lord. The boss offers a different set of Crystals based on your score and luck. Choose one per clear.',
+      'For Rainy Ruins, wear Stop +2 and Slow +2. Bring a way to cast Gravity as soon as you enter, such as the Gravity Ring from Moonlit Desert or Misty Mount Kilanda. Bring Holy for Testament. Beating Testament earns Caravan of Great Might on PS4. Aim for high Bonus Points for a chance at Table D and Meteor Ring. Collect the seven Memory Crystals across different reward sets, including Table A for Sol Racht.',
     ],
     pickups: [],
     inlineEnemies: [
@@ -830,7 +833,7 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
     boss: 'Jack Moschet & Maggie',
     recommendedResistances: 'Curse +2 · Ice +2',
     routeSteps: [
-      'No trash fights precede the boss: open all 12 courtyard chests first to stock 2 copies of every Magicite type.',
+      'There are no regular enemies before the boss: open all 12 courtyard chests first to stock 2 copies of every Magicite type.',
       'Step on the tribe-crest switch outside the southwest door (the only open manor room) to loot Maggie’s Artifact/Material chests, and hit Maggie several times for bonus Material drops.',
       'Exit back into the courtyard with Curse +2 and Ice +2 equipped to trigger Jack Moschet.',
       'Boss: Phase 1’s 3 Ghost Tonberries and Phase 2’s Curse/Holyga-casting Maggie CANNOT be killed—ignore them completely, sprint outside Jack’s purple Ground Pound ring, and punish his slow Ice Breath with melee combos/Focus Attacks.',
@@ -928,7 +931,7 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Leave Mog’s fur long and wear Fire +2 (plus Poison +2 if possible) for the swamp; grab the entrance Cure chest, get Raise/Thunder from the first Red Lizardman squad, and run Haste + Thundara + Food.',
       'Area 1: Cross the west reed planks into the open marsh and sweep all 4 chests (southwest → west Purple Ochu → northeast → north) while hunting Purple Ochus for Rainbow Stones; exit northwest.',
       'Area 2 & 3: Take Fork #1 left for an Artifact chest, Fork #2 left across the Daemon’s Court log bridge for another Ochu, Fork #4 north for Materials, and the pre-Area-3 long west/south U-path chest (Futsu-no-Mitama spot). In Area 3, hug the left coastline past the Ochu for the final Artifact chest.',
-      'Boss: Swap to Poison +2 and Petrify +2! Green Dragon is corporeal (NO Holy needed) and weak to Fire—stay past the plank midpoint when it closes in and cast Haste + Fira.',
+      'Boss: Swap to Poison +2 and Petrify +2! Green Dragon is solid (no Holy needed) and weak to Fire—stay past the plank midpoint when it closes in, cast Haste, and follow up with Fira.',
     ],
     chestAndEnemyDrops:
       'Chests: Hope Shard, Adamantite (chance). Purple Ochus: Rainbow Stone (chance; plus base kit scrolls).',
@@ -971,13 +974,13 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Mandatory prep: Equip Stop +2 (Valkyrie/Silver gear) and Slow +2, and bring a pre-existing Gravity source (e.g., Gravity Ring) to ground 4-unit Flying Squads (kill White Bat → Mosquito → Dark Ahriman → Tiny Abaddon). Watch for randomized Mimics beside nearly every chest.',
       'Area 1: Ground the northwest ruined-district White Bat for Key #1, carry it to the northeast gate for Key #2 + an Artifact chest, unlock the west gate, weight the 2 plates with Chalice + player, and enter Area 2 West.',
       'Area 2: Clear Blizzard → Fire → simultaneous double-orb locks (Firaga + Blizzard + 2 melee hits) → north white-orb Artifact chest → east Thunder orb. Take Thunder damage on the east panel, get burned across all 4 Fire panels, use the Chalice Up-switch timer on the moving wall to grab Key #3 on the upper-right ledge for the central north gate, then exit southeast via Blizzard (left) + Fire (right) panels.',
-      'Boss (Testament): Open the west stairs plate, step on the pyramid roof plate, and cast Holy on the upper-left white orb to unlock the final southwest Artifact chest before entering the pyramid. Freeze/paralyze the Death Knight, hit both arena orbs with magic to drop Testament’s shield, cast Holy to turn it corporeal, swap into +2 elemental resist for the two -aga spells it favors, and push high Bonus Points for Table D.',
+      'Boss (Testament): Open the west stairs plate, step on the pyramid roof plate, and cast Holy on the upper-left white orb to unlock the final southwest Artifact chest before entering the pyramid. Freeze or paralyze the Death Knight, hit both arena orbs with magic to drop Testament’s shield, cast Holy to make it solid, swap into +2 elemental resistance for the two -aga spells it favors, and aim for high Bonus Points for Table D.',
     ],
     chestAndEnemyDrops: 'Chests: Electrum, Adamantite (chance; watch for Mimics!).',
     dungeonArtifacts:
       'Rare base-game dungeon artifacts only in chests (e.g., Ribbon, Masamune, Save the Queen). Meteor Ring is NOT a dungeon chest pickup!',
     completionPool:
-      'One random score-tiered table (A–D) appears at clear; choose one reward. High-score Table D contains only Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, and Princess Fiona. A high score does not guarantee Table D, and no exact threshold is verified.',
+      'One random score-tiered table (A–D) appears when you clear the dungeon; choose one reward. High-score Table D contains only Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, and Princess Fiona. A high score improves your odds of rolling Table D, but does not guarantee it.',
     memoryCrystals:
       'Seven crystals across Tables A–D: Hurdy, Black Knight, Leonamiel, Bal Dat, Lulie, Princess Fiona (Clavat), and Sol Racht (Table A only). Repeat clears for different tables.',
   },

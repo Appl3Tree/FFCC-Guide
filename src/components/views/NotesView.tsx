@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
+import { isFirebaseConfigured } from '../../lib/firebase';
 import {
+  MAX_IMPORT_BYTES,
   MAX_NOTES_LENGTH,
   parseBackupJson,
   sanitizeCompanionText,
@@ -148,15 +150,15 @@ export function NotesView({
     a.download = `ffcc-caravan-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    setStatusMessage('Exported Caravan backup JSON.');
+    setStatusMessage('Backup file saved.');
   };
 
   const handleImportFile = async (file: File | undefined) => {
     if (!file) return;
     setStatusMessage(null);
     setErrorMessage(null);
-    if (file.size > 512 * 1024) {
-      setErrorMessage('Backup file exceeds 512 KB safety limit.');
+    if (file.size > MAX_IMPORT_BYTES) {
+      setErrorMessage('The backup file is too large. Choose a file no larger than 512 KB.');
       return;
     }
     try {
@@ -165,13 +167,13 @@ export function NotesView({
       if (ownerUidRef.current !== importOwnerUid) return;
       const result = parseBackupJson(raw, allowedIds);
       if (!result.ok) {
-        setErrorMessage(result.error);
+        setErrorMessage('Invalid backup file. Choose a backup saved from this guide.');
         return;
       }
       onReplaceState(result.state, importOwnerUid);
       setNotesDraft(result.state.notes);
       setStatusMessage(
-        `Imported ${Object.keys(result.state.checked).length} tracked Caravan milestones.`,
+        `Backup loaded. Checked items: ${Object.keys(result.state.checked).length}.`,
       );
     } catch {
       setErrorMessage('Could not read the selected backup file.');
@@ -182,16 +184,16 @@ export function NotesView({
     <div className="space-y-5">
       <div className="ffcc-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-          Caravan Diary · Tipa Year &amp; Alchemist Tracker · JSON Backup &amp; Cloud Sync
+          Tipa Year, Alchemist Rank &amp; Artifact Tracker
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Personal Caravan Roster &amp; Backup Console
+          Caravan Diary
         </h1>
       </div>
 
       <section className="ffcc-card rounded-2xl p-5">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          Active Caravan Status (Saved Locally on This Device)
+          Caravan Tracker (Saved on This Device)
         </h2>
         <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           <label className="block text-xs">
@@ -223,7 +225,7 @@ export function NotesView({
               maxLength={64}
               value={roster.alchemistRank}
               onChange={(e) => updateRoster({ alchemistRank: e.target.value })}
-              placeholder="e.g. Rank 11 (Claim Force Ring!)"
+              placeholder="e.g. Rank 1"
               className="mt-1 w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-3 py-2 text-xs text-[var(--ink-primary)]"
             />
           </label>
@@ -239,13 +241,13 @@ export function NotesView({
             />
           </label>
           <label className="block text-xs">
-            <span className="font-semibold text-[var(--ink-secondary)]">Current Farming Goal</span>
+            <span className="font-semibold text-[var(--ink-secondary)]">What to Find Next</span>
             <input
               type="text"
               maxLength={96}
               value={roster.targetDungeon}
               onChange={(e) => updateRoster({ targetDungeon: e.target.value })}
-              placeholder="e.g. Rainy Ruins — Meteor Ring"
+              placeholder="e.g. River Belle Path stamp"
               className="mt-1 w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-3 py-2 text-xs text-[var(--ink-primary)]"
             />
           </label>
@@ -255,12 +257,15 @@ export function NotesView({
       <section className="ffcc-card rounded-2xl p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-            Synced Caravan Notes (Synced to Cloud When Signed In)
+            Caravan Notes
           </h2>
           <span className="font-mono text-[11px] text-[var(--ink-muted)]">
             {notesDraft.length} / {MAX_NOTES_LENGTH}
           </span>
         </div>
+        <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+          {isFirebaseConfigured ? 'Notes sync when you sign in.' : 'Notes stay on this device.'}
+        </p>
         <textarea
           value={notesDraft}
           onChange={(e) => setNotesDraft(e.target.value.slice(0, MAX_NOTES_LENGTH))}
@@ -268,30 +273,34 @@ export function NotesView({
             if (notesDraft !== state.notes) onUpdateNotes(notesDraft, ownerUid);
           }}
           rows={6}
-          placeholder="Track which dungeons have already rolled Artifacts, which Alchemist Year you are on, or missing Hard Mode scroll drops…"
-          aria-label="Synced Caravan Notes"
+          placeholder="Write down what you’ve found and where you want to go next…"
+          aria-label="Caravan Notes"
           className="ffcc-input mt-3 w-full rounded-xl p-3 text-sm"
         />
       </section>
 
       <section className="ffcc-card rounded-2xl p-5">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          JSON Backup, Cloud Sync &amp; Reset
+          Backup Files &amp; Account
         </h2>
+        <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+          A backup file saves your checklist, notes, and guide settings, not your Caravan Tracker.
+          Loading a backup replaces your current checklist, notes, and guide settings.
+        </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <button
             type="button"
             onClick={handleExport}
             className="btn-primary rounded-xl px-4 py-2 text-xs font-semibold"
           >
-            Export JSON Backup
+            Save Backup File
           </button>
           <button
             type="button"
             onClick={() => fileInputRef.current?.click()}
             className="btn-secondary rounded-xl px-4 py-2 text-xs font-semibold"
           >
-            Import JSON Backup
+            Load Backup File
           </button>
           <input
             ref={fileInputRef}
@@ -308,7 +317,7 @@ export function NotesView({
             onClick={onOpenAuthModal}
             className="btn-secondary rounded-xl px-4 py-2 text-xs font-semibold"
           >
-            Cloud Sync / Account
+            Account &amp; Sync
           </button>
           {!confirmReset ? (
             <button
@@ -332,7 +341,7 @@ export function NotesView({
                     // ignore
                   }
                   setConfirmReset(false);
-                  setStatusMessage('Progress and Caravan status reset cleanly.');
+                  setStatusMessage('Guide progress, notes, and Caravan Tracker cleared.');
                 }}
                 className="ffcc-btn-danger-solid rounded-xl px-4 py-2 text-xs font-bold"
               >

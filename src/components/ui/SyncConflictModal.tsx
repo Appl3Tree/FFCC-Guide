@@ -68,7 +68,6 @@ export function SyncConflictModal({
     conflict.localState.preferences.guideMode !== conflict.cloudState.preferences.guideMode;
   const spoilerDiffers =
     conflict.localState.preferences.spoilerSafe !== conflict.cloudState.preferences.spoilerSafe;
-  const formatTime = (ts: number) => (ts > 0 ? new Date(ts).toLocaleString() : 'Not timestamped');
 
   return (
     <div
@@ -83,21 +82,26 @@ export function SyncConflictModal({
         className="ffcc-card max-h-[calc(100dvh-2rem)] w-full max-w-2xl overflow-y-auto rounded-2xl p-6 shadow-2xl"
       >
         <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-chalice)]">
-          Sync Conflict Detected
+          Different Progress Found
         </p>
         <h2 id="conflict-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Reconcile Your Crystal Chronicles Progress
+          Which Progress Do You Want to Keep?
         </h2>
         <p id="conflict-modal-desc" className="mt-1 text-sm text-[var(--ink-secondary)]">
-          This device and your cloud save have different checked dungeons, Moogle Stamps, Artifacts,
-          or Caravan Diary notes. Merging keeps every checked item from both saves.
+          Your progress on this device differs from the progress saved to your account.
+          Combining them keeps every checked item and the notes from both saves.
         </p>
 
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4">
-            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">This Device (Local)</h3>
+            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">This Device</h3>
             <p className="mt-1 font-mono text-xs text-[var(--accent-myrrh)]">{localCount} items checked</p>
-            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {formatTime(conflict.localState.updatedAt)}</p>
+            <p className="text-[11px] text-[var(--ink-muted)]">
+              Updated:{' '}
+              {conflict.localState.updatedAt > 0
+                ? new Date(conflict.localState.updatedAt).toLocaleString()
+                : 'Unknown'}
+            </p>
             {conflict.onlyLocalIds.length > 0 && (
               <ul className="mt-2 space-y-1 text-xs text-[var(--ink-secondary)]">
                 {conflict.onlyLocalIds.slice(0, 5).map((id) => (
@@ -113,9 +117,14 @@ export function SyncConflictModal({
           </div>
 
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4">
-            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">Cloud Save</h3>
+            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">Account Save</h3>
             <p className="mt-1 font-mono text-xs text-[var(--accent-magicite)]">{cloudCount} items checked</p>
-            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {formatTime(conflict.cloudState.updatedAt)}</p>
+            <p className="text-[11px] text-[var(--ink-muted)]">
+              Updated:{' '}
+              {conflict.cloudState.updatedAt > 0
+                ? new Date(conflict.cloudState.updatedAt).toLocaleString()
+                : 'Unknown'}
+            </p>
             {conflict.onlyCloudIds.length > 0 && (
               <ul className="mt-2 space-y-1 text-xs text-[var(--ink-secondary)]">
                 {conflict.onlyCloudIds.slice(0, 5).map((id) => (
@@ -140,7 +149,7 @@ export function SyncConflictModal({
                 ? `Edition (${EDITION_META[conflict.localState.preferences.editionMode].shortLabel} vs ${EDITION_META[conflict.cloudState.preferences.editionMode].shortLabel})`
                 : null,
               guideModeDiffers ? 'Playstyle mode differs' : null,
-              spoilerDiffers ? 'Spoiler-Safe toggle differs' : null,
+              spoilerDiffers ? 'Spoiler settings differ' : null,
             ]
               .filter(Boolean)
               .join(' · ')}
@@ -149,13 +158,13 @@ export function SyncConflictModal({
 
         <div className="mt-5 flex flex-wrap justify-end gap-2">
           <button type="button" onClick={() => onResolve('cloud')} className="btn-secondary rounded-xl px-4 py-2 text-sm font-semibold">
-            Keep Cloud
+            Keep Account Save
           </button>
           <button type="button" onClick={() => onResolve('local')} className="btn-secondary rounded-xl px-4 py-2 text-sm font-semibold">
-            Keep Local
+            Keep This Device’s Save
           </button>
           <button ref={mergeBtnRef} type="button" onClick={() => onResolve('merge')} className="btn-primary rounded-xl px-4 py-2 text-sm font-semibold">
-            Merge Both (Recommended)
+            Combine Both (Recommended)
           </button>
         </div>
       </div>

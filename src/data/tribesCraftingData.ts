@@ -25,7 +25,7 @@ export const TRIBES: TribeEntry[] = [
       'Avalanche, Bladestorm, Cross Slash, Cyclone Slash, Pulse Thrust (range 60), Psi Blast (range 70). Long melee reach and highest base STR/DEF.',
     remasteredUltimateWeapons: 'Laevatein & Daybreak — Moonlit Desert scrolls (forged at Marr’s Pass Blacksmith, 65,000 Gil).',
     soloAndCoopRole:
-      'Dedicated melee juggernaut. Excels at early survival and trash clearing; in solo play, pair with Elemental Magic Strikes and permanent Rings to cover flying or spectral foes.',
+      'Dedicated frontline fighter. Great for early survival and clearing regular enemies; in solo play, pair Elemental Magic Strikes and permanent Magicite Rings to handle flying or ghostly enemies.',
   },
   {
     id: 'yuke',
@@ -39,7 +39,7 @@ export const TRIBES: TribeEntry[] = [
     remasteredUltimateWeapons:
       'Queen Rouge, Frost Magia & Evil Keraunos — Misty Mount Kilanda scrolls (forged at Marr’s Pass Blacksmith, 65,000 Gil).',
     soloAndCoopRole:
-      'Fastest, longest-range spellcaster in FFCC. Fragile in Year 1 before permanent Magicite Rings unlock, then becomes an unstoppable solo/co-op nuke & fusion anchor (and safe Chalice carrier).',
+      'Fastest, longest-range spellcaster in the game. Fragile in Year 1 before permanent Magicite Rings unlock, then becomes the strongest spellcaster and Spell Fusion partner (and a safe Chalice carrier).',
   },
   {
     id: 'selkie',
@@ -72,7 +72,7 @@ export const FAMILY_TRADES: FamilyTradeEntry[] = [
     rankProgression:
       'Rank 0 (Yr 1) → Rank 3 Flame Armor (Yr 4) → Rank 11 Ring of Invincibility (Yr 12) → Rank 12 Greatest Weapon (Yr 13).',
     criticalTip:
-      'MANDATORY & MISSABLE! Talk to the Alchemist father EVERY year and never skip Rank 11—advancing to Rank 12 without claiming Ring of Invincibility permanently destroys it on that save.',
+      'KEY TRADE & MISSABLE: Talk ONLY to the Alchemist father once each year (and speak a second time to claim that year’s scroll). Do NOT reply to family letters or talk to siblings on your Alchemist so your bond does not max out early, and never advance to Rank 12 without claiming Ring of Invincibility at Rank 11.',
   },
   {
     id: 'trade-blacksmith',
@@ -99,7 +99,7 @@ export const FAMILY_TRADES: FamilyTradeEntry[] = [
     name: 'Merchant',
     mandatoryFor100: true,
     roleSummary: 'Expands Tipa’s item/material stock with steep family discounts.',
-    rankProgression: 'Lv. 0–2: Basic/Mid crafting mats & discounts · Lv. 3 (Yr 4): Sells Dark Sphere & Ultimite!',
+    rankProgression: 'Lv. 0–2: Basic and mid-tier crafting materials & discounts · Lv. 3 (Yr 4): Sells Dark Sphere & Ultimite!',
     criticalTip:
       'MANDATORY: Lv. 3 Merchant is the reliable vendor for Dark Sphere (Force Ring) and Ultimite (Ultima Weapon).',
   },
@@ -141,11 +141,7 @@ export const ALCHEMIST_LADDER: AlchemistRankEntry[] = [
   { calendarYear: 'Year 1', rank: 0, scrollName: 'None (Create Alchemist & talk to father in Year 1)' },
   { calendarYear: 'Year 2', rank: 1, scrollName: 'Iron Armor' },
   { calendarYear: 'Year 3', rank: 2, scrollName: 'Warrior’s Weapon' },
-  {
-    calendarYear: 'Year 4',
-    rank: 3,
-    scrollName: 'Flame Armor (Note: authoritative GC/FF Wiki ladder — not Flame Craft!)',
-  },
+  { calendarYear: 'Year 4', rank: 3, scrollName: 'Flame Armor' },
   { calendarYear: 'Year 5', rank: 4, scrollName: 'Clockwork' },
   { calendarYear: 'Year 6', rank: 5, scrollName: 'Mythril Armor' },
   { calendarYear: 'Year 7', rank: 6, scrollName: 'Frost Craft' },

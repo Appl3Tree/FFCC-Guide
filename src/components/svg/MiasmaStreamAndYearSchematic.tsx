@@ -19,7 +19,7 @@ export function MiasmaStreamAndYearSchematic({
   const postBadge =
     editionMode === 'gcn-2003'
       ? 'Alchemist Yr 12/13 Scrolls'
-      : 'Meteor Ring · 27 Mimics';
+      : 'Meteor Ring · 18 Crystals';
 
   const nodes: {
     id: string;
@@ -41,7 +41,7 @@ export function MiasmaStreamAndYearSchematic({
     {
       id: 'y7',
       stopId: editionMode === 'gcn-2003' ? 'wt-14-mount-vellenge' : 'wt-15-hard-dungeons-overview',
-      title: editionMode === 'gcn-2003' ? 'Cycle 3 · 73 Artifacts' : 'Postgame · 13 Hard Dungeons',
+      title: editionMode === 'gcn-2003' ? 'Cycle 3 · 73 Artifacts' : 'After Ending · 13 Hard Mode',
       sub: postSub,
       badge: postBadge,
       x: 656,
@@ -56,7 +56,7 @@ export function MiasmaStreamAndYearSchematic({
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-            Verified Caravan Year Progression &amp; Miasma Stream Rotation
+            Caravan Year Progression &amp; Miasma Stream Rotation
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             3 Myrrh Drops = 1 Year · Respawns After 4 Other Drops · Lynari 5-Spell Unknown Element

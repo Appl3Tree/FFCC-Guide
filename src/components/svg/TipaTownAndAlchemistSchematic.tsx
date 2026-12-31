@@ -11,7 +11,7 @@ export function TipaTownAndAlchemistSchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-chalice)]">
-            Verified Tipa Village 4-Production-Trade Blueprint &amp; Storage Mog Rule
+            Tipa Village 4-Trade Setup &amp; Storage Mog Rule
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             Create All 4 Mandatory Production Characters in Year 1 · Talk to Alchemist Dad Every Year!

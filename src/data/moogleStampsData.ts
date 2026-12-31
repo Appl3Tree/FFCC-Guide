@@ -229,9 +229,9 @@ export const MOOGLE_STAMPS: MoogleStampEntry[] = [
 
 export const MOG_GROOMING_RULES: { title: string; detail: string }[] = [
   {
-    title: '3 Paint Colors + Unpainted White (NO “Tribal” Paint!)',
+    title: '3 Paint Colors + Unpainted White',
     detail:
-      'Solo Mog can be painted Red (casts Fire), Blue (casts Blizzard), or Green (casts Thunder)—plus unpainted White (casts Fire, Blizzard, or Thunder randomly). There is NO Tribal paint preset in FFCC (striped Moogles like Artemicion are NPCs). Paint wears off after clearing a dungeon and must be reapplied.',
+      'In solo play, paint Mog Red to cast Fire, Blue to cast Blizzard, or Green to cast Thunder—or leave him White to cast one of the three at random. Paint wears off after you clear a dungeon, so reapply it at a Moogle Nest before your next run.',
   },
   {
     title: 'Short Fur (Trimmed) → Hot Dungeons',
@@ -265,7 +265,7 @@ export const MEMORY_CRYSTAL_GROUPS: MemoryCrystalGroup[] = [
     count: '7 / 27 in-game',
     crystals:
       'Sol Racht (Lilty ♂, Table A only) · Hurdy (Clavat ♂) · Bal Dat (Selkie ♂) · Black Knight (Lilty ♂) · Lulie (Clavat ♀) · Leonamiel (Yuke ♀) · Princess Fiona (Clavat ♀)',
-    notes: 'One random table is offered per clear; choose one reward. The high-score Table D offers only Meteor Ring, Lulie, Leonamiel, and Princess Fiona. The seven crystals span Tables A–D, so you also need other rolls, including Table A for Sol Racht. No exact Meteor Ring score threshold is verified.',
+    notes: 'One random table is offered per clear; choose one reward. The high-score Table D offers only Meteor Ring, Lulie, Leonamiel, and Princess Fiona. The seven crystals span Tables A–D, so you also need other rolls, including Table A for Sol Racht. Higher Bonus Points improve your odds of rolling Table D, but do not guarantee it.',
   },
   {
     id: 'mc-goblin-festival',

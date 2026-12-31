@@ -58,7 +58,7 @@ export const ARTIFACT_HIGHLIGHTS: ArtifactHighlightEntry[] = [
     name: 'Meteor Ring',
     category: 'Ring',
     effect: 'MAG +1 · Permanent 1-slot Meteor (the ONLY way to cast Meteor in FFCC; not a Spell Fusion).',
-    bestSource: 'Rainy Ruins (random high-score/luck completion reward pool Table D — NOT a dungeon chest artifact; no exact verified score threshold).',
+    bestSource: 'Rainy Ruins (boss reward Table D after high-score clears — not in dungeon chests; higher Bonus Points improve your odds, though Table D is not guaranteed).',
     editionOnly: 'remastered',
   },
 
@@ -170,7 +170,7 @@ export const ARTIFACT_TOTALS_AND_CAPS = {
     { stat: 'Command Slots', gcnMax: '8 Slots (+4)', remasteredMax: '8 Slots (+4)', note: 'All characters start with 4 Slots.' },
   ],
   forceRingCorrection:
-    'Correction: Force Ring (from the Ring of Invincibility scroll) is NOT a dungeon Artifact! It is a one-per-save Alchemist Rank 11 (Year 12) design crafted by a Lv. 3 Tailor using Orichalcum + Dark Sphere (Merchant Lv. 3).',
+    'Note: Force Ring (from the Ring of Invincibility scroll) is not a dungeon Artifact. You receive its one-per-save scroll from your Tipa Alchemist father at Rank 11 (Year 12 at the earliest), then craft it at a Lv. 3 Tailor with Orichalcum and a Dark Sphere from a Lv. 3 Merchant.',
   bonusSetMatrix: [
     { cycle: 'Cycle 1', lowest: 'Set 1 (0+)', second: 'Set 2 (95+)', third: 'Set 3 (119+)', top: 'Set 4 (149+)' },
     { cycle: 'Cycle 2', lowest: 'Set 3 (0+)', second: 'Set 4 (95+)', third: 'Set 5 (119+)', top: 'Set 6 (149+)' },
@@ -200,7 +200,7 @@ export const SOLO_SPELL_FUSIONS: SpellFusionEntry[] = [
     spell: 'Firaga / Blizzaga / Thundaga',
     mode: 'Solo Command Ring',
     combination: 'Fire×3 · Blizzard×3 · Thunder×3',
-    effectAndTip: 'Heavy single-player elemental nuke; pairs great with Yuke’s 0.00s release delay and +10 range.',
+    effectAndTip: 'Heavy single-player elemental blast; pairs great with a Yuke’s fast casting and +10 range.',
   },
   {
     id: 'sf-03',
@@ -214,7 +214,7 @@ export const SOLO_SPELL_FUSIONS: SpellFusionEntry[] = [
     spell: 'Holy',
     mode: 'Solo Command Ring',
     combination: 'Element → Life (Element FIRST, Life SECOND!)',
-    effectAndTip: 'Forces ghosts, Lich, Dragon Zombie, and spectral bosses into corporeal form. Required for Lynari Step 5.',
+    effectAndTip: 'Makes ghosts, Lich, Dragon Zombie, and other ghostly bosses solid so your attacks can hit them. Required for Lynari Step 5.',
   },
   {
     id: 'sf-05',
@@ -295,7 +295,7 @@ export const MULTIPLAYER_SPELL_FUSIONS: SpellFusionEntry[] = [
     spell: 'Holyra (+1)',
     mode: 'Multiplayer Only',
     combination: 'Element + Life×2 (or Life×3 for +1) (Type C)',
-    effectAndTip: 'Amplified Holy blast that obliterates spectral waves in Rainy Ruins and The Goblin Festival.',
+    effectAndTip: 'Stronger Holy blast that clears waves of ghostly enemies in Rainy Ruins and The Goblin Festival.',
   },
   {
     id: 'mf-07',
@@ -337,7 +337,7 @@ export const MULTIPLAYER_SPELL_FUSIONS: SpellFusionEntry[] = [
     spell: 'Slow / Slowga',
     mode: 'Multiplayer Only',
     combination: 'Life + 1 Element (Slow) or Life + 2 Different Elements (Slowga) (Type B)',
-    effectAndTip: 'AoE enemy speed debuff; keep Type B timing (Type E produces Stop).',
+    effectAndTip: 'Slows enemies in an area; keep Type B timing (Type E produces Stop instead).',
   },
   {
     id: 'mf-13',

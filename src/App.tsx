@@ -33,7 +33,7 @@ const AchievementsView = lazy(() =>
 function ViewFallback() {
   return (
     <div className="ffcc-card rounded-2xl p-8 text-center text-sm text-[var(--ink-secondary)]">
-      Loading Caravan Almanac module…
+      Loading guide…
     </div>
   );
 }
@@ -119,14 +119,14 @@ export function App() {
   );
 
   const syncLabel = !firebaseEnabled
-    ? 'Local'
+    ? 'Saved on This Device'
     : user
       ? syncStatus === 'syncing'
         ? 'Syncing…'
         : syncStatus === 'conflict'
-          ? 'Conflict'
+          ? 'Choose a Save'
           : syncStatus === 'error'
-            ? 'Sync Error'
+            ? 'Not Synced'
             : 'Synced'
       : 'Sign In';
 

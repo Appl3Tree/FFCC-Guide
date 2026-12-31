@@ -21,6 +21,15 @@ interface AuthSyncModalProps {
 
 type AuthMode = 'signin' | 'signup' | 'reset';
 
+const SYNC_STATUS_LABELS: Record<SyncStatus, string> = {
+  idle: 'Ready to sync',
+  syncing: 'Syncing…',
+  synced: 'Synced',
+  conflict: 'Choose which progress to keep',
+  error: 'Not synced',
+  'local-only': 'Saved on this device',
+};
+
 export function AuthSyncModal({
   open,
   onClose,
@@ -160,10 +169,10 @@ export function AuthSyncModal({
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-              FF-Guides Suite Cloud Sync
+              Guide Account
             </p>
             <h2 id="auth-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              {user ? 'Cloud Sync Active' : 'Sign In to Sync Progress'}
+              {!isFirebaseConfigured ? 'Your Progress' : user ? 'Sync Your Progress' : 'Sign In to Sync Progress'}
             </h2>
           </div>
           <button
@@ -179,11 +188,10 @@ export function AuthSyncModal({
 
         {!isFirebaseConfigured ? (
           <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs text-[var(--ink-secondary)]">
-            <p className="font-semibold text-[var(--ink-primary)]">Local-Only Offline Mode</p>
+            <p className="font-semibold text-[var(--ink-primary)]">Saved on this device</p>
             <p className="mt-1">
-              Firebase credentials are not configured in this build. All checklist progress,
-              Edition Lens settings, and Caravan Diary notes are saved safely in your browser and
-              can be backed up via JSON Export/Import.
+              Account sync is unavailable. You can save a copy of your checklist, settings, and
+              notes as a backup file from the Caravan Diary.
             </p>
           </div>
         ) : user ? (
@@ -191,13 +199,10 @@ export function AuthSyncModal({
             <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs">
               <p className="text-[var(--ink-muted)]">Signed in as</p>
               <p className="mt-0.5 font-mono text-sm font-semibold text-[var(--ink-primary)]">
-                {user.email ?? user.displayName ?? 'Authenticated Account'}
+                {user.email ?? user.displayName ?? 'Your account'}
               </p>
               <p className="mt-2 text-[var(--ink-secondary)]">
-                Sync Status: <strong className="uppercase">{syncStatus}</strong>
-              </p>
-              <p className="mt-1 text-[11px] text-[var(--ink-muted)]">
-                Path: <code>/users/&#123;uid&#125;/guides/ffcc</code>
+                <strong>{SYNC_STATUS_LABELS[syncStatus]}</strong>
               </p>
             </div>
             {syncError && (
@@ -318,7 +323,7 @@ export function AuthSyncModal({
                   : mode === 'signin'
                     ? 'Sign In & Sync'
                     : mode === 'signup'
-                      ? 'Create Synced Account'
+                      ? 'Create Account'
                       : 'Send Password Reset Email'}
               </button>
             </form>

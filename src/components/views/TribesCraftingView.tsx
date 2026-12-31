@@ -123,9 +123,12 @@ export function TribesCraftingView({
           Alchemist Dad Year 1–13 Scroll Ladder (Rank 0 → Rank 12)
         </h2>
         <p className="mt-1 text-[var(--ink-secondary)]">
-          Talk to your Alchemist father every single year! Skipping dialogue when advancing from
-          Rank 11 to Rank 12 permanently forfeits the one-per-save <strong>Ring of Invincibility</strong>{' '}
-          (Force Ring) scroll.
+          Switch to your Alchemist at the start of every year and talk to their father twice—once
+          for your Gil allowance and a second time for that year’s scroll. Leave family letters
+          unanswered and skip talking to siblings on your Alchemist so your family bond does not
+          max out early and stall the next rank. Never advance from Rank 11 to Rank 12 without
+          claiming <strong>Ring of Invincibility</strong> (Force Ring) first, or it is gone forever
+          on that save.
         </p>
         <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {ALCHEMIST_LADDER.map((row) => (

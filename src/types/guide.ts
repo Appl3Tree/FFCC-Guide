@@ -74,7 +74,7 @@ export interface WalkthroughStop {
   title: string;
   spoilerTitle?: string;
   regionAndStream: string;
-  hotspots: string;
+  hotspots?: string;
   cutoffWarning?: string;
   editionDelta?: { remastered: string; gcn2003: string };
   summary: string;
