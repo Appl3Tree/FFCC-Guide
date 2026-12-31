@@ -117,7 +117,7 @@ export const GAMECUBE_RA_SUMMARY = {
       name: 'Rare Drops & Crafts Subset',
       points: null,
       detail:
-        'Find rare drops in specific Dungeon Cycles and make gear using all of Tipa’s crafting trades.',
+        'Find rare drops in specific Dungeon Cycles and make gear using all of Tipa’s crafting trades (subset point total not confirmed).',
     },
   ],
   platformNotes: [

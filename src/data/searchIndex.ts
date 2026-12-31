@@ -381,7 +381,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           id: 'alchemist-ladder',
           tab: 'tribes-crafting',
           title: 'Alchemist Scrolls by Year (Years 1–13, Ranks 0–12)',
-          subtitle: 'Flame Armor (Rank 3) · Ring of Invincibility (Rank 11) · Greatest Weapon (Rank 12)',
+          subtitle: 'Flame Armor / Flame Craft (Rank 3) · Frost Craft (Rank 6) · Ring of Invincibility (Rank 11) · Greatest Weapon (Rank 12)',
           body: tribesMod.ALCHEMIST_LADDER.map(
             (r) => `${r.calendarYear} Rank ${r.rank}: ${r.scrollName} ${r.missableWarning ?? ''}`,
           ).join(' '),

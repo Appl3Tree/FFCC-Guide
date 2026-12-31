@@ -462,7 +462,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Sail to Mount Kilanda to explore the volcano. Catch the Goblins carrying swords before they reach the boss to make the fight easier.',
     steps: [
-      'Start Year 4 in Tipa. After three years of visits, the Blacksmith, Tailor, and Merchant can reach Lv. 3. Check the Merchant for Dark Sphere and Ultimite. Speak to the Alchemist’s father again after the allowance to collect the Rank 3 scroll, Flame Armor.',
+      'Start Year 4 in Tipa. After three years of visits, the Blacksmith, Tailor, and Merchant can reach Lv. 3. Check the Merchant for Dark Sphere and Ultimite. Speak to the Alchemist’s father again after the allowance to collect the Rank 3 scroll, Flame Armor / Flame Craft (check your Remastered in-game name).',
       'Take Tristan’s Kilanda ferry from Year 4 and trim Mog short. At the landing, open the chest to the left for Magicite. At the first fork, go east past Lava Ahrimans and a Lamia for two chests. Return to the main path and take the long west spur by the first water jar for two more.',
       'Return to the first jar and toss it into the glowing fire pit to raise a bridge. Cross and defeat the Blazer Beetles for Blizzard and Thunder. Go east to the chest by the cave and examine the cave for Stamp #12. Then carry the next jar to its pit northwest of the nest to raise another bridge to Area 2.',
       'Area 2: Immediately intercept the sword-carrying Goblins running uphill (near the entrance and along the eastern slope; up to three can carry spare swords depending on cycle). Every carrier stopped removes a replacement sword from Iron Giant. Clear Coeurls and Ogres one at a time and check the branches around the central bridge for the three chests. An Ogre may drop the Fire Ring; the upper chest is a Kilanda Sulfur target on return visits.',
@@ -502,7 +502,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Pick up Life and an elemental spell to fuse Holy. You’ll need it to make the Dragon Zombie and other ghosts vulnerable. Check the De Nam letters as you travel if you’re following his story.',
     steps: [
-      'If you haven’t visited Tipa in Year 4 yet, speak to your four trade fathers and claim Flame Armor from the Alchemist at Rank 3. The Merchant sells Dark Sphere and Ultimite at Lv. 3.',
+      'If you haven’t visited Tipa in Year 4 yet, speak to your four trade fathers and claim Flame Armor / Flame Craft from the Alchemist at Rank 3 (check your Remastered in-game name). The Merchant sells Dark Sphere and Ultimite at Lv. 3.',
       'Set the Chalice to Water before crossing from the Plains of Fum to Rebena Plains. Leave Mog’s fur long. To follow the Missing Princess, start in Alfitaria. The later visit to Marr’s Pass needs to be in an odd-numbered year.',
       'Area 1: Hug the right edge past Snow Mu to the Ice Bombs and Phoenix Down chest. Follow the coast north to the plank fork, then turn left. In the open marsh check the two southern scroll chests, then the chests northeast and north of the southwest one. Exit northwest. Pick up Life and an element for Holy so the later Ghosts cannot stall the run.',
       'Area 2: Go right at the first fork (left is a Toad and tablet detour). At the second fork, the left branch crosses the log bridge only if you broke the wooden bridge in Daemon’s Court twice; check the chest beside the logs and the one beyond the graveyard fight. Return and take the right fork to continue.',
@@ -980,7 +980,7 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
     dungeonArtifacts:
       'Rare base-game dungeon artifacts only in chests (e.g., Ribbon, Masamune, Save the Queen). Meteor Ring is NOT a dungeon chest pickup!',
     completionPool:
-      'One random score-tiered table (A–D) appears when you clear the dungeon; choose one reward. High-score Table D contains only Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, and Princess Fiona. A high score improves your odds of rolling Table D, but does not guarantee it.',
+      'One random score-tiered table (A–D) appears when you clear the dungeon; choose one reward. Table C lists Memory Crystals: Lulie, Black Knight, Leonamiel, and Princess Fiona (some English tables list Hurdy instead of Lulie — not confirmed across all guides). High-score Table D contains Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, and Princess Fiona (no numeric Bonus Point cutoff is published; higher scores improve your odds but do not guarantee it).',
     memoryCrystals:
       'Seven crystals across Tables A–D: Hurdy, Black Knight, Leonamiel, Bal Dat, Lulie, Princess Fiona (Clavat), and Sol Racht (Table A only). Repeat clears for different tables.',
   },
