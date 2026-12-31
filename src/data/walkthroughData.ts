@@ -704,7 +704,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Separate item sources when farming: Regular crafting materials found in chests, ice barriers, or monster drops are kept immediately; Stardust Rod, Royal Crown, Futsu-no-Mitama, Gravity Ring, Holy Ring, and the 4 Lilty Memory Crystals (Rolf Wood, Knocfelna, Alan Gyle, Donny Myrce) are chance-based dungeon Artifact chest pickups that compete with the 4 boss completion slots for your single end-of-level pick.',
       'Farm your Tribe’s Ultimate Weapon completion-pool scrolls (forged at Marr’s Pass Blacksmith, 65,000 Gil each, for A New Power): Clavat → Miasma Pit (Twilight/Dawn Weapon → Lunathorn / Blaze Nova); Yuke → Misty Mount Kilanda (Smoldering/Gelid/Storm Weapon → Queen Rouge / Frost Magia / Evil Keraunos); Lilty → Moonlit Desert (Sealed/Aurora Weapon → Laevatein / Daybreak); Selkie → Foggy Swamp (Garden/Paradise Weapon → Faerie Tail / Evergreen).',
       'Farm The Goblin Festival across multiple clears for its 7 random completion-pool Memory Crystals (pack Curse +2 / Poison +2 in the dungeon and Curse +2 / Petrify +2 for Goblin Lord; you pick 1 reward per clear, never all 7 in one run).',
-      'Before entering Rainy Ruins, equip Stop +2 and Slow +2 AND bring a pre-existing Gravity source (such as Gravity Ring from Moonlit Desert or Misty Mount Kilanda) plus Holy for Testament. Defeat Testament for Caravan of Great Might, then repeat high-score clears to roll Meteor Ring (a high-score/luck completion pool outcome — not a dungeon chest!) and the final 7 Memory Crystals.',
+      'Before entering Rainy Ruins, equip Stop +2 and Slow +2 and bring a pre-existing Gravity source (such as Gravity Ring from Moonlit Desert or Misty Mount Kilanda), plus Holy for Testament. Defeat Testament for Caravan of Great Might. Aim for high scores to roll Table D for Meteor Ring; collect the seven Memory Crystals across different reward tables, including Table A for Sol Racht.',
     ],
     pickups: [],
     inlineEnemies: [
@@ -977,8 +977,8 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
     dungeonArtifacts:
       'Rare base-game dungeon artifacts only in chests (e.g., Ribbon, Masamune, Save the Queen). Meteor Ring is NOT a dungeon chest pickup!',
     completionPool:
-      'Random score-tiered completion pool (Tables A–D; pick 1 per clear): Meteor Ring (MAG +1, permanent Meteor — high-score/luck Table D outcome; no exact point threshold verified) + 7 Memory Crystals (Sol Racht appears on lower-score Table A; Lulie, Princess Fiona, and Meteor Ring sit in top Table D).',
+      'One random score-tiered table (A–D) appears at clear; choose one reward. High-score Table D contains only Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, and Princess Fiona. A high score does not guarantee Table D, and no exact threshold is verified.',
     memoryCrystals:
-      '7 random completion awards across Tables A–D (multiple clears required across score tiers): Hurdy, Black Knight, Leonamiel, Bal Dat, Lulie, Princess Fiona (Clavat), Sol Racht.',
+      'Seven crystals across Tables A–D: Hurdy, Black Knight, Leonamiel, Bal Dat, Lulie, Princess Fiona (Clavat), and Sol Racht (Table A only). Repeat clears for different tables.',
   },
 ];

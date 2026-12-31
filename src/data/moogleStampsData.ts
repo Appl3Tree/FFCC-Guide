@@ -261,11 +261,11 @@ export const MEMORY_CRYSTAL_GROUPS: MemoryCrystalGroup[] = [
   },
   {
     id: 'mc-rainy-ruins',
-    sourceCategory: 'Rainy Ruins Random Completion Pool (7 In-Game)',
+    sourceCategory: 'Rainy Ruins Completion Tables A–D (7 Crystals Total)',
     count: '7 / 27 in-game',
     crystals:
-      'Black Knight (Lilty ♂, High Score) · Sol Racht (Lilty ♂) · Princess Fiona (Clavat ♀, High Score) · Lulie (Clavat ♀, High Score) · Hurdy (Clavat ♂) · Leonamiel (Yuke ♀) · Bal Dat (Selkie ♂)',
-    notes: 'Random completion-reward pool (Tables A–D, pick 1 per clear—multiple runs required). High Bonus Points and luck unlock top-tier crystals alongside Meteor Ring (no exact score threshold verified).',
+      'Sol Racht (Lilty ♂, Table A only) · Hurdy (Clavat ♂) · Bal Dat (Selkie ♂) · Black Knight (Lilty ♂) · Lulie (Clavat ♀) · Leonamiel (Yuke ♀) · Princess Fiona (Clavat ♀)',
+    notes: 'One random table is offered per clear; choose one reward. The high-score Table D offers only Meteor Ring, Lulie, Leonamiel, and Princess Fiona. The seven crystals span Tables A–D, so you also need other rolls, including Table A for Sol Racht. No exact Meteor Ring score threshold is verified.',
   },
   {
     id: 'mc-goblin-festival',

@@ -154,7 +154,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknessAndSpell: 'Cure Ring + Food + 2–3 Phoenix Downs + Focus Attacks / -ga Spells (No Mog!)',
     keyAttacks: 'Blue (left) & Red (right) flank Minions, slow tracking elemental bubbles, wide Fire ground laser.',
     tactics:
-      'Mog does not enter [[SPOILER:Final Arena|Nest of Memories]]—bring Food and Phoenix Downs. Clear both initial Minions, then fight from one flank so only the nearer respawned Minion engages while the far one stays idle; cut sharp angles past slow bubbles and stay close to Raem to slip inside its ground laser.',
+      'Mog does not enter [[SPOILER:Final Arena|Nest of Memories]]; bring food and Phoenix Downs. Clear both initial Minions, then fight from one flank so only the nearer respawned Minion engages. Cut sharp angles past the slow bubbles and stay close to the boss to slip inside its ground laser.',
   },
   {
     id: 'boss-16',
@@ -165,7 +165,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknessAndSpell: 'Cast Cure on Memory Bubbles → ??? Magicite (Invincibility / instant -ga / Curaga) + Phoenix Downs',
     keyAttacks: 'Memory-devouring lower mouth, descending upper body with lethal laser beams and arena projectiles.',
     tactics:
-      'Cast Cure on floating Memory Bubbles before Memiroa eats them to stock single-use ??? Magicite. Save ??? casts for the lowered upper body to trigger Invincibility or instant -ga nukes, stay close to avoid wide beams, and land the finishing blow when downed.',
+      'Cast Cure on floating Memory Bubbles before the boss eats them to stock single-use ??? Magicite. Save it for the lowered upper body, stay close to avoid wide beams, and land the finishing blow when the boss falls.',
   },
 
   // 13 Remastered Hard Mode Bosses (Verified against amarise FAQ #80241 & Guide Strats)
@@ -309,7 +309,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     weaknessAndSpell: 'Mandatory Holy Ring (or Element→Life) + Blizzara/Thundara (Death Knight) · Level: Stop +2, Slow +2 & Gravity; Boss: swap to matching +2 elemental resist',
     keyAttacks: 'Dual-orb invulnerability force field, spectral immunity, Firaga / Blizzaga / Thundaga (casts all three -aga spells, favoring two per run), Death Knight protector.',
     tactics:
-      'FFCC Remastered’s ultimate superboss (unlocks Caravan of Great Might). Paralyze/freeze the Death Knight first, hit both glowing orbs with magic to drop Testament’s force field, break spectral immunity with Holy, swap into +2 elemental resist for its favored -aga spells, and push high Bonus Points for the random Table D completion pool (Meteor Ring + 7 Memory Crystals).',
+      'Freeze or paralyze the Death Knight first. Cast magic on both glowing orbs to drop Testament’s shield, then use Holy and equip +2 resistance to its favored elements. High Bonus Points give you a chance at Table D: Meteor Ring, Lulie, Leonamiel, or Princess Fiona. Choose one reward per clear; the seven Memory Crystals are spread across Tables A–D, with Sol Racht in Table A.',
     editionOnly: 'remastered',
   },
 ];
