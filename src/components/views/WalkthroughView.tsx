@@ -199,7 +199,7 @@ export function WalkthroughView({
       {visibleStops.length === 0 && !showHardModeGrid && (
         <div className="ffcc-callout-chalice rounded-2xl p-6 text-center text-sm text-[var(--ink-primary)]">
           <p className="font-display text-base font-bold">
-            No stops match your current Story + Cutoffs / filter lens.
+            No stops match your current Story + Cutoffs filter.
           </p>
           <p className="mt-1 text-xs text-[var(--ink-secondary)]">
             Optional dungeons and the 13 Remastered Hard Mode postgame dungeons appear in True 100% Caravan mode.
@@ -400,7 +400,7 @@ export function WalkthroughView({
               {stop.inlineEnemies.length > 0 && (
                 <div className="mt-4">
                   <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Inline Dungeon Boss Dossiers (Click to Inspect Weaknesses &amp; Fusion Tactics)
+                    Inline Dungeon Boss Guides (Click to Inspect Weaknesses &amp; Fusion Tactics)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {stop.inlineEnemies.map((enemyName) => {

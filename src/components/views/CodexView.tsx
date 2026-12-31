@@ -61,7 +61,7 @@ export function CodexView({
     <div className="space-y-5">
       <div className="ffcc-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-          29 Boss Dossiers · Caravan Field Events (Missing Princess / Gurdy / Black Knight / De Nam) · Miasma Streams
+          29 Boss Guides · Caravan Field Events (Missing Princess / Gurdy / Black Knight / De Nam) · Miasma Streams
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
           Caravan Field Codex &amp; Encyclopedia

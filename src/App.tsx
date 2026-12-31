@@ -223,9 +223,12 @@ export function App() {
           </div>
         </div>
 
+      </header>
+
+      <div className="border-b border-[var(--border-subtle)] bg-[var(--surface-canvas)]">
         <nav
           aria-label="Primary guide sections"
-          className="mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-3 pb-2 sm:px-5"
+          className="mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-3 py-2 sm:px-5"
         >
           {NAV_TABS.map((tab) => {
             const active = companion.activeTab === tab.id;
@@ -247,7 +250,7 @@ export function App() {
             );
           })}
         </nav>
-      </header>
+      </div>
 
       <main id="main-content" tabIndex={-1} className="mx-auto max-w-7xl px-3 py-6 sm:px-5">
         {companion.activeTab === 'hub' && (

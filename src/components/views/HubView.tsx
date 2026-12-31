@@ -233,7 +233,7 @@ export function HubView({
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-myrrh)]">
-              Year-by-Year Dungeon Telemetry (14 Base{editionMode === 'remastered' ? ' + 13 Hard Mode' : ''})
+              Year-by-Year Dungeon Progress (14 Base{editionMode === 'remastered' ? ' + 13 Hard Mode' : ''})
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               Years 1–5+{editionMode === 'remastered' ? ' & Postgame Hard Mode' : ''}

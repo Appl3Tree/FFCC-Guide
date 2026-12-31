@@ -191,7 +191,7 @@ export function NotesView({
 
       <section className="ffcc-card rounded-2xl p-5">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          Active Caravan Telemetry (Saved Locally on This Device)
+          Active Caravan Status (Saved Locally on This Device)
         </h2>
         <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           <label className="block text-xs">
@@ -332,7 +332,7 @@ export function NotesView({
                     // ignore
                   }
                   setConfirmReset(false);
-                  setStatusMessage('Progress and Caravan telemetry reset cleanly.');
+                  setStatusMessage('Progress and Caravan status reset cleanly.');
                 }}
                 className="ffcc-btn-danger-solid rounded-xl px-4 py-2 text-xs font-bold"
               >
