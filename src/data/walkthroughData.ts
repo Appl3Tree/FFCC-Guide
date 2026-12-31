@@ -1,0 +1,870 @@
+import type { HardDungeonEntry, WalkthroughStop } from '../types/guide';
+
+export interface MiasmaStreamRow {
+  connection: string;
+  year1: string;
+  year2: string;
+  year3: string;
+  year4: string;
+  note: string;
+}
+
+export const MIASMA_STREAM_ROTATION: MiasmaStreamRow[] = [
+  {
+    connection: 'Tipa Peninsula ↔ Iron Mine Downs',
+    year1: 'Water',
+    year2: 'Fire',
+    year3: 'Wind',
+    year4: 'Earth',
+    note: 'Repeats every 4 years; Unknown Element crosses any stream.',
+  },
+  {
+    connection: 'Iron Mine Downs ↔ Vale of Alfitaria',
+    year1: 'Earth',
+    year2: 'Water',
+    year3: 'Fire',
+    year4: 'Wind',
+    note: 'Repeats every 4 years.',
+  },
+  {
+    connection: 'Vale of Alfitaria ↔ Veo Lu',
+    year1: 'Wind',
+    year2: 'Earth',
+    year3: 'Water',
+    year4: 'Fire',
+    note: 'Repeats every 4 years.',
+  },
+  {
+    connection: 'Fields of Fum ↔ Rebena Plains',
+    year1: 'Fire',
+    year2: 'Wind',
+    year3: 'Earth',
+    year4: 'Water',
+    note: 'Repeats every 4 years.',
+  },
+  {
+    connection: 'Rebena Plains ↔ The Abyss',
+    year1: 'Unknown',
+    year2: 'Unknown',
+    year3: 'Unknown',
+    year4: 'Unknown',
+    note: 'Permanent Unknown (Mystery) Element barrier unlocked Year 5+ in Lynari Desert.',
+  },
+];
+
+export const CHALICE_FOUNTAINS: { element: string; dungeons: string }[] = [
+  { element: 'Water', dungeons: 'River Belle Path · Mushroom Forest · Moschet Manor' },
+  { element: 'Wind', dungeons: 'River Belle Path · Tida · Selepation Cave' },
+  { element: 'Fire', dungeons: 'Mine of Cathuriges · Goblin Wall · Moschet Manor' },
+  { element: 'Earth', dungeons: 'Goblin Wall · Tida · Lynari Desert' },
+  { element: 'Unknown (?)', dungeons: 'Lynari Desert only (5-spell sequence; crosses every stream)' },
+];
+
+export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
+  {
+    id: 'wt-01-river-belle',
+    order: 1,
+    yearId: 'year1',
+    yearLabel: 'Year 1',
+    title: 'River Belle Path',
+    regionAndStream: 'Tipa Peninsula · Open (No Miasma Stream Barrier)',
+    hotspots: 'Water · Wind',
+    cutoffWarning:
+      'Day 1 Town Setup: Before departing Tipa, create characters covering all 4 mandatory production trades (Alchemist, Blacksmith, Tailor, Merchant). Family Trade and Tribe choices are permanent, and you must speak to every father once per year to reach Lv. 3 shops by Year 4 and Alchemist Ranks 11–12 by Years 12–13.',
+    editionDelta: {
+      remastered:
+        'Remastered displays map, chest, and monster overlays directly on-screen without a GBA, and adds Storage Mog just past Tipa’s entrance bridge for sharing scrolls, materials, food, and Gil.',
+      gcn2003:
+        'GameCube splits map/radar/chest intel across GBA Link Cable screens in co-op, and requires 2+ GBAs to transfer items between your 8 Tipa characters.',
+    },
+    summary:
+      'Your caravan’s inaugural Myrrh run along Tipa Peninsula’s riverbanks. Complete Stiltzkin’s field tutorial for Novice Caravan, grab Tipa’s hidden village stamp and Port Tipa’s cave nest, and collect your first permanent Artifact and Moogle Stamp.',
+    steps: [
+      'In Tipa, create your main adventurer plus 3 support residents so Alchemist, Blacksmith, Tailor, and Merchant are all active from Year 1. Grab Tipa’s Moogle Stamp behind the village Crystal (Stamp #19) and talk to every father.',
+      'Step onto the world map and complete Stiltzkin’s tutorial event (unlocks Novice Caravan). Stop at Port Tipa for its slope-cave Moogle Nest (Stamp #7) before entering River Belle Path.',
+      'Pick up Magicite dropped by early Goblins and Mu to practice solo Command Ring fusions (Fire×2 = Fira, two different elements = Gravity) and unlock the stone gate with the dungeon key.',
+      'Past the first key gate, veer southeast along the river shore and climb the bluff behind a rock and chest to claim Moogle Stamp #22.',
+      'Attune your Chalice to Water at the hotspot so you can cross the Year 1 Water Miasma Stream into Iron Mine Downs later, then defeat Giant Crab for Myrrh Drop #1.',
+    ],
+    pickups: [
+      {
+        id: 'ms-22',
+        name: 'Moogle Stamp #22 — River Belle Path',
+        location: 'Past first key gate, southeast shore then up the bluff behind a rock and chest',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Giant Crab'],
+    boss: {
+      name: 'Giant Crab',
+      climateAndMog: 'Temperate climate; any Mog fur length works. Paint Mog Green (Thunder) or Red (Fire) for easy solo fusion setups.',
+      keyAttacks: 'Pincer Slam, Forward Shell Charge, Bubble Beam, and side-scuttle knockback.',
+      recommendedFusion: 'Thundara (Thunder×2) or Fira (Fire×2) paired with Cure Magicite.',
+      strategy: [
+        'Clear the surrounding Mu adds first so they do not interrupt Focus Attacks or spells.',
+        'Bait Giant Crab’s frontal Bubble Beam, sidestep to its flank, and punish with a Focus Attack or Thundara.',
+        'Watch for its brief recoil telegraph before its horizontal Shell Charge; guard (Clavat/Lilty) or vanish (Yuke).',
+        'Aim for 149+ Bonus Points on repeat Cycle 1 runs to make Set 4 rewards eligible.',
+      ],
+      notableArtifacts: 'Moogle Pocket (+1 Command Slot), Earth Pendant (Cycles 2–3), early STR/DEF/MAG Artifacts.',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-02-mushroom-forest',
+    order: 2,
+    yearId: 'year1',
+    yearLabel: 'Year 1',
+    title: 'Mushroom Forest',
+    regionAndStream: 'Tipa Peninsula · Open (No Miasma Stream Barrier)',
+    hotspots: 'Water',
+    summary:
+      'Navigate giant bounce-cap mushrooms and poisonous flora in Tipa’s northern woods. Mushroom Forest is the fastest Cycle 1 source for Earth Pendant (+1 Heart) and supplies a backup Water hotspot.',
+    steps: [
+      'Use springy jump-mushrooms to hop between canopy ledges and drop down onto key pedestals and treasure chests.',
+      'Equip or hold Clear Magicite on your Command Ring to cleanse Poison and Slow from forest spores and the boss.',
+      'In the northeast section near the boss approach, hop past the jump-mushroom platform beside a lone chest to find Moogle Stamp #8.',
+      'Refresh your Chalice’s Water attunement if needed, then defeat Malboro for Myrrh Drop #2.',
+    ],
+    pickups: [
+      {
+        id: 'ms-08',
+        name: 'Moogle Stamp #8 — Mushroom Forest',
+        location: 'Northeast near boss path, past jump-mushroom platform beside a lone chest',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Malboro'],
+    boss: {
+      name: 'Malboro',
+      climateAndMog: 'Temperate forest; paint Mog Red (Fire) to fuse Fira quickly.',
+      keyAttacks: 'Bad Breath (Poison/Slow/Confusion cone), Tentacle Whip, Lunge Bite, and Goblin/Carbuncle adds.',
+      recommendedFusion: 'Fira (Fire×2) or Flamestrike (Fire + unequipped weapon), plus Clear.',
+      strategy: [
+        'Keep moving laterally when Malboro inhales—Bad Breath has a wide frontal cone and inflicts multiple ailments.',
+        'Cast Clear immediately if poisoned or slowed, or dodge behind Malboro to land free combos during its breath recovery.',
+        'Fire burns Malboro and lowers its Defense (though burned foes move slightly faster, so stay mobile).',
+      ],
+      notableArtifacts: 'Earth Pendant (+1 Heart, Cycle 1), Moogle Pocket (+1 Command Slot).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-03-cathuriges',
+    order: 3,
+    yearId: 'year1',
+    yearLabel: 'Year 1',
+    title: 'Mine of Cathuriges',
+    regionAndStream: 'Iron Mine Downs · Year 1 Water Stream (Tipa Peninsula ↔ Iron Mine Downs)',
+    hotspots: 'Fire',
+    cutoffWarning:
+      'End-of-Year 1 Mandatory Check: Taking Myrrh Drop #3 returns you to Tipa and advances the calendar to Year 2. Verify all 4 mandatory production trades (Alchemist, Blacksmith, Tailor, Merchant) exist and talk to every father before leaving Tipa in Year 2 so Alchemist Rank 1 (Iron Armor) triggers on schedule!',
+    summary:
+      'Cross the Year 1 Water Miasma Stream into Iron Mine Downs and visit Marr’s Pass (grabbing its 1-stamp Moogle Nest ms-13 for an instant Stamp Set 5 reward) before delving into the minecart rails of Cathuriges.',
+    steps: [
+      'With a Water-attuned Chalice, cross into Iron Mine Downs and stop at Marr’s Pass to grab Moogle Stamp #13 under the wooden stairs west of the Blacksmith (completes Set 5 immediately!).',
+      'Inside Mine of Cathuriges, trim Mog’s fur Short if you plan extended exploring, then flip rail switches to push minecarts through rock barricades.',
+      'In the final minecart area, follow the southwest rail track past the second platform to reach Moogle Stamp #2.',
+      'Attune your Chalice to Fire at the hotspot so you are pre-aligned for the Year 2 Fire Stream, then defeat Orc King for Myrrh Drop #3 to finish Year 1.',
+    ],
+    pickups: [
+      {
+        id: 'ms-02',
+        name: 'Moogle Stamp #2 — Mine of Cathuriges',
+        location: 'Final area, southwest minecart rail path past the second platform',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Orc King'],
+    boss: {
+      name: 'Orc King',
+      climateAndMog: 'Warm mine interior (Short fur helps on long runs); paint Mog Blue (Blizzard) for Freeze setups.',
+      keyAttacks: 'Royal Cleave, Flail Spin, Leaping Smash, and recurring Orc soldier reinforcements.',
+      recommendedFusion: 'Blizzara (Blizzard×2) to Freeze for 2× follow-up damage, or Thundara (Thunder×2).',
+      strategy: [
+        'Thin out the Orc adds quickly—they drop helpful Magicite and prevent you from being flanked.',
+        'Wait for Orc King’s heavy downward smash, then unleash a Focus Attack or Blizzara while he recovers.',
+        'Remember this dungeon for Cycle 3 endgame farming: Orc King’s high solo score bracket (146+) drops the Ultimate Pocket (8th Command Slot).',
+      ],
+      notableArtifacts: 'Fire Ring (Cycles 2–3), Earth Pendant, Moogle Pocket, Ultimate Pocket (Cycle 3, 146+ solo).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-04-goblin-wall',
+    order: 4,
+    yearId: 'year2',
+    yearLabel: 'Year 2',
+    title: 'Goblin Wall',
+    regionAndStream: 'Iron Mine Downs · Year 2 Fire Stream (Tipa Peninsula ↔ Iron Mine Downs)',
+    hotspots: 'Fire · Earth',
+    summary:
+      'After speaking to all 4 production fathers in Tipa at the start of Year 2 (claiming Alchemist Rank 1 Iron Armor), cross the Fire Stream into Goblin Wall’s skull-switch fortress.',
+    steps: [
+      'Before leaving Tipa in Year 2, speak to your Alchemist, Blacksmith, Tailor, and Merchant fathers to increment production ranks.',
+      'In Goblin Wall Area 1, strike both skull switches on the upper-left ledge to unseal the lower tunnel, then head rear-left inside the tunnel for Moogle Stamp #4.',
+      'Navigate the fortress ramps and clear Goblin Mages before they stack Slow or Blizzard on you.',
+      'Note both the Fire and Earth hotspots here (Earth unlocks the Year 2 Vale of Alfitaria ↔ Veo Lu stream later), then defeat Goblin King.',
+    ],
+    pickups: [
+      {
+        id: 'ms-04',
+        name: 'Moogle Stamp #4 — Goblin Wall',
+        location: 'Area 1, hit both switches/skulls on upper-left ledge to open lower tunnel; rear-left inside',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Goblin King'],
+    boss: {
+      name: 'Goblin King',
+      climateAndMog: 'Temperate stone fortress; keep Cure and Clear ready against status magic.',
+      keyAttacks: 'Instant Teleport, Fire/Blizzard/Thunder spells, Slow, and Goblin Mage summons.',
+      recommendedFusion: 'Gravity (two different elements) or Focus Attack rush; use Haste (Life→Cure→Cure) if available.',
+      strategy: [
+        'Goblin King teleports immediately after casting or taking a full combo—use fast Focus Attacks or short spell casts to catch him before he blinks.',
+        'Prioritize interrupting or eliminating his Goblin Mage adds so you are not cross-fired.',
+        'Keep the Crystal Chalice near the center of the arena so you can reach all corners when he teleports.',
+      ],
+      notableArtifacts: 'Thunder Ring (Cycles 2–3), Moon Pendant (Cycles 2–3), Earth Pendant, Moogle Pocket.',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-05-tida',
+    order: 5,
+    yearId: 'year2',
+    yearLabel: 'Year 2',
+    title: 'Tida',
+    regionAndStream: 'Vale of Alfitaria · Year 2 Water Stream (Iron Mine Downs ↔ Vale of Alfitaria)',
+    hotspots: 'Wind · Earth',
+    cutoffWarning:
+      'Cycle 1–2 Loot Note: Tida’s Shiny Shard is restricted to Cycles 1–2 (aside from rare caravan events). Grab it before advancing Tida to Cycle 3. Keep Mog’s fur Long for Tida’s cold ruins.',
+    summary:
+      'Cross the Year 2 Water Stream into the Vale of Alfitaria—visiting Alfitaria (Stamp #15) and Jegon River’s West Bank (Stamp #21) along the way—then explore the abandoned overgrown village of Tida.',
+    steps: [
+      'Grow or leave Mog’s fur Long before entering Tida’s cold climate so he tires far less while carrying the Chalice.',
+      'Burn through web/vine barriers with Fire Magicite and hunt down keys to open the gated residential alleys.',
+      'Unlock the gate leading to the southern dead end near the Earth Hot Spot and step into the ruined house for Moogle Stamp #3.',
+      'Attune your Chalice to Earth here (for Veo Lu Sluice next!) before burning down Armstrong.',
+    ],
+    pickups: [
+      {
+        id: 'ms-03',
+        name: 'Moogle Stamp #3 — Tida',
+        location: 'Ruined house at south dead end near the Earth Hot Spot (past locked gate)',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Armstrong'],
+    boss: {
+      name: 'Armstrong',
+      climateAndMog: 'Cold ruined village — Long fur on Mog! Paint Mog Red (Fire) for easy Fira fusions.',
+      keyAttacks: 'Vine Lash, Seed Barrage, Sweeping Root Slam, and Flame Breath.',
+      recommendedFusion: 'Fira (Fire×2), Firaga (Fire×3), or Flamestrike (Fire + weapon).',
+      strategy: [
+        'Armstrong is heavily vulnerable to Fire—drop Fira/Firaga or Flamestrike whenever it pauses after a Vine Lash.',
+        'Clear the small plant/undead adds quickly so you have open lanes to circle its wide Root Slam.',
+        'Watch for its Flame Breath cone and move behind its trunk to land clean melee combos.',
+      ],
+      notableArtifacts: 'Chocobo Pocket (+1 Command Slot), Moon Pendant, Cure Ring (Cycles 2–3).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-06-moschet-manor',
+    order: 6,
+    yearId: 'year2',
+    yearLabel: 'Year 2',
+    title: 'Moschet Manor',
+    regionAndStream: 'Vale of Alfitaria · Year 2 Water Stream (Supplies Fire & Water Hotspots)',
+    hotspots: 'Fire · Water',
+    summary:
+      'An eccentric lakeside mansion filled with Tonberries, Sahagins, and switch-locked parlors. Although optional for Year 2’s 3-Myrrh quota, it holds Stamp #1 (Set 1), Chocobo Pocket, and both Fire and Water hotspots.',
+    steps: [
+      'Fight through the parlor rooms to collect mansion keys and open the dining and west wing doors.',
+      'In the west parlor room, duck underneath the coffee table to claim Moogle Stamp #1 (Set 1).',
+      'Note that Moschet Manor provides convenient Fire and Water hotspots (it does NOT provide the Unknown Element—that puzzle is in Lynari Desert in Year 5+).',
+      'Enter the main ballroom to face Gigas Lord & Maggie.',
+    ],
+    pickups: [
+      {
+        id: 'ms-01',
+        name: 'Moogle Stamp #1 — Moschet Manor',
+        location: 'West room, underneath the coffee table',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Gigas Lord & Maggie'],
+    boss: {
+      name: 'Gigas Lord & Maggie',
+      climateAndMog: 'Temperate manor interior; pack Life + Element for Holy if Ghost Tonberries spawn.',
+      keyAttacks: 'Gigas Spinning Hammer, Heavy Stomp, Maggie’s Curaga/Fira/Blizzara casting, and Tonberry adds.',
+      recommendedFusion: 'Holy (Element→Life) for spectral adds, Gravity to chunk Gigas Lord, and Blizzara to freeze.',
+      strategy: [
+        'Focus Maggie down first—if left alone, she repeatedly heals Gigas Lord and disrupts your combos with elemental spells.',
+        'Bait Gigas Lord’s slow overhead slam, sidestep out of the shockwave, and unload Focus Attacks.',
+        'Stay clear of Tonberry knife thrusts; use Holy or ranged casts to sweep them safely.',
+      ],
+      notableArtifacts: 'Chocobo Pocket, Earth Pendant, Fire Ring / Blizzard Ring (Cycles 2–3).',
+    },
+    storyModeEssential: false,
+  },
+  {
+    id: 'wt-07-veo-lu-sluice',
+    order: 7,
+    yearId: 'year2',
+    yearLabel: 'Year 2',
+    title: 'Veo Lu Sluice',
+    regionAndStream: 'Veo Lu · Year 2 Earth Stream (Vale of Alfitaria ↔ Veo Lu)',
+    hotspots: 'None (Clearing Sluice prevents the Year 5–7 Jegon River drought!)',
+    summary:
+      'Cross the Year 2 Earth Stream into the Veo Lu region, stop at Shella for Stamp #14, and clear the Pumpflower Sluice early—restoring the water flow saves you from the Jegon River ferry drought in Years 5–7.',
+    steps: [
+      'Leave Mog’s fur Long for Veo Lu Sluice’s cold waterways, and grab Shella’s town stamp (Stamp #14, inside a tree behind crates past the merchants) en route.',
+      'Hit Pumpflowers along the sluice gates to raise water levels and bridge flooded channels.',
+      'At the boss door, take the northern path wrapping around the west side of the reservoir to the dead-end cliff for Moogle Stamp #11.',
+      'Defeat Golem to restore the sluice and earn an early Blizzard Ring or Star Pendant.',
+    ],
+    pickups: [
+      {
+        id: 'ms-11',
+        name: 'Moogle Stamp #11 — Veo Lu Sluice',
+        location: 'North path from boss door wrapping around west of reservoir to a dead-end cliff',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Golem'],
+    boss: {
+      name: 'Golem',
+      climateAndMog: 'Cold waterways — Long fur on Mog! Paint Mog Green (Thunder) for Thundara.',
+      keyAttacks: 'Rocket Fist, Sweeping Laser Beam, Tremor Stomp, and Frontal Guard stance.',
+      recommendedFusion: 'Thundara (Thunder×2) or Thunderstrike, plus Gravity for high percentage damage.',
+      strategy: [
+        'Golem’s Rocket Fist travels in a straight line—sidestep it and move in to punish its slow arm retraction.',
+        'When Golem raises its arms for Sweeping Laser, circle tight around its back or use Defend (Yuke’s vanish ignores it completely).',
+        'Use Thunder spells to stun/paralyze Golem briefly and interrupt its guard stance.',
+      ],
+      notableArtifacts: 'Blizzard Ring, Star Pendant (+1 Heart), Cure Ring (Cycles 2–3).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-08-selepation-cave',
+    order: 8,
+    yearId: 'year3',
+    yearLabel: 'Year 3',
+    title: 'Selepation Cave',
+    regionAndStream: 'Fields of Fum · Year 3 Fire Stream (Iron Mine Downs ↔ Vale) & Ferry across Jegon River',
+    hotspots: 'Wind',
+    summary:
+      'Take the Jegon River ferry to the Fields of Fum (grabbing town stamp ms-20 along the east perimeter wall) and descend into Selepation Cave’s switch-operated elevator caverns.',
+    steps: [
+      'Speak to all 4 Tipa production fathers at the start of Year 3 (Alchemist Rank 2: Warrior’s Weapon), then cross Jegon River into Fields of Fum and collect Stamp #20.',
+      'Keep Mog’s fur Long for Selepation Cave’s chilly underground passages.',
+      'Activate pressure switches and ride cavern lifts between Area 1 and Area 2.',
+      'Loop back into Area 1’s elevated center via Area 2’s south exit, then head down the wooden stairs to grab Moogle Stamp #10.',
+      'Defeat Cave Worm for a prime Thunder Ring / Chocobo Pocket opportunity (and remember Cycle 3 247+ solo for Ring of Protection).',
+    ],
+    pickups: [
+      {
+        id: 'ms-10',
+        name: 'Moogle Stamp #10 — Selepation Cave',
+        location: 'Area 1 elevated center (re-entered via Area 2’s south exit), down the wooden stairs',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Cave Worm'],
+    boss: {
+      name: 'Cave Worm',
+      climateAndMog: 'Cold cavern — Long fur on Mog! Paint Mog Blue (Blizzard) to trigger Freeze.',
+      keyAttacks: 'Underground Burrow Ambush, Sand Vortex Pull, Stone/Poison Spit, and Tail Whip.',
+      recommendedFusion: 'Blizzara (Blizzard×2) to Freeze for 2× follow-up damage, plus Slow (Life→Element).',
+      strategy: [
+        'Run directly outward whenever Cave Worm starts its Sand Vortex suction—getting pulled to the center guarantees heavy bite damage.',
+        'Watch the moving dust trail when it burrows and sprint perpendicular just before it erupts.',
+        'Freeze Cave Worm with Blizzara right after it surfaces, then immediately land your hardest Focus Attack for double damage.',
+      ],
+      notableArtifacts: 'Thunder Ring, Chocobo Pocket (Cycle 1), Moon Pendant, Ring of Protection (Cycle 3, 247+ solo).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-09-daemons-court',
+    order: 9,
+    yearId: 'year3',
+    yearLabel: 'Year 3',
+    title: 'Daemon’s Court',
+    regionAndStream: 'Rebena Plains · Year 3 Earth Stream (Fields of Fum ↔ Rebena Plains)',
+    hotspots: 'None',
+    cutoffWarning:
+      'PERMANENT CYCLE 1–2 SCROLL CUTOFF! Dungeon Cycles (1 → 2 → 3) NEVER descend. Farm Cycle 1–2 exclusive scrolls—including Eyewear Techniques here in Daemon’s Court and Eternal Mail in Conall Curach—before harvesting a 3rd Myrrh Drop permanently locks those dungeons into Cycle 3!',
+    summary:
+      'Cross the Year 3 Earth Stream into Rebena Plains and storm the fortified lizardmen stronghold of Daemon’s Court. Guard your Cycle 1–2 scroll checklist before pushing dungeons to Cycle 3.',
+    steps: [
+      'Check your Cycle 1–2 scroll tracker before clearing: Eyewear Techniques drops in Daemon’s Court Cycles 1–2 only (never Cycle 3).',
+      'Collect gate keys from Lizardman patrols and lower the fortress drawbridges across the courtyard.',
+      'Before entering the boss door, follow the path wrapping left around the boss arena and duck underneath the wooden scaffolding for Moogle Stamp #9.',
+      'Defeat Lizardman King for Myrrh and Cycle-tier Artifacts (Aegis drops in Cycle 3 at 161+ solo).',
+    ],
+    pickups: [
+      {
+        id: 'ms-09',
+        name: 'Moogle Stamp #9 — Daemon’s Court',
+        location: 'Path wrapping left around boss arena, underneath the wooden walkways/scaffolding',
+        category: 'stamp',
+      },
+      {
+        id: 'pk-cycle2-scrolls',
+        name: 'Cycle 1–2 Exclusive Scrolls Guard (Eyewear Techniques & Eternal Mail)',
+        location: 'Daemon’s Court & Conall Curach — must be farmed before Cycle 3',
+        missable: true,
+        category: 'scroll',
+      },
+    ],
+    inlineEnemies: ['Lizardman King'],
+    boss: {
+      name: 'Lizardman King',
+      climateAndMog: 'Temperate stone keep; paint Mog Blue (Blizzard) for Freeze openings.',
+      keyAttacks: 'Wide Sword Cleave, Leaping Overhead Slam, Flame Breath, and Lizardman Warrior adds.',
+      recommendedFusion: 'Blizzara (Blizzard×2) or Gravity, plus Haste (Life→Cure→Cure).',
+      strategy: [
+        'Eliminate the Lizardman adds at the start so you do not get pinned while dodging the King’s Leap Slam.',
+        'Bait his slow horizontal sword combo, step outside the arc, and punish with Blizzara or Focus Attacks.',
+        'Keep your Chalice mobile—his Flame Breath covers a generous cone in front of him.',
+      ],
+      notableArtifacts: 'Chocobo Pocket, Moon Pendant, Thunder Ring (Cycles 2–3), Aegis (Cycle 3, 161+ solo).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-10-kilanda',
+    order: 10,
+    yearId: 'year4',
+    yearLabel: 'Year 4',
+    title: 'Mount Kilanda',
+    regionAndStream: 'Kilanda Island · Boat from Port Tipa (or Leuda ferry route)',
+    hotspots: 'None (Volcanic Climate — Trim Mog’s Fur Short!)',
+    summary:
+      'Sail to the volcanic island of Mount Kilanda. Talk to all Tipa fathers at the start of Year 4 first—Blacksmith, Tailor, and Merchant hit Lv. 3 this year, and Alchemist Rank 3 awards Flame Armor!',
+    steps: [
+      'Start Year 4 in Tipa by talking to all 4 production fathers: Blacksmith, Tailor, and Merchant reach Lv. 3 (unlocking Dark Sphere & Ultimite in the shop!), and Alchemist Dad grants Flame Armor (Rank 3).',
+      'Trim Mog’s fur Short with the Scissors before boarding the boat to Kilanda’s scorching volcanic trails.',
+      'Carry water jars to douse fire pits and cool lava barriers blocking keys and chests.',
+      'In Area 1’s northeast section (east of the first water-jar area), grab Moogle Stamp #12 beside a treasure chest.',
+      'Defeat Iron Giant for an easy Fire Ring or Star Pendant.',
+    ],
+    pickups: [
+      {
+        id: 'ms-12',
+        name: 'Moogle Stamp #12 — Mount Kilanda',
+        location: 'Area 1 northeast section, beside a treasure chest east of the first water-jar area',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Iron Giant'],
+    boss: {
+      name: 'Iron Giant',
+      climateAndMog: 'Hot volcano — Short fur on Mog! Paint Mog Blue (Blizzard) or Green (Thunder).',
+      keyAttacks: 'Colossal Sword Sweep, Overhead Cleave, Flame Pillar, and Shield Bash.',
+      recommendedFusion: 'Blizzara (Blizzard×2) or Thundara (Thunder×2) + Slow (Life→Element).',
+      strategy: [
+        'Iron Giant hits extremely hard in front—always circle behind his legs after he commits to a sword swing.',
+        'Slow (Life→Element) dramatically widens your melee and spell-cast windows against his heavy swings.',
+        'Clear Bombs quickly before they self-destruct inside the Chalice ring.',
+      ],
+      notableArtifacts: 'Fire Ring, Star Pendant, Sun Pendant (Cycle 3).',
+    },
+    storyModeEssential: false,
+  },
+  {
+    id: 'wt-11-conall-curach',
+    order: 11,
+    yearId: 'year4',
+    yearLabel: 'Year 4',
+    title: 'Conall Curach',
+    regionAndStream: 'Rebena Plains · Year 4 Water Stream (Fields of Fum ↔ Rebena Plains)',
+    hotspots: 'None (Cold Swamp — Long Fur on Mog!)',
+    cutoffWarning:
+      'Cycle 1–2 Scroll Check: Farm Eternal Mail Scroll in Conall Curach Cycles 1–2 before pushing it to Cycle 3! Also begin the 15-step Missing Princess chain (Alfitaria → Marr’s Pass on an odd year → Jegon River → Fum → Leuda → Alfitaria) for 100,000 Gil.',
+    summary:
+      'Trudge through the eerie misty bog of Conall Curach. Pack Life + Element Magicite (or Holy Ring in Remastered postgame) to break Dragon Zombie’s undead defenses and watch for De Nam’s letter chain.',
+    steps: [
+      'Keep Mog’s fur Long for the cold swamp and carry Clear + Life + Elemental Magicite.',
+      'Explore the branching marsh islands carefully to gather keys and Cycle 1–2 Eternal Mail Scroll chests.',
+      'In Area 2, take the northeast path and turn south at the first fork to a dead end; check behind the lone tree for Moogle Stamp #6.',
+      'Confront Dragon Zombie using Holy (Element→Life) and Fire spells.',
+    ],
+    pickups: [
+      {
+        id: 'ms-06',
+        name: 'Moogle Stamp #6 — Conall Curach',
+        location: 'Area 2, northeast path then first turn south to dead end behind a lone tree',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Dragon Zombie'],
+    boss: {
+      name: 'Dragon Zombie',
+      climateAndMog: 'Cold swamp — Long fur on Mog! Paint Mog Red (Fire) to pair with Life for Holy or Fira.',
+      keyAttacks: 'Bio/Poison Breath, Cursed Bite, Tail Sweep, and spectral/undead resistance phases.',
+      recommendedFusion: 'Holy (Element→Life) to expose undead vulnerability, followed by Fira / Firaga.',
+      strategy: [
+        'Cast Holy (Element first, then Life!) whenever Dragon Zombie becomes incorporeal or resists physical attacks.',
+        'Stand off to its flank to avoid Bio Breath and keep Clear slotted to cure Poison immediately.',
+        'On Cycle 3 high-score runs (302+ solo), Conall Curach is the prime Tome of Ultima source.',
+      ],
+      notableArtifacts: 'Gobbie Pocket (+1 Command Slot), Blizzard Ring, Star Pendant, Life Ring (Cycles 2–3), Tome of Ultima (Cycle 3, 302+ solo).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-12-rebena-te-ra',
+    order: 12,
+    yearId: 'year4',
+    yearLabel: 'Year 4',
+    title: 'Rebena Te Ra',
+    regionAndStream: 'Rebena Plains · Year 4 Water Stream (Fields of Fum ↔ Rebena Plains)',
+    hotspots: 'None (Cold Ruins — Long Fur on Mog!)',
+    summary:
+      'Solve the multi-switch ruin puzzles of Rebena Te Ra—the best base-game farming spot for Cure Ring, Life Ring, and Ribbon—and bring Holy to topple the spectral Lich.',
+    steps: [
+      'Keep Mog’s fur Long for the frigid ruins and stock Life + Elemental Magicite before entering the boss chamber.',
+      'Step on elemental/weight panels (using the Crystal Chalice as a second weight in solo play!) to unlock the ruin gates.',
+      'In Area 2, solve the 4-panel + Chalice switch puzzle to open the north locked door and claim Moogle Stamp #16 tucked inside the side ruins.',
+      'Engage Lich: always cast Holy (Element→Life) first to make Lich corporeal, then unleash Focus Attacks or Firaga.',
+    ],
+    pickups: [
+      {
+        id: 'ms-16',
+        name: 'Moogle Stamp #16 — Rebena Te Ra',
+        location: 'Area 2, behind the north locked door (4-panel + Chalice switch puzzle), in the side ruins',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Lich'],
+    boss: {
+      name: 'Lich',
+      climateAndMog: 'Cold ruins — Long fur on Mog! Mandatory Holy setup (Element→Life).',
+      keyAttacks: 'Spectral Invulnerability, Teleporting Firaga/Blizzaga/Thundaga, Graviga/Curse, and Skeleton spawns.',
+      recommendedFusion: 'Holy (Element→Life — NEVER Life→Element, which makes Slow!) + Cure Ring + Firaga.',
+      strategy: [
+        'Lich is completely immune to normal hits while ghostly—cast Holy (Element→Life) to pull him into physical form.',
+        'Unload a rapid Focus Attack or Firaga combo while he is solid, then immediately prepare your next Holy cast.',
+        'Keep moving after he teleports to dodge Graviga and elemental barrages, and clear Skeleton adds for spare Magicite.',
+      ],
+      notableArtifacts: 'Cure Ring, Life Ring, Gobbie Pocket, Sun Pendant, Ribbon (Cycle 3, 233+ solo).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-13-lynari-desert',
+    order: 13,
+    yearId: 'year5',
+    yearLabel: 'Year 5+',
+    title: 'Lynari Desert — Unknown Element Puzzle',
+    regionAndStream: 'Lynari Peninsula · Boat from Leuda (Year 5+)',
+    hotspots: 'Earth · Unknown (Mystery / Holy) Element — Crosses EVERY Miasma Stream',
+    summary:
+      'Sail from Leuda (grabbing town stamp ms-23 behind the purple tent) into the scorching dunes of Lynari Desert to perform the mandatory 5-spell Unknown Element sequence that unlocks the Abyss.',
+    steps: [
+      'Trim Mog’s fur Short for the desert heat and grab Leuda’s Moogle Stamp (Stamp #23, northwest behind the purple tent) before sailing to Lynari Desert.',
+      'In Area 1 northwest near the Earth Hot Spot, head south into the small cave behind a treasure chest for Moogle Stamp #5.',
+      'UNKNOWN ELEMENT STEP 1 — THUNDER: Cast Thunder on the giant cactus in the northern dunes.',
+      'UNKNOWN ELEMENT STEP 2 — GRAVITY: Fuse two different elements (e.g., Fire+Blizzard) and cast Gravity on the abandoned tent in the northeast.',
+      'UNKNOWN ELEMENT STEP 3 — FIRE: Cast Fire on the mushroom-shaped rock on the eastern side of the desert.',
+      'UNKNOWN ELEMENT STEP 4 — BLIZZARD (SMALLEST TO LARGEST): Cast Blizzard on the three rocks in strict ascending size order: smallest → medium → largest.',
+      'UNKNOWN ELEMENT STEP 5 — HOLY: A flower blooms near the bone piles; cast Holy (Element→Life) on it to spawn the Unknown (?) Element hotspot and attune your Chalice! Once attuned, your Chalice crosses every Miasma Stream on the map, including The Abyss.',
+      'Defeat Antlion to claim your Myrrh Drop and Life Ring / Sun Pendant / Gobbie Pocket drops.',
+    ],
+    pickups: [
+      {
+        id: 'ms-05',
+        name: 'Moogle Stamp #5 — Lynari Desert',
+        location: 'Area 1, northwest near Earth Hot Spot, south into cave behind a treasure chest',
+        category: 'stamp',
+      },
+    ],
+    inlineEnemies: ['Antlion'],
+    boss: {
+      name: 'Antlion',
+      climateAndMog: 'Hot desert — Short fur on Mog! Paint Mog Blue (Blizzard) for Freeze.',
+      keyAttacks: 'Quicksand Funnel Pull, Pincer Crush, Burrow Eruption, and Scorpion adds.',
+      recommendedFusion: 'Blizzara (Blizzard×2) to Freeze for 2× follow-up damage, plus Haste (Life→Cure→Cure).',
+      strategy: [
+        'When Antlion whips up a sand funnel, sprint away from the center pit until the suction ends.',
+        'Clear Scorpion adds quickly so their Poison stings do not drain your Hearts.',
+        'Freeze Antlion with Blizzara between burrows and chain Focus Attacks before it dives back underground.',
+      ],
+      notableArtifacts: 'Life Ring, Gobbie Pocket, Sun Pendant (+1 Heart).',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-14-mount-vellenge',
+    order: 14,
+    yearId: 'year5',
+    yearLabel: 'Year 5+',
+    title: 'Mount Vellenge — Endgame Finale',
+    spoilerTitle: 'The Abyss & Final Region',
+    regionAndStream: 'The Abyss · Unknown Element Stream Only (No Myrrh Tree · Cycle 1 Permanent)',
+    hotspots: 'None (No Myrrh Tree — Always Cycle 1)',
+    cutoffWarning:
+      'PERMANENT ALCHEMIST RANK 11 & 12 CUTOFF! Talk to your Tipa Alchemist father once per year up to Year 12 (Rank 11: Ring of Invincibility → Force Ring at Lv. 3 Tailor) and Year 13 (Rank 12: Greatest Weapon → Ultima Weapon at Lv. 3 Blacksmith). Advancing to Rank 12 without claiming Rank 11 permanently destroys Ring of Invincibility on that save!',
+    editionDelta: {
+      remastered:
+        'Clearing [[SPOILER:The Final Mountain|Mount Vellenge]] unlocks all 13 Postgame Hard Mode Dungeons (plus 6 new Artifacts, 9 Ultimate Weapons, and 18 postgame Memory Crystals). You can reload afterward to finish Stamps, Artifacts, and Alchemist Years 12–13.',
+      gcn2003:
+        'Clearing [[SPOILER:The Final Mountain|Mount Vellenge]] completes the original GameCube story (no postgame Hard Mode dungeons). Reload your save to finish 73 Artifacts, 23 Blazin’ Caravans stamps, and Alchemist Rank 11–12 scrolls.',
+    },
+    summary:
+      'Cross the Abyss with the Unknown Element, visit [[SPOILER:Hidden Sanctuary|Mag Mell]] for Stamp #17, collect the final dungeon stamp (Stamp #18) inside [[SPOILER:The Final Mountain|Mount Vellenge]], and face the three-stage endgame gauntlet for Caravan of Legend.',
+    steps: [
+      'Before crossing The Abyss, stop at [[SPOILER:Hidden Sanctuary|Mag Mell]] (Stamp #17: west at the first junction, then north behind the large cocoon dome) and check your Tipa Alchemist yearly rank.',
+      'Leave Mog’s fur Long for the cold ascent inside [[SPOILER:The Final Mountain|Mount Vellenge]], and equip Cure Ring, Life Ring, elemental Rings, and 12 Hearts / 8 Command Slots if aiming for a smooth solo clear.',
+      'Remember that [[SPOILER:The Final Mountain|Mount Vellenge]] has NO Myrrh Tree and stays Cycle 1 permanently.',
+      'In Area 2 (reached via Area 1’s west exit), fork east underneath the land bridge to claim Moogle Stamp #18 (completing Stamp Set 7!).',
+      'Advance through the dark crystal gauntlet to [[SPOILER:Final Arena|Nest of Memories]] and defeat [[SPOILER:Endgame Boss|Meteor Parasite]], [[SPOILER:True Final Boss|Raem]], and [[SPOILER:Final Phase|Memiroa]] to clear the campaign and unlock Remastered Postgame.',
+    ],
+    pickups: [
+      {
+        id: 'ms-18',
+        name: 'Moogle Stamp #18 — [[SPOILER:The Final Mountain|Mount Vellenge]]',
+        location: 'Area 2 (via Area 1 west exit), fork east underneath the land bridge',
+        category: 'stamp',
+      },
+      {
+        id: 'pk-alch-r11-force-ring',
+        name: 'Alchemist Rank 11 Scroll — Ring of Invincibility (Force Ring)',
+        location: 'Tipa Alchemist Father (Year 12 / Rank 11) — craft at Lv. 3 Tailor with Orichalcum + Dark Sphere',
+        missable: true,
+        category: 'scroll',
+      },
+      {
+        id: 'pk-alch-r12-greatest-weapon',
+        name: 'Alchemist Rank 12 Scroll — Greatest Weapon (Ultima Weapon)',
+        location: 'Tipa Alchemist Father (Year 13 / Rank 12) — craft at Lv. 3 Blacksmith with Ultimite + Orichalcum',
+        missable: true,
+        category: 'scroll',
+      },
+    ],
+    inlineEnemies: ['Meteor Parasite', 'Raem', 'Memiroa'],
+    boss: {
+      name: 'Meteor Parasite / Raem / Memiroa',
+      spoilerAlias: 'Three-Stage Endgame Gauntlet',
+      climateAndMog:
+        'Cold inside [[SPOILER:The Final Mountain|Mount Vellenge]] (Long fur on Mog). Inside [[SPOILER:Final Arena|Nest of Memories]], you fight without Mog, so permanent Cure/Life/Element Rings are hugely valuable.',
+      keyAttacks:
+        'Stage 1 ([[SPOILER:Endgame Boss|Meteor Parasite]]): Gravity Shell, Shell Spin, Sweeping Laser, Tentacle Slam. Stage 2 ([[SPOILER:True Final Boss|Raem]] / [[SPOILER:Final Avatar|Mio]]): Light Pillars, Memory Beams, Teleport Slash. Stage 3 ([[SPOILER:Final Phase|Memiroa]]): Massive Dark-Light AoE Storms, Status Waves, Core Bursts.',
+      recommendedFusion: 'Haste (Life→Cure→Cure), Holy (Element→Life), Blizzaga/Firaga, and permanent Cure Ring.',
+      strategy: [
+        'Stage 1 ([[SPOILER:Endgame Boss|Meteor Parasite]]): Destroy or dodge its tentacles and shell spins, then punish the exposed core with Focus Attacks or Firaga/Blizzaga when its shell opens.',
+        'Stage 2 ([[SPOILER:True Final Boss|Raem]] / [[SPOILER:Final Avatar|Mio]]): Stay mobile to avoid sweeping beams and teleport strikes; use Haste and wait for recovery pauses after beam attacks to counter.',
+        'Stage 3 ([[SPOILER:Final Phase|Memiroa]]): Collect dropped Memory Magicite if needed (or rely on permanent Rings), heal immediately after AoE storms, and focus fire during open-core phases.',
+        'For solo safety, bring Phoenix Downs, high-DEF armor (Diamond / Flame Armor), and Ribbon or Force Ring if you pushed Alchemist to Year 12.',
+      ],
+      notableArtifacts: 'No Artifact drop (no Myrrh Tree); awards Caravan of Legend trophy and unlocks 13 Hard Mode Dungeons in Remastered.',
+    },
+    storyModeEssential: true,
+  },
+  {
+    id: 'wt-15-hard-dungeons-overview',
+    order: 15,
+    yearId: 'postgame',
+    yearLabel: 'Postgame',
+    title: '13 Postgame Hard Mode Dungeons & Rainy Ruins',
+    regionAndStream: 'All 13 Remastered High-Difficulty Portals ([[SPOILER:The Final Mountain|Mount Vellenge]] has no Hard Mode)',
+    hotspots: 'Unknown Element grants instant access to all 13 Hard Mode portals',
+    cutoffWarning:
+      'Storage Mog Crafting Rule: Crafted Weapons, Armor, and Accessories CANNOT be transferred between your 8 Tipa characters! Transfer Hard Mode Scrolls, Materials, and Gil via Storage Mog first, then forge on the character who will equip them.',
+    editionDelta: {
+      remastered:
+        'Unlocks after clearing the ending: 13 renamed High-Difficulty dungeons with new bosses, 6 new Artifacts (Gravity/Holy/Meteor Rings, Futsu no Mitama, Royal Crown, Stardust Rod), 9 Ultimate Weapons (Marr’s Pass Blacksmith, 65,000 Gil each), and 18 postgame Memory Crystals (7 Rainy Ruins + 7 Goblin Festival + 4 Chests).',
+      gcn2003:
+        'Remastered Edition exclusive — the 2003/2004 GameCube version has no postgame Hard Mode dungeons.',
+    },
+    summary:
+      'Conquer all 13 Remastered High-Difficulty dungeons to assemble your tribe’s Ultimate Weapon (A New Power), claim all 6 Remastered Artifacts for Artifact Collector (79/79), harvest all 18 postgame Memory Crystals, and defeat Testament in Rainy Ruins (Caravan of Great Might).',
+    steps: [
+      'Start with Falling Leaves Path, Toadstool Forest, and Afternoon Fort (for anti-Stone Heretical gear recipes) before tackling top-tier portals.',
+      'Farm your Tribe’s Ultimate Weapon scroll and materials: Clavat → Miasma Pit (Lunathorn / Blaze Nova); Lilty → Moonlit Desert (Laevatein / Daybreak); Yuke → Misty Mount Kilanda (Queen Rouge / Frost Magia / Evil Keraunos); Selkie → Foggy Swamp (Faerie Tail / Evergreen). Forge at Marr’s Pass Blacksmith (65,000 Gil) for A New Power.',
+      'Hunt the 4 Hard Mode Chest Memory Crystals: Rolf Wood (Miasma Pit Chest #3), Knocfelna (Misty Mount Kilanda Chest #8), Donny Myrce (Foggy Swamp Chest #4), and Alan Gyle (Moonlit Desert Chest #8).',
+      'Collect the 5 pre-Ruins Remastered Artifacts: Stardust Rod (Miasma Pit), Royal Crown (Misty Mount Kilanda), Futsu no Mitama & Holy Ring (Foggy Swamp), and Gravity Ring (Moonlit Desert).',
+      'Farm The Goblin Festival (7 Mimic Crystals) and finally master Rainy Ruins to defeat Testament (Caravan of Great Might) and roll high-score boss pools for Meteor Ring and the final 7 Mimic Crystals.',
+    ],
+    pickups: [
+      {
+        id: 'hd-03',
+        name: 'Miasma Pit — Stardust Rod, Rolf Wood Crystal & Clavat Ultimate Weapons',
+        location: 'Hard Mode Mine of Cathuriges (Boss: Orc Lord)',
+        category: 'hard-dungeon',
+        editionOnly: 'remastered',
+      },
+      {
+        id: 'hd-04',
+        name: 'The Goblin Festival — 7 Mimic Crystals (Gurdy, Fiona, Amidatty, etc.)',
+        location: 'Hard Mode Goblin Wall (Boss: Goblin Lord)',
+        category: 'hard-dungeon',
+        editionOnly: 'remastered',
+      },
+      {
+        id: 'hd-10',
+        name: 'Misty Mount Kilanda — Royal Crown, Knocfelna Crystal & Yuke Ultimate Weapons',
+        location: 'Hard Mode Mount Kilanda (Boss: Red Giant)',
+        category: 'hard-dungeon',
+        editionOnly: 'remastered',
+      },
+      {
+        id: 'hd-11',
+        name: 'Foggy Swamp — Futsu no Mitama, Holy Ring, Donny Myrce Crystal & Selkie Ultimate Weapons',
+        location: 'Hard Mode Conall Curach (Boss: Green Dragon)',
+        category: 'hard-dungeon',
+        editionOnly: 'remastered',
+      },
+      {
+        id: 'hd-12',
+        name: 'Moonlit Desert — Gravity Ring, Alan Gyle Crystal & Lilty Ultimate Weapons',
+        location: 'Hard Mode Lynari Desert (Boss: Antlion (Hard Mode))',
+        category: 'hard-dungeon',
+        editionOnly: 'remastered',
+      },
+      {
+        id: 'hd-13',
+        name: 'Rainy Ruins — Testament, Meteor Ring & 7 Mimic Crystals (Caravan of Great Might)',
+        location: 'Hard Mode Rebena Te Ra (Boss: Testament)',
+        category: 'hard-dungeon',
+        editionOnly: 'remastered',
+      },
+    ],
+    inlineEnemies: [
+      'Orc Lord',
+      'Goblin Lord',
+      'Red Giant',
+      'Green Dragon',
+      'Antlion (Hard Mode)',
+      'Testament',
+    ],
+    boss: {
+      name: 'Testament',
+      climateAndMog: 'Cold Ruins (Long fur on Mog); bring Holy Ring (from Foggy Swamp) to avoid manual Holy fusions under pressure.',
+      keyAttacks: 'Rapid Spectral Phase Shifts, Graviga, Stop/Curse waves, Multi-Elemental Beams, and Reanimated Guardian waves.',
+      recommendedFusion: 'Holy Ring (or Element→Life) + Cure Ring + Haste (Life→Cure→Cure) + Anti-Curse/Stone accessories.',
+      strategy: [
+        'Testament behaves like an apex spectral Lich—hit it immediately with Holy Ring to drop its ghostly immunity.',
+        'Equip status-resistance gear (such as Heretical anti-Stone gear from Afternoon Fort and Ribbon/Curse resistance) to avoid instant combo wipes.',
+        'Clear summoned guardians quickly so they do not body-block your dodge paths during Graviga and beam sweeps.',
+        'Maximize Bonus Points on every kill/chest to qualify for the top reward pool holding Meteor Ring and the 7 Rainy Ruins Memory Crystals.',
+      ],
+      notableArtifacts:
+        'Meteor Ring (+1 MAG, permanent Meteor — high-score pool) + 7 Memory Crystals (Black Knight, Sol Racht, Princess Fiona, Lulie, Hurdy, Leonamiel, Bal Dat).',
+    },
+    storyModeEssential: false,
+    editionOnly: 'remastered',
+  },
+];
+
+export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
+  {
+    id: 'hd-01',
+    name: 'Falling Leaves Path',
+    baseCounterpart: 'River Belle Path',
+    boss: 'Giant Crab (Hard Mode)',
+    mechanic: 'Autumn key-and-gate traversal with aggressive upgraded enemies and faster Crab rush patterns.',
+    signatureDrops: 'Beginnings Weapon / Armor / Guard scrolls (Chronicle gear), White Fur.',
+  },
+  {
+    id: 'hd-02',
+    name: 'Toadstool Forest',
+    baseCounterpart: 'Mushroom Forest',
+    boss: 'Great Malboro',
+    mechanic: 'Red buff mushrooms empower nearby foes alongside bounce-cap ledges and heavy ailment spores.',
+    signatureDrops: 'Empty Weapon / Armor / Guard scrolls, Blaze Mushroom.',
+  },
+  {
+    id: 'hd-03',
+    name: 'Miasma Pit',
+    baseCounterpart: 'Mine of Cathuriges',
+    boss: 'Orc Lord',
+    mechanic: 'Mine-cart rubble clearing under Cockatrice Petrification threats; pack anti-Stone gear.',
+    signatureDrops: 'Stardust Rod (MAG +4), Holy Ring (alt), Twilight & Dawn Weapon scrolls (Clavat Ultimates: Lunathorn / Blaze Nova), Lustrous Bird, Rolf Wood Crystal (Chest #3), Scarletite, Adamantite.',
+  },
+  {
+    id: 'hd-04',
+    name: 'The Goblin Festival',
+    baseCounterpart: 'Goblin Wall',
+    boss: 'Goblin Lord',
+    mechanic: 'Glow-skull and bone-cell chest puzzles; spectral Ghosts require Holy to damage.',
+    signatureDrops: '7 Memory Crystals (Gurdy, Jake, Tristan, Leuts Royce, Amidatty, Hana Kohl, Selkie Fiona).',
+  },
+  {
+    id: 'hd-05',
+    name: 'Oblivion Village',
+    baseCounterpart: 'Tida',
+    boss: 'Rottenheim',
+    mechanic: 'Pink memory orbs temporarily restore past village structures and refill chests; burn plant barriers.',
+    signatureDrops: 'Noble Weapon / Armor / Guard scrolls, Diamond.',
+  },
+  {
+    id: 'hd-06',
+    name: 'Dinner Party',
+    baseCounterpart: 'Moschet Manor',
+    boss: 'Jack Moschet & Maggie',
+    mechanic: 'Boss-only yard/manor showdown; Ghost Tonberries and Maggie cannot be permanently killed—focus Jack.',
+    signatureDrops: 'Copycat Moogle, Kupo Guard, Moonstone, White Veil.',
+  },
+  {
+    id: 'hd-07',
+    name: 'Frozen Sluice',
+    baseCounterpart: 'Veo Lu Sluice',
+    boss: 'Ice Golem',
+    mechanic: 'Use Fire spells to melt ice walls blocking pumpflowers and sluice switches; Long fur on Mog.',
+    signatureDrops: 'Silver Armor, Silver Guard, Time Shard, Black Slab.',
+  },
+  {
+    id: 'hd-08',
+    name: 'Pale Cave',
+    baseCounterpart: 'Selepation Cave',
+    boss: 'Abyss Worm',
+    mechanic: 'Simultaneously strike paired glowing rocks to unseal thunder-heavy cavern gates.',
+    signatureDrops: 'High-tier Thunder/Cavern crafting materials and rare Cycle 3+ accessories.',
+  },
+  {
+    id: 'hd-09',
+    name: 'Afternoon Fort',
+    baseCounterpart: 'Daemon’s Court',
+    boss: 'Lizard Queen',
+    mechanic: 'Defeat Behemoths to claim both crescent keys needed to unseal the keep.',
+    signatureDrops: 'Cursed Robe / Cursed Guard (enables Heretical anti-Stone gear), Star Shard, Black Slab.',
+  },
+  {
+    id: 'hd-10',
+    name: 'Misty Mount Kilanda',
+    baseCounterpart: 'Mount Kilanda',
+    boss: 'Red Giant',
+    mechanic: 'Intercept three sword-carrying goblins before they reinforce Red Giant; Short fur on Mog.',
+    signatureDrops: 'Royal Crown (DEF +3), Gravity Ring (alt), Smoldering / Gelid / Storm Weapon scrolls (Yuke Ultimates: Queen Rouge / Frost Magia / Evil Keraunos), Lustrous Sallet, Abyss Eye, Knocfelna Crystal (Chest #8).',
+  },
+  {
+    id: 'hd-11',
+    name: 'Foggy Swamp',
+    baseCounterpart: 'Conall Curach',
+    boss: 'Green Dragon',
+    mechanic: 'Dense branching swamp maze with Fire, Poison, and Ochu hazards; Long fur on Mog.',
+    signatureDrops: 'Futsu no Mitama (STR +7), Holy Ring (MAG +1, Holy), Garden & Paradise Weapon scrolls (Selkie Ultimates: Faerie Tail / Evergreen), Lustrous Belt, Rainbow Stone, Donny Myrce Crystal (Chest #4).',
+  },
+  {
+    id: 'hd-12',
+    name: 'Moonlit Desert',
+    baseCounterpart: 'Lynari Desert',
+    boss: 'Antlion (Hard Mode)',
+    mechanic: 'Navigate linked quicksand portals and defeat Cactuar waves to expose the boss; Short fur on Mog.',
+    signatureDrops: 'Gravity Ring (MAG +1, Gravity), Sealed & Aurora Weapon scrolls (Lilty Ultimates: Laevatein / Daybreak), Lustrous Gloves, Dusk Sand, Alan Gyle Crystal (Chest #8).',
+  },
+  {
+    id: 'hd-13',
+    name: 'Rainy Ruins',
+    baseCounterpart: 'Rebena Te Ra',
+    boss: 'Testament',
+    mechanic: 'Elemental-orb plates, moving ruin walls, and spectral Testament (requires Holy); highest-difficulty Remastered trial.',
+    signatureDrops: 'Meteor Ring (MAG +1, Meteor — high-score pool), 7 Memory Crystals (Black Knight, Sol Racht, Princess Fiona, Lulie, Hurdy, Leonamiel, Bal Dat), Adamantite, Electrum.',
+  },
+];

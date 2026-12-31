@@ -1,0 +1,308 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   FINAL FANTASY CRYSTAL CHRONICLES — MYRRH CHALICE & CARAVAN ALMANAC THEME
+   Dark: Miasma Forest Night, Myrrh Dew Emerald & Crystal Chalice Gold
+   Light: Tipa Village Parchment, Deep Woodland Emerald & Antique Brass
+   All foreground/background pairs engineered >= 5.3:1 WCAG AA.
+   ============================================================================ */
+
+:root {
+  --surface-canvas: #f7f4ec;
+  --surface-card: #ffffff;
+  --surface-elevated: #eee9dc;
+  --surface-topbar: rgba(247, 244, 236, 0.94);
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(6, 95, 70, 0.11), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(120, 77, 0, 0.12), transparent 52%),
+    #ffffff;
+
+  --ink-primary: #10201d;
+  --ink-secondary: #2d4440;
+  --ink-muted: #465f5a;
+
+  --border-subtle: #d3cbb8;
+  --border-strong: #b2a68b;
+
+  --accent-myrrh: #065f46;
+  --accent-myrrh-soft: rgba(6, 95, 70, 0.1);
+  --accent-myrrh-border: rgba(6, 95, 70, 0.36);
+
+  --accent-chalice: #784d00;
+  --accent-chalice-soft: rgba(120, 77, 0, 0.11);
+  --accent-chalice-border: rgba(120, 77, 0, 0.36);
+
+  --accent-magicite: #0c4a6e;
+  --accent-magicite-soft: rgba(12, 74, 110, 0.1);
+  --accent-magicite-border: rgba(12, 74, 110, 0.35);
+
+  --accent-danger: #9f1239;
+  --accent-danger-soft: rgba(159, 18, 57, 0.1);
+  --accent-danger-border: rgba(159, 18, 57, 0.35);
+
+  --btn-primary-bg: linear-gradient(135deg, #065f46, #064e3b);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #065f46, #064e3b);
+  --tab-active-text: #ffffff;
+
+  --svg-node-fill: #ffffff;
+  --svg-node-stroke: #b2a68b;
+  --svg-label: #10201d;
+  --svg-sub: #2d4440;
+  --svg-title: #065f46;
+}
+
+.dark {
+  --surface-canvas: #091312;
+  --surface-card: #11211f;
+  --surface-elevated: #182e2b;
+  --surface-topbar: rgba(9, 19, 18, 0.94);
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(52, 211, 153, 0.16), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(251, 191, 36, 0.14), transparent 52%),
+    #11211f;
+
+  --ink-primary: #f1f7f5;
+  --ink-secondary: #cbded9;
+  --ink-muted: #93b0a9;
+
+  --border-subtle: #24423e;
+  --border-strong: #36615b;
+
+  --accent-myrrh: #34d399;
+  --accent-myrrh-soft: rgba(52, 211, 153, 0.14);
+  --accent-myrrh-border: rgba(52, 211, 153, 0.38);
+
+  --accent-chalice: #fbbf24;
+  --accent-chalice-soft: rgba(251, 191, 36, 0.14);
+  --accent-chalice-border: rgba(251, 191, 36, 0.38);
+
+  --accent-magicite: #38bdf8;
+  --accent-magicite-soft: rgba(56, 189, 248, 0.14);
+  --accent-magicite-border: rgba(56, 189, 248, 0.38);
+
+  --accent-danger: #fb7185;
+  --accent-danger-soft: rgba(251, 113, 133, 0.14);
+  --accent-danger-border: rgba(251, 113, 133, 0.4);
+
+  --btn-primary-bg: linear-gradient(135deg, #047857, #065f46);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #047857, #065f46);
+  --tab-active-text: #ffffff;
+
+  --svg-node-fill: #182e2b;
+  --svg-node-stroke: #36615b;
+  --svg-label: #f1f7f5;
+  --svg-sub: #cbded9;
+  --svg-title: #fbbf24;
+}
+
+@layer base {
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--accent-chalice);
+    outline-offset: 2px;
+  }
+}
+
+.ffcc-topbar {
+  background-color: var(--surface-topbar);
+}
+
+.ffcc-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.ffcc-hero {
+  background: var(--surface-hero);
+  border: 1px solid var(--border-strong);
+}
+
+.ffcc-icon-badge {
+  background: var(--accent-myrrh-soft);
+  border: 1px solid var(--accent-myrrh-border);
+  color: var(--accent-myrrh);
+}
+
+.ffcc-skip-link {
+  background: #065f46;
+  color: #ffffff;
+}
+
+.ffcc-input {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+}
+.ffcc-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--accent-myrrh-border);
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-secondary {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+}
+.btn-secondary:hover {
+  border-color: var(--accent-chalice);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-secondary);
+  border: 1px solid transparent;
+}
+.btn-ghost:hover {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+}
+
+.tab-pill-active {
+  background: var(--tab-active-bg);
+  color: var(--tab-active-text);
+  border: 1px solid var(--accent-myrrh-border);
+}
+
+.ffcc-badge-myrrh {
+  background-color: var(--accent-myrrh-soft);
+  border: 1px solid var(--accent-myrrh-border);
+  color: var(--accent-myrrh);
+}
+
+.ffcc-badge-chalice {
+  background-color: var(--accent-chalice-soft);
+  border: 1px solid var(--accent-chalice-border);
+  color: var(--accent-chalice);
+}
+
+.ffcc-badge-magicite {
+  background-color: var(--accent-magicite-soft);
+  border: 1px solid var(--accent-magicite-border);
+  color: var(--accent-magicite);
+}
+
+.ffcc-badge-danger {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+  color: var(--accent-danger);
+}
+
+.ffcc-callout-myrrh {
+  background-color: var(--accent-myrrh-soft);
+  border: 1px solid var(--accent-myrrh-border);
+}
+
+.ffcc-callout-chalice {
+  background-color: var(--accent-chalice-soft);
+  border: 1px solid var(--accent-chalice-border);
+}
+
+.ffcc-callout-magicite {
+  background-color: var(--accent-magicite-soft);
+  border: 1px solid var(--accent-magicite-border);
+}
+
+.ffcc-callout-danger {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+}
+
+.ffcc-btn-danger-soft {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+  color: var(--accent-danger);
+}
+
+.ffcc-btn-danger-solid {
+  background-color: #9f1239;
+  color: #ffffff;
+  border: 1px solid #be123c;
+}
+
+.modal-backdrop {
+  background-color: rgba(5, 11, 10, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.spoiler-chip {
+  background-color: var(--accent-chalice-soft);
+  border: 1px dashed var(--accent-chalice-border);
+  color: var(--accent-chalice);
+}
+.spoiler-chip:hover {
+  background-color: var(--accent-myrrh-soft);
+  border-color: var(--accent-myrrh-border);
+  color: var(--accent-myrrh);
+}
+
+.spoiler-revealed {
+  background-color: var(--accent-myrrh-soft);
+  color: var(--ink-primary);
+}
+
+.ffcc-progress {
+  appearance: none;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-color: var(--surface-elevated);
+}
+.ffcc-progress::-webkit-progress-bar {
+  background-color: var(--surface-elevated);
+  border-radius: 9999px;
+}
+.ffcc-progress::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--accent-myrrh), var(--accent-chalice));
+  border-radius: 9999px;
+}
+.ffcc-progress::-moz-progress-bar {
+  background: linear-gradient(90deg, var(--accent-myrrh), var(--accent-chalice));
+  border-radius: 9999px;
+}
+
+.svg-node-bg {
+  fill: var(--svg-node-fill);
+  stroke: var(--svg-node-stroke);
+}
+.svg-label {
+  fill: var(--svg-label);
+}
+.svg-sub {
+  fill: var(--svg-sub);
+}
+.svg-title {
+  fill: var(--svg-title);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+}
+.svg-myrrh-stroke {
+  stroke: var(--accent-myrrh);
+}
+.svg-chalice-stroke {
+  stroke: var(--accent-chalice);
+}
+.svg-interactive-node:hover .svg-node-bg {
+  stroke: var(--accent-chalice);
+  stroke-width: 2;
+}
