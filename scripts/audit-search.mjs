@@ -27,6 +27,10 @@ const probes = [
   'Artifact Collector',
   'Spell Fusion',
   'Storage Mog',
+  'Zen Crafting',
+  'Scarletite',
+  'Vampire Bat',
+  'Eternal Sallet',
 ];
 
 let failed = false;
@@ -47,10 +51,26 @@ if (!searchIdx.includes('spoilerSafe')) {
   failed = true;
 }
 
-// Verify core search index does NOT eagerly import encyclopediaData (keeps lazy chunk isolated)
-if (/from\s+['"]\.\/encyclopediaData['"]/.test(searchIdx)) {
-  console.error('[audit:search] FAIL: searchIndex.ts must dynamically import encyclopediaData to keep chunk lazy.');
-  failed = true;
+const eagerModules = [
+  'src/App.tsx',
+  'src/data/searchIndex.ts',
+  'src/data/trackables.ts',
+  'src/components/views/HubView.tsx',
+  'src/components/views/WalkthroughView.tsx',
+  'src/components/views/NotesView.tsx',
+  'src/components/ui/CommandPalette.tsx',
+];
+
+for (const eagerEntry of eagerModules) {
+  const src = fs.readFileSync(path.join(root, eagerEntry), 'utf8');
+  if (
+    /^import\s+(?!type\b)[\s\S]*?from\s+['"][^'"]*(encyclopediaData|tribesCraftingData|artifactsData|achievementsData)['"]/m.test(
+      src,
+    )
+  ) {
+    console.error(`[audit:search] FAIL: ${eagerEntry} statically imports one of the 4 lazy data chunks.`);
+    failed = true;
+  }
 }
 
 if (failed) process.exit(1);

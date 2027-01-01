@@ -61,11 +61,11 @@ export const NAV_TABS: {
   description: string;
 }[] = [
   { id: 'hub', label: 'Tipa Caravan Hub', shortLabel: 'Hub', description: 'Your guide progress, map, and key missables' },
-  { id: 'walkthrough', label: 'Walkthrough', shortLabel: 'Dungeons', description: 'Dungeon routes, boss tips, and things you can miss' },
+  { id: 'walkthrough', label: 'Walkthrough', shortLabel: 'Dungeons', description: 'Dungeon routes, inline enemy & boss tips, and things you can miss' },
   { id: 'artifacts', label: 'Artifacts & Spells', shortLabel: 'Artifacts', description: 'Artifacts, Bonus Points, and Spell Fusion combinations' },
-  { id: 'tribes-crafting', label: '4 Tribes & 8 Trades', shortLabel: 'Tribes/Town', description: 'Tribe stats, Tipa’s shops, and Alchemist scrolls by year' },
+  { id: 'tribes-crafting', label: '4 Tribes & 8 Trades', shortLabel: 'Tribes/Town', description: 'Tribe stats, Tipa’s shops, Alchemist ladder, and key crafting drops' },
   { id: 'moogle-stamps', label: 'Moogle Stamps', shortLabel: '23 Stamps', description: 'All 23 Moogle Nests, stamp rewards, and Mog’s paint and haircuts' },
-  { id: 'codex', label: 'Bosses & Events', shortLabel: 'Bosses', description: 'Boss fights and how to follow caravan events' },
+  { id: 'codex', label: 'Bestiary & Events', shortLabel: 'Bestiary', description: 'Complete Base & Hard Mode dungeon Bestiary, caravan events & Miasma Streams' },
   { id: 'achievements', label: 'Trophies & Achievements', shortLabel: 'Achievements', description: '9 PS4 trophies (no Platinum) and 135 GameCube RetroAchievements (945 points)' },
   { id: 'notes', label: 'Caravan Diary', shortLabel: 'Diary', description: 'Caravan notes, progress tracker, backup files, and account sync' },
 ];

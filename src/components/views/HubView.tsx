@@ -60,13 +60,14 @@ export function HubView({
               Final Fantasy Crystal Chronicles
             </h1>
             <p className="text-sm leading-relaxed text-[var(--ink-secondary)] md:text-base">
-              Follow the story through all <strong>14 main dungeons</strong> and find all{' '}
-              <strong>{editionMode === 'remastered' ? '79' : '73'} Artifacts</strong> and{' '}
+              Follow the story through all <strong>14 main dungeons</strong>, look up all{' '}
+              <strong>{editionMode === 'remastered' ? '128' : '90'} dungeon enemies and bosses</strong>,
+              and find all <strong>{editionMode === 'remastered' ? '79' : '73'} Artifacts</strong> and{' '}
               <strong>23 Moogle Stamps</strong>. Learn which tribe to pick, how to combine spells,
-              and how to claim every Alchemist scroll from Year 1 to Year 13. Find all{' '}
+              and how to claim every Alchemist scroll and crafting drop from Year 1 to Year 13.{' '}
               {editionMode === 'remastered'
-                ? '13 Hard Mode dungeons and 35 Memory Crystals when you want to go further.'
-                : '135 GameCube RetroAchievements when you want to go further.'}
+                ? 'Tackle all 13 Hard Mode dungeons, 31 postgame scrolls, and 35 Memory Crystals when you want to go further.'
+                : 'Hunt all 135 GameCube RetroAchievements when you want to go further.'}
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <button

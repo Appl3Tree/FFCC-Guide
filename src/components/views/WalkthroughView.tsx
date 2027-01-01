@@ -25,7 +25,40 @@ const ENEMY_SPOILER_ALIASES: Record<string, string> = {
   'Meteor Parasite': 'Endgame Boss',
   Raem: 'True Final Boss',
   Memiroa: 'Final Phase',
+  Minion: 'Final Arena Minion',
 };
+
+const BOSS_ENEMY_NAMES = new Set([
+  'Giant Crab',
+  'Malboro',
+  'Orc King',
+  'Goblin King',
+  'Armstrong',
+  'Gigas Lord & Maggie',
+  'Golem',
+  'Cave Worm',
+  'Lizardman King',
+  'Iron Giant',
+  'Dragon Zombie',
+  'Lich',
+  'Antlion',
+  'Meteor Parasite',
+  'Raem',
+  'Memiroa',
+  'Giant Crab (Hard Mode)',
+  'Great Malboro',
+  'Orc Lord',
+  'Goblin Lord',
+  'Rottenheim',
+  'Jack Moschet & Maggie',
+  'Ice Golem',
+  'Abyss Worm',
+  'Lizard Queen',
+  'Red Giant',
+  'Green Dragon',
+  'Antlion (Hard Mode)',
+  'Testament',
+]);
 
 export function WalkthroughView({
   checked,
@@ -156,7 +189,7 @@ export function WalkthroughView({
           </label>
         </div>
 
-        <div className="mt-3 flex flex-wrap gap-1.5">
+        <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Filter walkthrough by year">
           <button
             type="button"
             aria-pressed={activeYearFilter === 'all'}
@@ -419,43 +452,81 @@ export function WalkthroughView({
                 </div>
               )}
 
-              {stop.inlineEnemies.length > 0 && (
-                <div className="mt-4">
-                  <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Boss Weaknesses &amp; Tips
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {stop.inlineEnemies.map((enemyName) => {
-                      const key = `${stop.id}::${enemyName}`;
-                      const isOpen = Boolean(expandedEnemies[key]);
-                      const btnLabel =
-                        spoilerSafe && ENEMY_SPOILER_ALIASES[enemyName]
-                          ? ENEMY_SPOILER_ALIASES[enemyName]
-                          : enemyName;
-                      return (
+              {stop.inlineEnemies.length > 0 && (() => {
+                const openEnemies = stop.inlineEnemies.filter(
+                  (enemyName) => expandedEnemies[`${stop.id}::${enemyName}`],
+                );
+                return (
+                  <div className="mt-4">
+                    <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+                      <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                        Enemies in This Stop (Weaknesses, Drops &amp; Tactics)
+                      </p>
+                      {openEnemies.length >= 2 && (
                         <button
-                          key={key}
                           type="button"
-                          aria-expanded={isOpen}
-                          onClick={() => {
-                            void ensureBestiaryLoaded();
-                            setExpandedEnemies((prev) => ({ ...prev, [key]: !prev[key] }));
-                          }}
-                          className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
-                            isOpen
-                              ? 'ffcc-badge-myrrh'
-                              : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
-                          }`}
+                          onClick={() =>
+                            setExpandedEnemies((prev) => {
+                              const next = { ...prev };
+                              for (const name of openEnemies) {
+                                delete next[`${stop.id}::${name}`];
+                              }
+                              return next;
+                            })
+                          }
+                          className="font-mono text-[11px] font-semibold text-[var(--accent-myrrh)] underline-offset-2 hover:underline"
                         >
-                          {btnLabel} {isOpen ? '▲' : '▼'}
+                          Collapse all ({openEnemies.length})
                         </button>
-                      );
-                    })}
-                  </div>
+                      )}
+                    </div>
+                    <div
+                      className="flex flex-wrap gap-1.5"
+                      role="group"
+                      aria-label={`Enemies in Stop ${stop.order}`}
+                    >
+                      {stop.inlineEnemies.map((enemyName, idx) => {
+                        const key = `${stop.id}::${enemyName}`;
+                        const panelId = `inline-enemy-${stop.id}-${idx}`;
+                        const isOpen = Boolean(expandedEnemies[key]);
+                        const isBoss = BOSS_ENEMY_NAMES.has(enemyName);
+                        const btnLabel =
+                          spoilerSafe && ENEMY_SPOILER_ALIASES[enemyName]
+                            ? ENEMY_SPOILER_ALIASES[enemyName]
+                            : enemyName;
+                        return (
+                          <button
+                            key={key}
+                            type="button"
+                            aria-expanded={isOpen}
+                            aria-controls={isOpen ? panelId : undefined}
+                            onClick={() => {
+                              void ensureBestiaryLoaded();
+                              setExpandedEnemies((prev) => ({ ...prev, [key]: !prev[key] }));
+                            }}
+                            className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
+                              isOpen
+                                ? 'ffcc-badge-myrrh'
+                                : isBoss
+                                  ? 'border border-[var(--accent-chalice)]/60 bg-[var(--surface-elevated)] text-[var(--ink-primary)] hover:border-[var(--accent-chalice)]'
+                                  : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                            }`}
+                          >
+                            {isBoss && (
+                              <span className="mr-1 font-mono text-[10px] uppercase text-[var(--accent-chalice)]">
+                                Boss
+                              </span>
+                            )}
+                            {btnLabel}{' '}
+                            <span aria-hidden="true">{isOpen ? '▲' : '▼'}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
 
-                  {stop.inlineEnemies
-                    .filter((enemyName) => expandedEnemies[`${stop.id}::${enemyName}`])
-                    .map((enemyName) => {
+                    {stop.inlineEnemies.map((enemyName, idx) => {
+                      if (!expandedEnemies[`${stop.id}::${enemyName}`]) return null;
+                      const panelId = `inline-enemy-${stop.id}-${idx}`;
                       const entry = bestiaryMap?.[enemyName];
                       const fallbackAlias =
                         spoilerSafe && ENEMY_SPOILER_ALIASES[enemyName]
@@ -468,16 +539,29 @@ export function WalkthroughView({
                       return (
                         <div
                           key={`card-${stop.id}-${enemyName}`}
+                          id={panelId}
                           className="mt-2 rounded-xl border border-[var(--border-strong)] bg-[var(--surface-elevated)] p-3 text-xs"
                         >
                           {!entry ? (
-                            <p className="text-[var(--ink-muted)]">
-                              {loadingBestiary
-                                ? 'Loading boss tips…'
-                                : bestiaryError
-                                  ? 'Could not load boss tips. Open this tip again to retry.'
+                            bestiaryError ? (
+                              <button
+                                type="button"
+                                onClick={() => void ensureBestiaryLoaded()}
+                                className="text-left font-semibold text-[var(--accent-danger)] underline"
+                              >
+                                Could not load enemy info. Click to try again.
+                              </button>
+                            ) : (
+                              <p
+                                role="status"
+                                aria-live="polite"
+                                className="text-[var(--ink-muted)]"
+                              >
+                                {loadingBestiary
+                                  ? 'Loading enemy info…'
                                   : `No entry for ${fallbackAlias}.`}
-                            </p>
+                              </p>
+                            )
                           ) : (
                             <div className="space-y-1">
                               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -485,13 +569,25 @@ export function WalkthroughView({
                                   <SpoilerText text={safeName} spoilerSafe={spoilerSafe} />
                                 </span>
                                 <span className="font-mono text-[10px] text-[var(--accent-chalice)]">
-                                  {entry.weaknessAndSpell}
+                                  <SpoilerText text={entry.weaknessAndSpell} spoilerSafe={spoilerSafe} />
                                 </span>
                               </div>
                               <p className="text-[var(--ink-secondary)]">
                                 <strong className="text-[var(--ink-primary)]">Key Attacks:</strong>{' '}
                                 <SpoilerText text={entry.keyAttacks} spoilerSafe={spoilerSafe} />
                               </p>
+                              {entry.notableDrops && (
+                                <p className="text-[var(--ink-secondary)]">
+                                  <strong className="text-[var(--ink-primary)]">Key Drops:</strong>{' '}
+                                  <SpoilerText text={entry.notableDrops} spoilerSafe={spoilerSafe} />
+                                </p>
+                              )}
+                              {editionMode === 'remastered' && entry.remasteredNote && (
+                                <p className="text-[var(--ink-secondary)]">
+                                  <strong className="text-[var(--ink-primary)]">Remastered Hard Mode:</strong>{' '}
+                                  <SpoilerText text={entry.remasteredNote} spoilerSafe={spoilerSafe} />
+                                </p>
+                              )}
                               <p className="text-[var(--ink-primary)]">
                                 <SpoilerText text={entry.tactics} spoilerSafe={spoilerSafe} />
                               </p>
@@ -500,8 +596,9 @@ export function WalkthroughView({
                         </div>
                       );
                     })}
-                </div>
-              )}
+                  </div>
+                );
+              })()}
             </article>
           );
         })}

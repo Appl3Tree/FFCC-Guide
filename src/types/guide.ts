@@ -135,6 +135,7 @@ export interface FamilyTradeEntry {
   roleSummary: string;
   rankProgression: string;
   criticalTip: string;
+  remasteredNote?: string;
 }
 
 export interface AlchemistRankEntry {
@@ -142,6 +143,7 @@ export interface AlchemistRankEntry {
   rank: number;
   scrollName: string;
   missableWarning?: string;
+  gcnMissableWarning?: string;
 }
 
 export interface MoogleStampEntry {
@@ -162,16 +164,42 @@ export interface MemoryCrystalGroup {
   notes: string;
 }
 
+export type BestiaryCategory =
+  | 'Base Dungeon Boss'
+  | 'Hard Mode Boss'
+  | 'Final Boss'
+  | 'Base Dungeon Monster'
+  | 'Hard Mode Monster';
+
 export interface BestiaryEntry {
   id: string;
   name: string;
   spoilerAlias?: string;
-  category: 'Base Dungeon Boss' | 'Hard Mode Boss' | 'Final Boss';
+  category: BestiaryCategory;
   dungeon: string;
   weaknessAndSpell: string;
   keyAttacks: string;
   tactics: string;
+  notableDrops?: string;
+  remasteredNote?: string;
   editionOnly?: 'remastered';
+}
+
+export interface CraftingMaterialSource {
+  id: string;
+  material: string;
+  usedFor: string;
+  sources: string;
+  remasteredNote?: string;
+  editionOnly?: 'remastered';
+}
+
+export interface HardModeScrollMapEntry {
+  id: string;
+  dungeon: string;
+  scrollName: string;
+  craftedGear: string;
+  effectAndCost: string;
 }
 
 export interface CaravanEventChain {

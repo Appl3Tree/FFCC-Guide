@@ -1,8 +1,12 @@
 import { useEffect } from 'react';
 import {
   ALCHEMIST_LADDER,
+  COLLECTOR_CYCLE_MISSABLE_NOTES,
+  COLLECTOR_CYCLE_MISSABLE_NOTES_GCN,
   FAMILY_TRADES,
   FOCUS_ATTACK_CLASSES,
+  HARD_MODE_SCROLL_MAP,
+  KEY_CRAFTING_MATERIALS,
   STORAGE_MOG_RULES,
   TRIBES,
 } from '../../data/tribesCraftingData';
@@ -29,6 +33,10 @@ export function TribesCraftingView({
     }, 100);
     return () => window.clearTimeout(timer);
   }, [focusRequest, onClearFocus]);
+
+  const visibleMaterials = KEY_CRAFTING_MATERIALS.filter(
+    (m) => editionMode === 'remastered' || m.editionOnly !== 'remastered',
+  );
 
   return (
     <div className="space-y-5">
@@ -113,6 +121,9 @@ export function TribesCraftingView({
                 {ft.rankProgression}
               </p>
               <p className="mt-1 text-[10.5px] text-[var(--ink-muted)]">{ft.criticalTip}</p>
+              {editionMode === 'remastered' && ft.remasteredNote && (
+                <p className="mt-1 text-[10.5px] text-[var(--accent-magicite)]">{ft.remasteredNote}</p>
+              )}
             </div>
           ))}
         </div>
@@ -144,9 +155,13 @@ export function TribesCraftingView({
                 {row.calendarYear} · Rank {row.rank}
               </p>
               <p className="font-semibold text-[var(--ink-primary)]">{row.scrollName}</p>
-              {row.missableWarning && (
+              {(editionMode === 'gcn-2003' && row.gcnMissableWarning
+                ? row.gcnMissableWarning
+                : row.missableWarning) && (
                 <p className="mt-0.5 text-[10px] font-semibold text-[var(--accent-danger)]">
-                  {row.missableWarning}
+                  {editionMode === 'gcn-2003' && row.gcnMissableWarning
+                    ? row.gcnMissableWarning
+                    : row.missableWarning}
                 </p>
               )}
             </div>
@@ -154,6 +169,100 @@ export function TribesCraftingView({
         </div>
       </section>
 
+      <section id="collector-scroll-notes" className="ffcc-callout-chalice rounded-2xl p-4 text-xs">
+        <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
+          Cycle 1–2 Collector &amp; Family-Mail Scroll Warnings
+        </h2>
+        <ul className="mt-2 list-disc space-y-1.5 pl-4 text-[var(--ink-secondary)]">
+          {(editionMode === 'gcn-2003'
+            ? COLLECTOR_CYCLE_MISSABLE_NOTES_GCN
+            : COLLECTOR_CYCLE_MISSABLE_NOTES
+          ).map((note, i) => (
+            <li key={i}>{note}</li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="crafting-materials" className="ffcc-card rounded-2xl p-5 text-xs">
+        <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
+          Key Crafting Materials &amp; Monster/Chest Sources
+        </h2>
+        <p className="mt-1 text-[var(--ink-secondary)]">
+          Where to farm essential base-game ores, Cycle 3 boss spoils
+          {editionMode === 'remastered'
+            ? ', and Remastered Hard Mode crafting materials.'
+            : ' for endgame gear.'}
+        </p>
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full min-w-[540px] border-collapse text-left">
+            <thead>
+              <tr className="border-b border-[var(--border-subtle)] font-mono text-[10.5px] text-[var(--ink-muted)]">
+                <th scope="col" className="py-2 pr-3">Material</th>
+                <th scope="col" className="py-2 pr-3">Used For</th>
+                <th scope="col" className="py-2">Where to Find</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[var(--border-subtle)]">
+              {visibleMaterials.map((row) => (
+                <tr key={row.id}>
+                  <td className="py-2 pr-3 align-top font-semibold text-[var(--ink-primary)]">
+                    {row.material}
+                  </td>
+                  <td className="py-2 pr-3 align-top text-[var(--ink-secondary)]">{row.usedFor}</td>
+                  <td className="py-2 align-top text-[var(--ink-secondary)]">
+                    <span>{row.sources}</span>
+                    {editionMode === 'remastered' && row.remasteredNote && (
+                      <span className="mt-0.5 block text-[11px] text-[var(--accent-magicite)]">
+                        Remastered Hard Mode: {row.remasteredNote}
+                      </span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {editionMode === 'remastered' && (
+        <section id="hard-mode-scrolls" className="ffcc-card rounded-2xl p-5 text-xs">
+          <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
+            Remastered Hard Mode Scroll → Crafted Gear Map (All 31 Scrolls)
+          </h2>
+          <p className="mt-1 text-[var(--ink-secondary)]">
+            Every Remastered-new crafting scroll (30 boss-clear scrolls plus Gigantuar’s Zen
+            Crafting drop in Moonlit Desert) mapped to the gear it actually forges.
+          </p>
+          <div className="mt-3 overflow-x-auto">
+            <table className="w-full min-w-[600px] border-collapse text-left">
+              <thead>
+                <tr className="border-b border-[var(--border-subtle)] font-mono text-[10.5px] text-[var(--ink-muted)]">
+                  <th scope="col" className="py-2 pr-3">Dungeon</th>
+                  <th scope="col" className="py-2 pr-3">Scroll Name</th>
+                  <th scope="col" className="py-2 pr-3">Crafted Gear</th>
+                  <th scope="col" className="py-2">Effect &amp; Forge Note</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[var(--border-subtle)]">
+                {HARD_MODE_SCROLL_MAP.map((row) => (
+                  <tr key={row.id}>
+                    <td className="py-2 pr-3 align-top text-[var(--ink-muted)]">{row.dungeon}</td>
+                    <td className="py-2 pr-3 align-top font-semibold text-[var(--ink-primary)]">
+                      {row.scrollName}
+                    </td>
+                    <td className="py-2 pr-3 align-top font-mono text-[11px] text-[var(--accent-myrrh)]">
+                      {row.craftedGear}
+                    </td>
+                    <td className="py-2 align-top text-[var(--ink-secondary)]">
+                      {row.effectAndCost}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
       <section id="storage-mog-rules" className="ffcc-callout-magicite rounded-2xl p-4 text-xs">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
           Storage Mog (Remastered) vs. GameCube Transfer Rules

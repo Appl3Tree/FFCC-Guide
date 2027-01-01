@@ -260,7 +260,7 @@ export const MULTIPLAYER_SPELL_FUSIONS: SpellFusionEntry[] = [
     spell: 'Fira / Blizzara / Thundara (+1 / +2)',
     mode: 'Multiplayer Only',
     combination: '2–4× Same Element (Type A — early release within ~0.33s)',
-    effectAndTip: '3 or 4 overlapping identical elements scale up to -ra+1 and -ra+2 AoE power.',
+    effectAndTip: '3 or 4 overlapping identical elements scale up to -ra+1 and -ra+2 wide-area power.',
   },
   {
     id: 'mf-02',

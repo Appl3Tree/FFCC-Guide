@@ -102,7 +102,17 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Giant Crab'],
+    inlineEnemies: [
+      'Giant Crab',
+      'Goblin',
+      'Goblin Chieftain',
+      'Goblin Mage',
+      'Mu',
+      'Hedgehog Pie',
+      'Stone Hedgehog',
+      'Dark Hedgehog',
+      'Griffin',
+    ],
     boss: {
       name: 'Giant Crab',
       climateAndMog: 'Mog does fine at this temperature. In solo play, paint Mog red at a nest so he casts Fire to help you fuse Fira.',
@@ -143,7 +153,18 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Malboro'],
+    inlineEnemies: [
+      'Malboro',
+      'Hell Plant',
+      'Stone Plant',
+      'Ochu',
+      'Gremlin',
+      'Ahriman',
+      'Ice Ahriman',
+      'Tiny Worm',
+      'Carrion Worm',
+      'Hedgehog Pie',
+    ],
     boss: {
       name: 'Malboro',
       climateAndMog: 'Mog does fine at this temperature. Paint him red if you want help casting Fira.',
@@ -187,15 +208,29 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Orc King'],
+    inlineEnemies: [
+      'Orc King',
+      'Orc',
+      'Orc Mage',
+      'Ogre',
+      'Bomb',
+      'Ice Bomb',
+      'Thunder Bomb',
+      'Bat',
+      'Cockatrice',
+      'Wraith',
+    ],
     boss: {
       name: 'Orc King',
-      climateAndMog: 'Trim Mog’s fur short for the warm mine. Paint him blue if you want help casting Blizzard spells.',
-      keyAttacks: 'Overhead blow, spinning swing, Fire spells, and Orcs that keep joining the fight.',
-      recommendedFusion: 'Freeze the Orcs with Blizzara (two Blizzard spells). Bring Cure and use Focus Attacks on the King.',
+      climateAndMog:
+        'Trim Mog’s fur short for the warm mine. Paint him red (Fire) if you want help casting Fira or fusing Holy (Fire→Life).',
+      keyAttacks:
+        'Overhead blow, spinning swing, Fire spells, Orcs that keep joining the fight, and permanent Haste on both the King and his Orcs in Cycles 2–3.',
+      recommendedFusion:
+        'Fira (two Fire spells) for the Fire-weak Orcs and King, or Holy (Element→Life) and Focus Attacks on the King; bring Cure.',
       strategy: [
-        'Take out the Orcs so they can’t interrupt your spells or attack from behind.',
-        'Back away during the spin. Hit the King when he gets dizzy or stops to cast a spell. If he starts glowing near the end of the fight, run far away before he explodes.',
+        'Clear the Orcs quickly with Fire or Fira so they can’t interrupt your spells or attack from behind (Orcs are weak to Fire, not Blizzard, and fight under permanent Haste in Cycles 2–3).',
+        'Back away during the spin and watch his faster recovery under Cycle 2–3 Haste. Hit the King with Holy, Fire, or Focus Attacks when he gets dizzy or stops to cast. If he starts glowing near the end of the fight, run far away before he explodes.',
         'On a Cycle 3 return trip, aim for at least 146 Bonus Points when playing alone. That gives you a chance to choose Ultimate Pocket after winning.',
       ],
       notableArtifacts: 'Earth Pendant, Moogle Pocket, and Ultimate Pocket (Cycle 3 top reward pool).',
@@ -231,7 +266,17 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Goblin King'],
+    inlineEnemies: [
+      'Goblin King',
+      'Goblin',
+      'Goblin Chieftain',
+      'Goblin Mage',
+      'Bat',
+      'Flan',
+      'Electric Jellyfish',
+      'Cerberus',
+      'Ghost',
+    ],
     boss: {
       name: 'Goblin King',
       climateAndMog: 'Temperate stone fortress; keep Cure and Clear ready against status magic.',
@@ -274,7 +319,18 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Armstrong'],
+    inlineEnemies: [
+      'Armstrong',
+      'Skeleton',
+      'Skeleton Mage',
+      'Carrion Worm',
+      'Hell Plant',
+      'Stone Plant',
+      'Magic Plant',
+      'Gremlin',
+      'Bomb',
+      'Abaddon',
+    ],
     boss: {
       name: 'Armstrong',
       climateAndMog: 'Cold ruined village — Long fur on Mog! Paint Mog Red (Fire) for easy Fira fusions.',
@@ -313,7 +369,14 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Gigas Lord & Maggie'],
+    inlineEnemies: [
+      'Gigas Lord & Maggie',
+      'Tonberry Chef',
+      'Gargoyle',
+      'Coeurl',
+      'Gremlin',
+      'Ochu',
+    ],
     boss: {
       name: 'Gigas Lord & Maggie',
       climateAndMog: 'Temperate; keep Cure and Clear handy for the courtyard fight.',
@@ -350,7 +413,15 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Golem'],
+    inlineEnemies: [
+      'Golem',
+      'Water Flan',
+      'Gigan Toad',
+      'Ice Bomb',
+      'Griffin',
+      'Lizardman',
+      'Lizard Mage',
+    ],
     boss: {
       name: 'Golem',
       climateAndMog: 'Cold waterways; leave Mog’s fur long.',
@@ -391,7 +462,18 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Cave Worm'],
+    inlineEnemies: [
+      'Cave Worm',
+      'Gigas',
+      'Electric Jellyfish',
+      'Blazer Beetle',
+      'Cockatrice',
+      'Killer Bee',
+      'Sonic Bat',
+      'Sahagin',
+      'Lizardman',
+      'Lizard Captain',
+    ],
     boss: {
       name: 'Cave Worm',
       climateAndMog: 'Cold cavern; leave Mog’s fur long.',
@@ -438,7 +520,17 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'scroll',
       },
     ],
-    inlineEnemies: ['Lizardman King'],
+    inlineEnemies: [
+      'Lizardman King',
+      'Lizard Skirmisher',
+      'Lizard Soldier',
+      'Lizard Warrior',
+      'Lizard Wizard',
+      'Coeurl',
+      'Bomb',
+      'Killer Bee',
+      'Wraith',
+    ],
     boss: {
       name: 'Lizardman King',
       climateAndMog: 'Temperate stone keep; paint Mog Blue (Blizzard) for Freeze openings.',
@@ -476,7 +568,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Iron Giant'],
+    inlineEnemies: [
+      'Iron Giant',
+      'Lava Mu',
+      'Lava Ahriman',
+      'Blazer Beetle',
+      'Ogre',
+      'Coeurl',
+      'Lamia',
+      'Goblin Mage',
+    ],
     boss: {
       name: 'Iron Giant',
       climateAndMog: 'Hot volcano — Short fur on Mog! Paint Mog Blue (Blizzard) or Green (Thunder).',
@@ -518,15 +619,31 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Dragon Zombie'],
+    inlineEnemies: [
+      'Dragon Zombie',
+      'Behemoth',
+      'Abaddon',
+      'Sahagin',
+      'Sahagin Lord',
+      'Stone Sahagin',
+      'Dark Flan',
+      'Ghost',
+      'Gigan Toad',
+      'Magic Plant',
+      'Snow Mu',
+      'Ice Bomb',
+      'Thunder Bomb',
+    ],
     boss: {
       name: 'Dragon Zombie',
       climateAndMog: 'Cold swamp — Long fur on Mog! Paint Mog Red (Fire) to pair with Life for Holy or Fira.',
-      keyAttacks: 'Breath and sweeping attacks from off the planks, with Stone Sahagins interrupting you on the narrow walkways.',
-      recommendedFusion: 'Holy (Element→Life) for the Dragon Zombie; Cure and Clear for the party.',
+      keyAttacks:
+        'Poison Breath, a Petrifying Eye Beam, and sweeping attacks from off the planks, with Stone Sahagins interrupting you on the narrow walkways.',
+      recommendedFusion:
+        'Holy (Element→Life) to make Dragon Zombie solid, then Fire or Fira (it is weak to Fire once solid and immune to Gravity); bring Cure and Clear.',
       strategy: [
-        'Kill the Stone Sahagin adds so you can move between the platforms. Cast Holy on the spectral dragon instead of chasing it with melee attacks.',
-        'Keep moving across the planks to avoid its line attacks; heal from the far end of a platform when it pulls away.',
+        'Clear the Stone Sahagin adds with melee attacks so you can move freely between the platforms. Cast Holy on the ghostly dragon first—Gravity does not work on it—then follow up with Fire, Fira, or melee while it is solid.',
+        'Keep moving across the planks so Poison Breath and its Petrifying Eye Beam miss you; remove Poison with Clear and heal from the far end of a platform when it pulls away.',
       ],
       notableArtifacts: 'Cure Ring (dungeon chest or clear reward), Star Pendant, and Cycle 3 Life Ring and Tome of Ultima (top clear set).',
     },
@@ -539,10 +656,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     yearLabel: 'Year 4',
     title: 'Rebena Te Ra',
     regionAndStream: 'Rebena Plains · Year 4 Water Stream (Fields of Fum ↔ Rebena Plains)',
+    cutoffWarning:
+      'Collector note (Cycles 1–2): Open Rebena Te Ra’s armor-scroll chests for Eternal Sallet (Eternal Helm for Yukes) before this dungeon reaches Cycle 3. It disappears from Rebena Te Ra in Cycle 3 (one older guide lists it in Cycle 3 Conall Curach or Daemon’s Court, so grab it here early to be safe).',
     summary:
       'Use your weight, spells, and even enemy attacks to open the locks in Rebena Te Ra. Bring Holy for the Lich. On Cycle 3, aim for at least 233 Bonus Points in solo play for a chance at Ribbon.',
     steps: [
-      'Area 1: Leave Mog’s fur long. Attack suspicious paired chests near the entrance to expose Mimics; the real chests give you Life and elemental Magicite. Fuse an element before Life to make Holy for the Ghosts. Find the Sonic Bat in the northwest corner of the southwest ruins and take its crescent key.',
+      'Area 1: Leave Mog’s fur long. Attack suspicious paired chests near the entrance to expose Mimics; the real chests give you Life and elemental Magicite. Fuse an element before Life to make Holy for the Ghosts. Find the Vampire Bat in the northwest corner of the southwest ruins (cast Holy and Gravity to bring it down) and take its crescent key.',
       'Use that key on the northeast gate first for the full chest route. Inside, take the path southwest alongside the pyramid for an Artifact and the second key. Carry it back to the western gate; hold one pressure plate with the Chalice and stand on the other. Check the Life chest behind the barrier, then take the west northbound passage into Area 2.',
       'Area 2 west: Take the first chest, hit the blue orb with Blizzard and the red orb beyond it with Fire, and strike each orb with your weapon after its shield drops. Loot the Cerberus room. Disable the twin Fire/Blizzard orbs together: split casts in co-op, or solo land a slow -ga cast on one and a quick opposite-element cast on the other, then strike both before they reset.',
       'Take the chest left of the double gate. Cast through the next barrier at the white orb and find the real chest among the Mimics. Return to the double gate, cast Thunder on the east orb, and finish it with a weapon strike. For the center branch’s scroll chest, enter Area 2 via Area 1’s center passage and check the left alcove. Let the Skeleton Mages hit you with Blizzard on the blue panel, then with Fire on the red one.',
@@ -559,15 +678,27 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Lich'],
+    inlineEnemies: [
+      'Lich',
+      'Vampire Bat',
+      'Gargoyle',
+      'Nightmare',
+      'Ghost',
+      'Wraith',
+      'Cerberus',
+      'Skeleton',
+      'Skeleton Mage',
+      'Mimic',
+    ],
     boss: {
       name: 'Lich',
       climateAndMog: 'Cold ruins — Long fur on Mog! Mandatory Holy setup (Element→Life).',
-      keyAttacks: 'Shield powered by two arena orbs, electrical storm, falling rock and Skeleton adds.',
-      recommendedFusion: 'Holy (Element→Life, not Life→Element), one elemental spell or ring, and Cure.',
+      keyAttacks: 'Shield powered by two arena orbs, electrical storm, falling rock, and Skeleton adds.',
+      recommendedFusion:
+        'Elemental spells only for the 2 shield orbs (Lich itself is immune to Fire, Blizzard, and Thunder), then Holy (Element→Life, not Life→Element), an optional 1st-hit Gravity cast, and Cure.',
       strategy: [
-        'Clear the Skeleton, then cast elemental magic at both arena orbs to disable the barrier. Holy will not bypass that shield.',
-        'Once the shield drops, cast Holy to make the Lich solid, then use Focus Attacks or more Holy. If the shield comes back, disable the orbs again. Back away when you see the electrical halo.',
+        'Clear the Skeleton, then cast elemental magic at both arena orbs to disable the barrier. Holy will not bypass that shield, and Fire, Blizzard, and Thunder cannot hurt Lich itself.',
+        'Once the shield drops, cast Holy to make Lich solid, optionally land a first Gravity cast to strip a large chunk of health, and finish with Focus Attacks or more Holy. If the shield comes back, disable the orbs again and back away when you see the electrical halo.',
       ],
       notableArtifacts: 'Gobbie Pocket, Sun Pendant and Ribbon (Cycle 3 top reward pool).',
     },
@@ -607,15 +738,28 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'stamp',
       },
     ],
-    inlineEnemies: ['Antlion'],
+    inlineEnemies: [
+      'Antlion',
+      'Scorpion',
+      'Electric Scorpion',
+      'Rock Scorpion',
+      'Cactuar',
+      'Chimera',
+      'Zu',
+      'Lamia',
+      'Sand Sahagin',
+      'Skeleton Mage',
+    ],
     boss: {
       name: 'Antlion',
-      climateAndMog: 'Hot desert — Short fur on Mog! Paint Mog Blue (Blizzard) for Freeze.',
-      keyAttacks: 'Frontal pincers, petrifying sand breath, a close shockwave and late twin beams; Scorpion adds.',
-      recommendedFusion: 'Blizzard spells or Focus Attacks from the side, with Cure and a Phoenix Down.',
+      climateAndMog:
+        'Hot desert — Short fur on Mog! Paint Mog Blue (Blizzard) to help clear Scorpion adds with Blizzara.',
+      keyAttacks: 'Frontal pincers, petrifying sand breath, a close shockwave, and late twin beams; Scorpion adds.',
+      recommendedFusion:
+        'Holy (Element→Life) and an optional 1st-hit Gravity cast on Antlion (it is immune to Thunder), plus Blizzara/Blizzaga to clear its Scorpion adds cleanly; bring Cure and a Phoenix Down.',
       strategy: [
-        'Clear the Scorpion adds and avoid the front of the Antlion, especially when it inhales for sand breath.',
-        'Step out when it drives its pincers down for a shockwave, then return to the flank to attack. Do not stay in front when its twin beams start.',
+        'Clear the Scorpion adds cleanly with Blizzara or Blizzaga and avoid standing in front of Antlion, especially when it inhales for sand breath.',
+        'Do not waste Thunder—Antlion is immune to it. Open with an optional 1st-hit Gravity cast if you have two elements, then punish from the side with Holy or Focus Attacks. Step back for its pincer shockwave and stay off its front line when the twin beams start.',
       ],
       notableArtifacts: 'Gobbie Pocket and Sun Pendant (+1 Heart).',
     },
@@ -671,7 +815,18 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'scroll',
       },
     ],
-    inlineEnemies: ['Meteor Parasite', 'Raem', 'Memiroa'],
+    inlineEnemies: [
+      'Meteor Parasite',
+      'Raem',
+      'Memiroa',
+      'Death Knight',
+      'Shade',
+      'Sphere',
+      'Tentacle',
+      'Tonberry',
+      'Chimera',
+      'Minion',
+    ],
     boss: {
       name: 'Meteor Parasite / Raem / Memiroa',
       spoilerAlias: 'Three-Stage Endgame Gauntlet',
@@ -724,6 +879,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Green Dragon',
       'Antlion (Hard Mode)',
       'Testament',
+      'White Mu',
+      'Purple Ochu',
+      'Red Gigas',
+      'Purple Lamia',
+      'Gold Behemoth',
+      'Flower Cactuar',
+      'Gigantuar',
+      'Toxic Bomb',
+      'White Bat',
+      'Ghost Tonberry',
     ],
     storyModeEssential: false,
     editionOnly: 'remastered',
@@ -744,10 +909,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Giant Crab is immune to Thunder and casts arena-wide Thundaga below 50% HP—tank with Thunder +2 / Stop +2 and burn it with Firaga.',
     ],
     chestAndEnemyDrops:
-      'Chests: Stream Water, Hard Driftwood (chance). White Mus: White Fur (also in completion pool).',
-    dungeonArtifacts: 'Rare base-game dungeon artifacts only (chance from chests; no Remastered-exclusive artifact).',
+      'Chests: Stream Water, Hard Driftwood, Mythril, Orichalcum (chance). White Mus: White Fur (also in completion pool). Griffins: Griffin’s Wing.',
+    dungeonArtifacts:
+      'Rare base-game dungeon artifacts only (chance from chests, including Buckler; no Remastered-exclusive artifact).',
     completionPool:
-      'Beginnings Weapon scroll, Beginnings Armor scroll (+2 Thunder Res), Beginnings Guard scroll (+2 Thunder Res), or White Fur (fixed 4-slot completion set; pick 1 at end screen).',
+      'Beginnings Weapon scroll (Chronicle weapons), Beginnings Armor scroll (Chronicle Mail, +2 Thunder Res), Beginnings Guard scroll (Chronicle guard gear, +2 Thunder Res), or White Fur (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -755,17 +921,18 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
     name: 'Toadstool Forest',
     baseCounterpart: 'Mushroom Forest',
     boss: 'Great Malboro',
-    recommendedResistances: 'Fire +2 (main level) · Slow +2 (boss, if possible)',
+    recommendedResistances: 'Fire +2 (main level) · Slow +2 & Poison +2 helpful (Ochus & boss)',
     routeSteps: [
       'Grab Raise and Cure from the right dead-end chests, then head west and paralyze Lizardman trios (caster/melee/javelin) and Magic Plants with Thundara.',
       'Touch the 4 Red-capped buff mushrooms along the trail (Haste west, STR north before the first bounce-cap pair, DEF down the southeast mushroom stairs, and MAG after bouncing back up) while ignoring the return-to-start bounce cap.',
       'Hop the final north spring cap for the Ochu chest, clear the Fire Bombs and Lizardmen to the west, and bring Fire + Clear + Phoenix Down into Great Malboro.',
       'Boss: Roast the 2 Ochu minions first with Fira/Firaga, use Great Malboro’s harmless vacuum inhalation to unload damage, and strafe sideways before ground spikes or breath.',
     ],
-    chestAndEnemyDrops: 'Chests: Chipped Gear, Blaze Mushroom, Hollow Onyx (chance).',
-    dungeonArtifacts: 'Rare base-game dungeon artifacts only (chance from chests; no Remastered-exclusive artifact).',
+    chestAndEnemyDrops: 'Chests: Chipped Gear, Blaze Mushroom, Hollow Onyx, Mythril, Orichalcum (chance).',
+    dungeonArtifacts:
+      'Rare base-game dungeon artifacts only (chance from chests, including Buckler; no Remastered-exclusive artifact).',
     completionPool:
-      'Empty Weapon scroll, Empty Armor scroll (+2 Fire Res), Empty Guard scroll (+2 Fire Res), or Blaze Mushroom (fixed 4-slot completion set; pick 1 at end screen).',
+      'Empty Weapon scroll (Vanitas weapons), Empty Armor scroll (Vanitas Mail, +2 Fire Res), Empty Guard scroll (Vanitas guard gear, +2 Fire Res), or Blaze Mushroom (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -781,11 +948,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Keep mid-range under Haste with -ga spells to bait Meteor casts, and sprint to the far corners when Orc Lord glows gold at ~15–20% HP to self-destruct.',
     ],
     chestAndEnemyDrops:
-      'Orcs: Scarletite (chance). Ogres: Adamantite/Scarletite (chance). Chests: Golden Feather, Electrum (chance).',
+      'Ogres: Scarletite and Adamantite (chance; one guide reports Orcs for Scarletite). Chests: Golden Feather, Hard Shell, Adamantite, Electrum (chance).',
     dungeonArtifacts:
-      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Stardust Rod (MAG +4, Area 3 final-platform east spur chest), Holy Ring (MAG +1, Area 2 east catwalk chest), plus rare base artifacts.',
+      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Stardust Rod (MAG +4, Area 3 final-platform east spur chest), Holy Ring (MAG +1, Area 2 east catwalk chest), plus rare base artifacts including Cure Ring and Ultimate Pocket.',
     completionPool:
-      'Clavat scrolls: Twilight Weapon (Lunathorn), Dawn Weapon (Blaze Nova), Lustrous Bird, or Golden Feather (fixed 4-slot completion set; pick 1 at end screen).',
+      'Clavat scrolls: Twilight Weapon (Lunathorn), Dawn Weapon (Blaze Nova), Lustrous Bird (Glorious Bird), or Golden Feather (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals:
       'Rolf Wood (Lilty ♂) — chance-based dungeon Artifact chest pickup in Area 1’s west catwalk room (not guaranteed every clear; competes for your single end-screen pick).',
   },
@@ -820,10 +987,10 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Area 2: Burn the northwest membrane + time-orb simultaneously with Fira, then hug the right-wall maze (Ice Bomb key gate → inner time-orb → far-right membrane time-orb) and loot the pre-bridge south orb chest before killing the boss-gate Carrion Worm.',
       'Boss: Burn the 2 respawning Carrion Worm adds first, tank Rottenheim’s instant icy vortex with Ice +2, sidestep its shoulder needle barrage, and alternate Fira/Firaga with melee.',
     ],
-    chestAndEnemyDrops: 'Chests: Damascus Steel, Diamond, White Coral (chance).',
+    chestAndEnemyDrops: 'Chests: Damascus Steel, Diamond, White Coral, Mythril, Orichalcum (chance).',
     dungeonArtifacts: 'Rare base-game dungeon artifacts only (chance from time-orb chests; no Remastered-exclusive artifact).',
     completionPool:
-      'Noble Weapon scroll, Noble Armor scroll (+2 Ice Res), Noble Guard scroll (+2 Ice Res), or Diamond (fixed 4-slot completion set; pick 1 at end screen).',
+      'Noble Weapon scroll (Acies weapons), Noble Armor scroll (Acies Mail, +2 Ice Res), Noble Guard scroll (Acies guard gear, +2 Ice Res), or Diamond (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -838,10 +1005,10 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Exit back into the courtyard with Curse +2 and Ice +2 equipped to trigger Jack Moschet.',
       'Boss: Phase 1’s 3 Ghost Tonberries and Phase 2’s Curse/Holyga-casting Maggie CANNOT be killed—ignore them completely, sprint outside Jack’s purple Ground Pound ring, and punish his slow Ice Breath with melee combos/Focus Attacks.',
     ],
-    chestAndEnemyDrops: 'Chests & Maggie hits: Moonstone, White Veil, Electrum (chance).',
+    chestAndEnemyDrops: 'Chests & Maggie hits: Moonstone, White Veil, Electrum, Tiny Crystal (chance).',
     dungeonArtifacts: 'Rare base-game dungeon artifacts in Maggie’s room chests (no Remastered-exclusive artifact).',
     completionPool:
-      'Copycat Moogle scroll (+2 Curse Res), Kupo Guard scroll (+2 Curse Res), Moonstone, or White Veil (fixed 4-slot completion set; pick 1 at end screen).',
+      'Copycat Moogle scroll (Pom-Pom Cloak, +2 Curse Res), Kupo Guard scroll (Moogle guard gear, +2 Curse Res), Moonstone, or White Veil (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -857,10 +1024,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Burn down the 2 Red Gigas adds first with Fira/Firaga, stay outside Ice Golem’s freezing laser and Slow gas, and pause movement to let its straight-line Fist Missiles whiff.',
     ],
     chestAndEnemyDrops:
-      'Melting ice barriers: Stone Marker, Electrum (chance). Chests: Electrum. Red Gigas: Time Shard (chance).',
-    dungeonArtifacts: 'Rare base-game dungeon artifacts from chests & Red Gigas (no Remastered-exclusive artifact).',
+      'Melting ice barriers: Stone Marker, Electrum (chance). Chests: Time Shard, Electrum (chance). Red Gigas: Time Shard and rare base Artifacts (chance).',
+    dungeonArtifacts:
+      'Rare base-game dungeon artifacts from chests and Red Gigas (e.g., Chicken Knife, Dark Matter, Heavy Armband, Ogrekiller, Rat’s Tail, Twisted Headband, Wonder Wand; no Remastered-exclusive artifact).',
     completionPool:
-      'Silver Armor scroll (+2 Stop Res), Silver Guard scroll (+2 Stop Res), Time Shard, or Stone Marker (fixed 4-slot completion set; pick 1 at end screen).',
+      'Silver Armor scroll (Valkyrie Mail, +2 Stop Res), Silver Guard scroll (Valkyrie guard gear, +2 Stop Res), Time Shard, or Stone Marker (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -875,10 +1043,10 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Ride Lift #1 down for the north chest, Lift #2 down for 3 chests (north/south Artifacts + southeast item), grab the 2 chests on the southwest platform, then ride Lift #3 down and head east into Area 2 East for the far-north chest and dual-rock boss gate.',
       'Boss: Freeze/kill the 3 Electric Jellyfish immediately with Blizzara, then hug the right wall to dodge Abyss Worm’s crimson breath and Slow Bubbles—burst with Focus Attacks or Fira during its harmless vacuum pull.',
     ],
-    chestAndEnemyDrops: 'Chests: Dragon Scale, Electrum (chance).',
+    chestAndEnemyDrops: 'Chests: Dragon Scale, Dragon Eye, Electrum, Flower Seed (chance). Purple Gigas: Gigas Claw (chance).',
     dungeonArtifacts: 'Rare base-game dungeon artifacts only (chance from chests; no Remastered-exclusive artifact).',
     completionPool:
-      'Palladium Armor scroll (+2 Poison Res), Palladium Guard scroll (+2 Poison Res), Dragon Scale, or Dragon Eye (fixed 4-slot completion set; pick 1 at end screen).',
+      'Palladium Armor scroll (Dragon Mail, +2 Poison Res), Palladium Guard scroll (Dragon guard gear, +2 Poison Res), Dragon Scale, or Dragon Eye (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -894,10 +1062,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Clear the 2 non-respawning Coeurls and stun respawning Firaga Lamias with Thundara; sidestep Lizard Queen’s lethal left-arm gauntlet impale and chip safely with 1–2 hit combos.',
     ],
     chestAndEnemyDrops:
-      'Purple Lamias: Star Shard (chance). Chests: Electrum, Black Slab (chance).',
-    dungeonArtifacts: 'Rare base-game dungeon artifacts from chests & Purple Lamias (no Remastered-exclusive artifact).',
+      'Purple Lamias: Star Shard and rare base Artifacts (chance). Chests: Electrum, Black Slab (chance).',
+    dungeonArtifacts:
+      'Rare base-game dungeon artifacts from chests and Purple Lamias (e.g., Chicken Knife, Dark Matter, Giant’s Glove, Gold Hairpin, Rat’s Tail, Red Slippers, Twisted Headband; no Remastered-exclusive artifact).',
     completionPool:
-      'Cursed Robe scroll (+2 Petrify Res), Cursed Guard scroll (+2 Petrify Res — Heretical anti-Stone gear), Star Shard, or Black Slab (fixed 4-slot completion set; pick 1 at end screen).',
+      'Cursed Robe scroll (Heretical Robe, +2 Petrify Res), Cursed Guard scroll (Heretical guard gear, +2 Petrify Res), Star Shard, or Black Slab (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals: 'None',
   },
   {
@@ -913,11 +1082,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Freeze the Behemoth minion and hit Red Giant simultaneously with Haste + Blizzara; stay close to avoid ranged blade whirlwinds and punish slow bare-handed tackles after his lone sword breaks.',
     ],
     chestAndEnemyDrops:
-      'Chests: Abyss Eye, Electrum (chance). Gold Behemoths: Regal Horn (chance).',
+      'Chests: Abyss Eye, Electrum, Kilanda Sulfur (chance). Gold Behemoths: Regal Horn and Adamantite (chance).',
     dungeonArtifacts:
-      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Gravity Ring (MAG +1, Area 1 west-spur chest), Royal Crown (DEF +3, Area 2 northeast chest by the eastern boss entrance), plus rare base artifacts.',
+      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Gravity Ring (MAG +1, Area 1 west-spur chest), Royal Crown (DEF +3, Area 2 northeast chest by the eastern boss entrance), plus rare base artifacts including Fire Ring and Sun Pendant.',
     completionPool:
-      'Yuke scrolls: Smoldering Weapon (Queen Rouge), Gelid Weapon (Frost Magia), Storm Weapon (Evil Keraunos), or Lustrous Sallet (fixed 4-slot completion set; pick 1 at end screen).',
+      'Yuke scrolls: Smoldering Weapon (Queen Rouge), Gelid Weapon (Frost Magia), Storm Weapon (Evil Keraunos), or Lustrous Sallet (Glorious Helm) (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals:
       'Knocfelna (Lilty ♂) — chance-based dungeon Artifact chest pickup on Area 2’s northwest side path (not guaranteed every clear; competes for your single end-screen pick).',
   },
@@ -934,11 +1103,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Swap to Poison +2 and Petrify +2! Green Dragon is solid (no Holy needed) and weak to Fire—stay past the plank midpoint when it closes in, cast Haste, and follow up with Fira.',
     ],
     chestAndEnemyDrops:
-      'Chests: Hope Shard, Adamantite (chance). Purple Ochus: Rainbow Stone (chance; plus base kit scrolls).',
+      'Chests: Hope Shard, Adamantite, Electrum, Angel’s Tear, Devil’s Claw, Jade, Remedy, Ruby (chance). Purple Ochus: Rainbow Stone plus 5 base scrolls — Angel Kit, Daemon Kit, Soul of the Dragon, Tome of Sorcery, and Zeal Kit (chance).',
     dungeonArtifacts:
-      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Futsu-no-Mitama (STR +7, Area 2 long southern reed-path chest), Holy Ring (MAG +1, Area 2 first left-fork chest), plus rare base artifacts.',
+      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Futsu-no-Mitama (STR +7, Area 2 long southern reed-path chest), Holy Ring (MAG +1, Area 2 first left-fork chest), plus rare base artifacts including Blizzard Ring and Life Ring.',
     completionPool:
-      'Selkie scrolls: Garden Weapon (Faerie Tail), Paradise Weapon (Evergreen), Lustrous Belt, or Rainbow Stone (fixed 4-slot completion set; pick 1 at end screen).',
+      'Selkie scrolls: Garden Weapon (Faerie Tail), Paradise Weapon (Evergreen), Lustrous Belt (Glorious Belt), or Rainbow Stone (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals:
       'Donny Myrce (Lilty ♂) — chance-based dungeon Artifact chest pickup in Area 1’s southwest swamp corner by the Ochu (not guaranteed every clear; competes for your single end-screen pick).',
   },
@@ -955,11 +1124,11 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
       'Boss: Clear 3 Cactuar waves (3 Tiny → 3 regular → 3 Gigantuar) with Haste + Fira to drain the sand, roast the Flower Cactuar assistant first, and stay off Antlion’s front arc.',
     ],
     chestAndEnemyDrops:
-      'Flower Cactuars: Gold Needle, Adamantite (chance). Chests: Electrum, Dusk Sand (chance).',
+      'Flower Cactuars: Gold Needle, Adamantite (chance). Gigantuars: Remastered-new Zen Crafting scroll (crafts Yuke-only Wiseman’s Soul at Shella for 50,000 Gil with Dweomer Spore + 2× Abyss Eye + Gold Needle), plus 5 base scrolls — Designer Goggles, Fashion Kit, Designer Glasses (one guide lists Healing Kit), Secrets of Speed, and Secrets of Wisdom. Chests: Electrum, Dusk Sand, Pressed Flower, Remedy, Tiny Crystal, White Silk (chance).',
     dungeonArtifacts:
-      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Gravity Ring (MAG +1, Area 1 west cave chest), plus rare base artifacts.',
+      'Chance-based dungeon chest pickups (NOT guaranteed per clear): Gravity Ring (MAG +1, Area 1 west cave chest), plus rare base artifacts including Thunder Ring.',
     completionPool:
-      'Lilty scrolls: Sealed Weapon (Laevatein), Aurora Weapon (Daybreak), Lustrous Gloves, or Dusk Sand (fixed 4-slot completion set; pick 1 at end screen).',
+      'Lilty scrolls: Sealed Weapon (Laevatein), Aurora Weapon (Daybreak), Lustrous Gloves (Glorious Gauntlets), or Dusk Sand (fixed 4-slot completion set; pick 1 at end screen).',
     memoryCrystals:
       'Alan Gyle (Lilty ♂) — chance-based dungeon Artifact chest pickup on Area 2’s southwest cactus spur (not guaranteed every clear; competes for your single end-screen pick).',
   },
@@ -980,7 +1149,7 @@ export const HARD_MODE_DUNGEONS: HardDungeonEntry[] = [
     dungeonArtifacts:
       'Rare base-game dungeon artifacts only in chests (e.g., Ribbon, Masamune, Save the Queen). Meteor Ring is NOT a dungeon chest pickup!',
     completionPool:
-      'One random score-tiered table (A–D) appears when you clear the dungeon; choose one reward. Table A includes Sol Racht and Hurdy. Table C lists Memory Crystals: Lulie, Black Knight, Leonamiel, and Princess Fiona (whether slot 1 is Lulie or Hurdy is not confirmed). High-score Table D contains Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, and Princess Fiona (no fixed Bonus Point cutoff is published; higher scores improve your odds but do not guarantee it).',
+      'One random score-tiered table (A–D) appears when you clear the dungeon; choose one reward. Table A: Hurdy, Sol Racht, Leonamiel, Bal Dat. Table B: Hurdy, Black Knight, Leonamiel, Bal Dat. Table C: Lulie, Black Knight, Leonamiel, Princess Fiona (two guides—Japanese Game8 and Guide Strats—list Lulie in slot 1, while English Game8 lists Hurdy). High-score Table D: Meteor Ring (MAG +1, permanent Meteor), Lulie, Leonamiel, Princess Fiona (higher Bonus Points improve your odds, with no fixed point cutoff published).',
     memoryCrystals:
       'Seven crystals across Tables A–D: Hurdy, Black Knight, Leonamiel, Bal Dat, Lulie, Princess Fiona (Clavat), and Sol Racht (Table A only). Repeat clears for different tables.',
   },

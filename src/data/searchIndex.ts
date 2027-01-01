@@ -41,6 +41,7 @@ const ENEMY_SPOILER_ALIAS: Record<string, string> = {
   'Meteor Parasite': 'Endgame Boss',
   Raem: 'True Final Boss',
   Memiroa: 'Final Phase',
+  Minion: 'Final Arena Minion',
 };
 
 function makeDoc(params: {
@@ -346,8 +347,19 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             tab: 'tribes-crafting',
             title: `${tribe.name} Tribe`,
             subtitle: `${tribe.baseStats} · ${tribe.gearType}`,
-            body: `${tribe.defendAction} ${tribe.magicTimingAndRange} ${tribe.focusHighlight} ${tribe.remasteredUltimateWeapons} ${tribe.soloAndCoopRole}`,
+            body: `${tribe.defendAction} ${tribe.magicTimingAndRange} ${tribe.focusHighlight} ${tribe.soloAndCoopRole}`,
             stopId: tribe.id,
+          }),
+        );
+        docs.push(
+          makeDoc({
+            id: `tribe-hm-${tribe.id}`,
+            tab: 'tribes-crafting',
+            title: `${tribe.name} Remastered Ultimate Weapons`,
+            subtitle: tribe.remasteredUltimateWeapons,
+            body: `${tribe.name} Hard Mode Ultimate Weapons`,
+            stopId: tribe.id,
+            editionOnly: 'remastered',
           }),
         );
       }
@@ -400,6 +412,58 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
         }),
       );
 
+      docs.push(
+        makeDoc({
+          id: 'collector-scroll-notes',
+          tab: 'tribes-crafting',
+          title: 'Cycle 1–2 Collector & Blacksmith Mail Missable Scrolls',
+          subtitle: 'Eternal Sallet · Early Bronze/Novice Scrolls · Treasured & Father’s Orc Belt Mail',
+          body: tribesMod.COLLECTOR_CYCLE_MISSABLE_NOTES.join(' '),
+          stopId: 'collector-scroll-notes',
+        }),
+      );
+
+      for (const mat of tribesMod.KEY_CRAFTING_MATERIALS) {
+        docs.push(
+          makeDoc({
+            id: `matdoc-${mat.id}`,
+            tab: 'tribes-crafting',
+            title: `${mat.material} (Crafting Material)`,
+            subtitle: `Used for: ${mat.usedFor}`,
+            body: mat.sources,
+            stopId: 'crafting-materials',
+            editionOnly: mat.editionOnly,
+          }),
+        );
+        if (mat.remasteredNote) {
+          docs.push(
+            makeDoc({
+              id: `matdoc-hm-${mat.id}`,
+              tab: 'tribes-crafting',
+              title: `${mat.material} (Remastered Hard Mode Uses & Drops)`,
+              subtitle: `Used for: ${mat.usedFor}`,
+              body: mat.remasteredNote,
+              stopId: 'crafting-materials',
+              editionOnly: 'remastered',
+            }),
+          );
+        }
+      }
+
+      for (const sc of tribesMod.HARD_MODE_SCROLL_MAP) {
+        docs.push(
+          makeDoc({
+            id: `hmscroll-${sc.id}`,
+            tab: 'tribes-crafting',
+            title: `${sc.scrollName} → ${sc.craftedGear}`,
+            subtitle: `${sc.dungeon} · Hard Mode Scroll`,
+            body: sc.effectAndCost,
+            stopId: 'hard-mode-scrolls',
+            editionOnly: 'remastered',
+          }),
+        );
+      }
+
       // Trophies & GameCube RetroAchievements
       for (const tr of achievementsMod.PS4_TROPHIES) {
         docs.push(
@@ -431,7 +495,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
         }),
       );
 
-      // Bestiary (29 Bosses) & Caravan Event Chains
+      // Complete Bestiary (Bosses + Base & Hard Mode Monsters) & Caravan Event Chains
       for (const entry of encyclopediaMod.BESTIARY_ENTRIES) {
         docs.push(
           makeDoc({
@@ -440,11 +504,25 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             title: entry.name,
             spoilerTitle: entry.spoilerAlias,
             subtitle: `${entry.category} · ${entry.dungeon}`,
-            body: `${entry.weaknessAndSpell} ${entry.keyAttacks} ${entry.tactics}`,
+            body: `${entry.weaknessAndSpell} ${entry.keyAttacks} ${entry.notableDrops ?? ''} ${entry.tactics}`,
             stopId: entry.id,
             editionOnly: entry.editionOnly,
           }),
         );
+        if (entry.remasteredNote && !entry.editionOnly) {
+          docs.push(
+            makeDoc({
+              id: `bestiary-hm-${entry.id}`,
+              tab: 'codex',
+              title: `${entry.name} (Hard Mode Return)`,
+              spoilerTitle: entry.spoilerAlias ? `${entry.spoilerAlias} (Hard Mode Return)` : undefined,
+              subtitle: `${entry.category} · Remastered Hard Mode`,
+              body: entry.remasteredNote,
+              stopId: entry.id,
+              editionOnly: 'remastered',
+            }),
+          );
+        }
       }
 
       for (const chain of encyclopediaMod.CARAVAN_EVENT_CHAINS) {

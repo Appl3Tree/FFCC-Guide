@@ -236,7 +236,7 @@ export function CommandPalette({
         <div className="flex items-center justify-between border-t border-[var(--border-subtle)] px-4 py-2 text-[11px] text-[var(--ink-muted)]">
           <span>
             {loadingExt
-              ? 'Loading Artifacts, Spell Fusions, Trades & Bosses…'
+              ? 'Loading Artifacts, Spell Fusions, Trades & Bestiary…'
               : `${allDocs.length} guide entries`}
           </span>
           <span className="font-mono">↑↓ navigate · Enter open</span>
